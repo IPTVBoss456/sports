@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-28T22:58:41.889422+00:00",
-  "total": 75,
+  "updatedAt": "2026-11-29T03:39:37.962361+00:00",
+  "total": 63,
   "events": [
     {
       "id": "591",
@@ -17,8 +17,8 @@
         "eventLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6U1hs_95YIb02AiDL1JAgkqMNrA1SkPMUatqqPsO2ZqtNZdmj79TQ71k&s=10",
         "isHot": 0,
         "eventType": "Formula 1",
-        "startTime": "2026/11/28 18:00:53 +0000",
-        "endTime": "2026/11/28 22:00:57 +0000"
+        "startTime": "2026/11/29 16:00:07 +0000",
+        "endTime": "2026/11/29 21:00:11 +0000"
       },
       "streams": [
         {
@@ -394,35 +394,35 @@
         },
         {
           "channelName": "SonyLiv - ENG",
-          "streamUrl": "https://liveakmt-p-md.slivcdn.com/hls/live/2119931/cricodi_2711/ENG/master.m3u8?hdnea=exp=1795821348~acl=/*~id=47799873983428665203814461211307~hmac=102bbf6cc737b34f26f6bf26db2993fb9126fc6ec1a49e18735eb06d457f57d3",
+          "streamUrl": "https://sonymtmnew-akamaized.pages.dev/hls/live/2119931/cricodi_2811/ENG/master.m3u8",
           "quality": "HD",
-          "headers": "",
+          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0|Referer=https://www.sonyliv.com/|Origin=https://www.sonyliv.com|x-playback-session-id=4e7e8ab67b25f99a3193e4855a166b1e-1795914864510",
           "backupUrls": []
         },
         {
           "channelName": "SonyLiv - HIN",
-          "streamUrl": "https://liveakmt-p-md.slivcdn.com/hls/live/2119921/cricodi_2711/HIN/master.m3u8?hdnea=exp=1795821348~acl=/*~id=47799873983428665203814461211307~hmac=102bbf6cc737b34f26f6bf26db2993fb9126fc6ec1a49e18735eb06d457f57d3",
+          "streamUrl": "https://sonymtmnew-akamaized.pages.dev/hls/live/2119921/cricodi_2811/HIN/master.m3u8",
           "quality": "HD",
-          "headers": "",
+          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0|Referer=https://www.sonyliv.com/|Origin=https://www.sonyliv.com|x-playback-session-id=4e7e8ab67b25f99a3193e4855a166b1e-1795914864510",
           "backupUrls": []
         },
         {
           "channelName": "SonyLiv - TEL",
-          "streamUrl": "https://liveakmt-p-md.slivcdn.com/hls/live/2119931/cricodi_2711/ENG/master.m3u8?hdnea=exp=1795821348~acl=/*~id=47799873983428665203814461211307~hmac=102bbf6cc737b34f26f6bf26db2993fb9126fc6ec1a49e18735eb06d457f57d3",
+          "streamUrl": "https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2811/TEL/std_lrh-800300010.m3u8?hdnea=exp=1795950112~acl=/*~id=55931092998654812619064132350812~hmac=04278fef6ffc6b97c892078c280eeb2e1222bd6715437577a160f9e25cbb0a42",
           "quality": "HD",
           "headers": "",
           "backupUrls": []
         },
         {
           "channelName": "SonyLiv - TAM",
-          "streamUrl": "https://liveakmt-p-md.slivcdn.com/hls/live/2119931/cricodi_2711/ENG/master.m3u8?hdnea=exp=1795821348~acl=/*~id=47799873983428665203814461211307~hmac=102bbf6cc737b34f26f6bf26db2993fb9126fc6ec1a49e18735eb06d457f57d3",
+          "streamUrl": "https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2811/TAM/std_lrh-800300010.m3u8?hdnea=exp=1795950112~acl=/*~id=55931092998654812619064132350812~hmac=04278fef6ffc6b97c892078c280eeb2e1222bd6715437577a160f9e25cbb0a42",
           "quality": "HD",
           "headers": "",
           "backupUrls": []
         },
         {
           "channelName": "SonyLiv - KAN",
-          "streamUrl": "https://liveakmt-p-md.slivcdn.com/hls/live/2119931/cricodi_2711/ENG/master.m3u8?hdnea=exp=1795821348~acl=/*~id=47799873983428665203814461211307~hmac=102bbf6cc737b34f26f6bf26db2993fb9126fc6ec1a49e18735eb06d457f57d3",
+          "streamUrl": "https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2811/KAN/std_lrh-800300010.m3u8?hdnea=exp=1795950112~acl=/*~id=55931092998654812619064132350812~hmac=04278fef6ffc6b97c892078c280eeb2e1222bd6715437577a160f9e25cbb0a42",
           "quality": "HD",
           "headers": "",
           "backupUrls": []
@@ -488,361 +488,6 @@
           "streamUrl": "https://cdn03lhr-n.tamashaweb.com:8087/appcast/ILT-S05-SVOD-abr/playlist.m3u8",
           "quality": "HD",
           "headers": "",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15421",
-      "category": "Live Events",
-      "eventName": "Botafogo vs Bahia",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Botafogo",
-        "teamB": "Bahia",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/1958/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1955/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Campeonato Brasileiro Série A",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/325/image/dark",
-        "isHot": 0,
-        "startTime": "2026/11/29 00:00:00 +0000",
-        "endTime": "2026/11/29 02:20:00 +0000"
-      },
-      "streams": []
-    },
-    {
-      "id": "15424",
-      "category": "Live Events",
-      "eventName": "Inter vs Genoa",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Inter",
-        "teamB": "Genoa",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2697/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2713/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Serie A",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-        "isHot": 0,
-        "startTime": "2026/11/28 19:45:00 +0000",
-        "endTime": "2026/11/28 22:05:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "PARAMOUNT+ HD",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/61294/load-playlist-multi?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        },
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.50/hls/giiiaaqqq.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15428",
-      "category": "Live Events",
-      "eventName": "Real Madrid vs Deportivo Alaves",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Real Madrid",
-        "teamB": "Deportivo Alavés",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2829/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2885/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "LaLiga",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-        "isHot": 1,
-        "startTime": "2026/11/28 20:00:00 +0000",
-        "endTime": "2026/11/28 22:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "ESPN DEPORTES HD",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/61298/load-playlist-multi?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        },
-        {
-          "channelName": "TAPMAD - AQ",
-          "streamUrl": "https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        },
-        {
-          "channelName": "HD SERVER",
-          "streamUrl": "https://www.rtmpcdn.com/live/migu5.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        },
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.44/hls/FNNN.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15430",
-      "category": "Live Events",
-      "eventName": "Le Havre vs RC Strasbourg",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Le Havre",
-        "teamB": "RC Strasbourg",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/1662/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1659/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Ligue 1",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
-        "isHot": 0,
-        "startTime": "2026/11/28 19:45:00 +0000",
-        "endTime": "2026/11/28 22:05:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.50/hls/F888AAAQQQQaaa.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15431",
-      "category": "Live Events",
-      "eventName": "Le Mans vs LOSC Lille",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Le Mans",
-        "teamB": "LOSC Lille",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/1672/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1643/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Ligue 1",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
-        "isHot": 0,
-        "startTime": "2026/11/28 19:45:00 +0000",
-        "endTime": "2026/11/28 22:05:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.50/hls/giii.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15432",
-      "category": "Live Events",
-      "eventName": "OGC Nice vs Troyes",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "OGC Nice",
-        "teamB": "Troyes",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/1661/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1652/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Ligue 1",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
-        "isHot": 0,
-        "startTime": "2026/11/28 19:45:00 +0000",
-        "endTime": "2026/11/28 22:05:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.50/hls/giiia.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15433",
-      "category": "Live Events",
-      "eventName": "Paris Saint-Germain vs Lorient",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Paris Saint-Germain",
-        "teamB": "Lorient",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/1644/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1656/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Ligue 1",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
-        "isHot": 0,
-        "startTime": "2026/11/28 19:45:00 +0000",
-        "endTime": "2026/11/28 22:05:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.50/hls/giiiaa.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15450",
-      "category": "Live Events",
-      "eventName": "VfL Osnabruck vs Hannover 96",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "VfL Osnabrück",
-        "teamB": "Hannover 96",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2581/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2541/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "2. Bundesliga",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
-        "isHot": 0,
-        "startTime": "2026/11/28 19:30:00 +0000",
-        "endTime": "2026/11/28 21:50:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.50/hls/F888AAAQQQQaa.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15453",
-      "category": "Live Events",
-      "eventName": "SC Cambuur vs Sparta Rotterdam",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "SC Cambuur",
-        "teamB": "Sparta Rotterdam",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2970/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2960/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "VriendenLoterij Eredivisie",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-        "isHot": 0,
-        "startTime": "2026/11/28 20:00:00 +0000",
-        "endTime": "2026/11/28 22:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.41/hls/CTTTAA.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15457",
-      "category": "Live Events",
-      "eventName": "Vitoria SC vs CF Estrela Amadora",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Vitória SC",
-        "teamB": "CF Estrela Amadora",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3009/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3035/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Liga Portugal Betclic",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
-        "isHot": 0,
-        "startTime": "2026/11/28 20:30:00 +0000",
-        "endTime": "2026/11/28 22:50:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.41/hls/CTTTAAA.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15462",
-      "category": "Live Events",
-      "eventName": "Real Valladolid vs Real Sociedad B",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Real Valladolid",
-        "teamB": "Real Sociedad B",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2831/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/24360/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "LaLiga 2",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-        "isHot": 0,
-        "startTime": "2026/11/28 20:00:00 +0000",
-        "endTime": "2026/11/28 22:20:00 +0000"
-      },
-      "streams": []
-    },
-    {
-      "id": "15465",
-      "category": "Live Events",
-      "eventName": "Palmeiras vs Estudiantes de La Plata",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Palmeiras",
-        "teamB": "Estudiantes de La Plata",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/1963/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3206/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "CONMEBOL Libertadores",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/384/image/dark",
-        "isHot": 0,
-        "startTime": "2026/11/28 20:00:00 +0000",
-        "endTime": "2026/11/28 22:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "HD SERVER",
-          "streamUrl": "https://www.rtmpcdn.com/live/67f42190-d55f-40cf-911e-5e69c1b5b5c4.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        },
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.41/hls/CTTTA.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
           "backupUrls": []
         }
       ]
