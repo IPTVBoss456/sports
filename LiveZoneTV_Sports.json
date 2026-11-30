@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-29T20:56:28.839129+00:00",
-  "total": 50,
+  "updatedAt": "2026-11-30T02:35:50.459799+00:00",
+  "total": 34,
   "events": [
     {
       "id": "591",
@@ -379,13 +379,6 @@
       },
       "streams": [
         {
-          "channelName": "TAPMAD - AQ",
-          "streamUrl": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
-          "quality": "HD",
-          "headers": "referer=https://tapmad.com/",
-          "backupUrls": []
-        },
-        {
           "channelName": "TEN SPORTS HD",
           "streamUrl": "https://live.msnetworks.net/ten-sports/master.m3u8",
           "quality": "HD",
@@ -393,36 +386,43 @@
           "backupUrls": []
         },
         {
-          "channelName": "SonyLiv - ENG",
-          "streamUrl": "https://sonymtmnew-akamaized.pages.dev/hls/live/2119931/cricodi_2811/ENG/master.m3u8",
+          "channelName": "TAPMAD - AQ",
+          "streamUrl": "https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8",
           "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0|Referer=https://www.sonyliv.com/|Origin=https://www.sonyliv.com|x-playback-session-id=4e7e8ab67b25f99a3193e4855a166b1e-1795914864510",
+          "headers": "",
+          "backupUrls": []
+        },
+        {
+          "channelName": "SonyLiv - ENG",
+          "streamUrl": "https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2911/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796030985~acl=/*~id=17417006822285409128635005486235~hmac=877dfc0ef47b9ebace13dddb648bcd0da2d822b4ba51388d8379b97884acf71a",
+          "quality": "HD",
+          "headers": "",
           "backupUrls": []
         },
         {
           "channelName": "SonyLiv - HIN",
-          "streamUrl": "https://sonymtmnew-akamaized.pages.dev/hls/live/2119921/cricodi_2811/HIN/master.m3u8",
+          "streamUrl": "https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2911/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796030985~acl=/*~id=17417006822285409128635005486235~hmac=877dfc0ef47b9ebace13dddb648bcd0da2d822b4ba51388d8379b97884acf71a",
           "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0|Referer=https://www.sonyliv.com/|Origin=https://www.sonyliv.com|x-playback-session-id=4e7e8ab67b25f99a3193e4855a166b1e-1795914864510",
+          "headers": "",
           "backupUrls": []
         },
         {
           "channelName": "SonyLiv - TEL",
-          "streamUrl": "https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2811/TEL/std_lrh-800300010.m3u8?hdnea=exp=1795950112~acl=/*~id=55931092998654812619064132350812~hmac=04278fef6ffc6b97c892078c280eeb2e1222bd6715437577a160f9e25cbb0a42",
+          "streamUrl": "https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2911/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796030985~acl=/*~id=17417006822285409128635005486235~hmac=877dfc0ef47b9ebace13dddb648bcd0da2d822b4ba51388d8379b97884acf71a",
           "quality": "HD",
           "headers": "",
           "backupUrls": []
         },
         {
           "channelName": "SonyLiv - TAM",
-          "streamUrl": "https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2811/TAM/std_lrh-800300010.m3u8?hdnea=exp=1795950112~acl=/*~id=55931092998654812619064132350812~hmac=04278fef6ffc6b97c892078c280eeb2e1222bd6715437577a160f9e25cbb0a42",
+          "streamUrl": "https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2911/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796030985~acl=/*~id=17417006822285409128635005486235~hmac=877dfc0ef47b9ebace13dddb648bcd0da2d822b4ba51388d8379b97884acf71a",
           "quality": "HD",
           "headers": "",
           "backupUrls": []
         },
         {
           "channelName": "SonyLiv - KAN",
-          "streamUrl": "https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2811/KAN/std_lrh-800300010.m3u8?hdnea=exp=1795950112~acl=/*~id=55931092998654812619064132350812~hmac=04278fef6ffc6b97c892078c280eeb2e1222bd6715437577a160f9e25cbb0a42",
+          "streamUrl": "https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2911/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796030985~acl=/*~id=17417006822285409128635005486235~hmac=877dfc0ef47b9ebace13dddb648bcd0da2d822b4ba51388d8379b97884acf71a",
           "quality": "HD",
           "headers": "",
           "backupUrls": []
@@ -456,88 +456,6 @@
           "backupUrls": []
         }
       ]
-    },
-    {
-      "id": "15468",
-      "category": "Live Events",
-      "eventName": "Borussia Dortmund vs Bayer 04 Leverkusen",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Borussia Dortmund",
-        "teamB": "Bayer 04 Leverkusen",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2673/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2681/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Bundesliga",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-        "isHot": 1,
-        "startTime": "2026/11/29 18:30:00 +0000",
-        "endTime": "2026/11/29 20:50:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/61436/load-playlist-multi?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        },
-        {
-          "channelName": "HD SERVER",
-          "streamUrl": "https://www.rtmpcdn.com/live/0fe23171-b649-4294-afd5-f21ddf346341.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        },
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.41/hls/QYYYAAAAAQQ.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15475",
-      "category": "Live Events",
-      "eventName": "Coritiba vs Flamengo",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Coritiba",
-        "teamB": "Flamengo",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/1982/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/5981/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Campeonato Brasileiro Série A",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/325/image/dark",
-        "isHot": 0,
-        "startTime": "2026/11/29 19:00:00 +0000",
-        "endTime": "2026/11/29 21:20:00 +0000"
-      },
-      "streams": []
-    },
-    {
-      "id": "15477",
-      "category": "Live Events",
-      "eventName": "Vitoria vs Santos",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Vitória",
-        "teamB": "Santos",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/1962/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1968/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Campeonato Brasileiro Série A",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/325/image/dark",
-        "isHot": 0,
-        "startTime": "2026/11/29 19:00:00 +0000",
-        "endTime": "2026/11/29 21:20:00 +0000"
-      },
-      "streams": []
     },
     {
       "id": "15478",
@@ -600,136 +518,6 @@
       "streams": []
     },
     {
-      "id": "15483",
-      "category": "Live Events",
-      "eventName": "AS Roma vs Monza",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "AS Roma",
-        "teamB": "Monza",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2702/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2729/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Serie A",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-        "isHot": 0,
-        "startTime": "2026/11/29 17:00:00 +0000",
-        "endTime": "2026/11/29 19:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "PARAMOUNT+ HD",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/61422/load-playlist-multi?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        },
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.41/hls/FUUUUAAAAAAQ.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15484",
-      "category": "Live Events",
-      "eventName": "Como vs Juventus",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Como",
-        "teamB": "Juventus",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2704/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2687/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Serie A",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-        "isHot": 0,
-        "startTime": "2026/11/29 19:45:00 +0000",
-        "endTime": "2026/11/29 22:05:00 +0000"
-      },
-      "streams": []
-    },
-    {
-      "id": "15487",
-      "category": "Live Events",
-      "eventName": "Real Sociedad vs Sevilla",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Real Sociedad",
-        "teamB": "Sevilla",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2824/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2833/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "LaLiga",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-        "isHot": 0,
-        "startTime": "2026/11/29 20:00:00 +0000",
-        "endTime": "2026/11/29 22:20:00 +0000"
-      },
-      "streams": []
-    },
-    {
-      "id": "15488",
-      "category": "Live Events",
-      "eventName": "Celta Vigo vs Villarreal",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Celta Vigo",
-        "teamB": "Villarreal",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2821/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2819/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "LaLiga",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-        "isHot": 0,
-        "startTime": "2026/11/29 17:30:00 +0000",
-        "endTime": "2026/11/29 19:50:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "ESPN DEPORTES HD",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/61424/load-playlist-multi?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        },
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.41/hls/FUUUUAAAAAAQQQQ.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15491",
-      "category": "Live Events",
-      "eventName": "Olympique Lyonnais vs AS Monaco",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Olympique Lyonnais",
-        "teamB": "AS Monaco",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/1649/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1653/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Ligue 1",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
-        "isHot": 0,
-        "startTime": "2026/11/29 19:45:00 +0000",
-        "endTime": "2026/11/29 22:05:00 +0000"
-      },
-      "streams": []
-    },
-    {
       "id": "15502",
       "category": "Live Events",
       "eventName": "FC Porto vs Sporting CP",
@@ -748,298 +536,6 @@
         "endTime": "2026/11/29 22:50:00 +0000"
       },
       "streams": []
-    },
-    {
-      "id": "15505",
-      "category": "Live Events",
-      "eventName": "Cadiz vs Cordoba",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Cádiz",
-        "teamB": "Córdoba",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4488/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2850/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "LaLiga 2",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-        "isHot": 0,
-        "startTime": "2026/11/29 17:30:00 +0000",
-        "endTime": "2026/11/29 19:50:00 +0000"
-      },
-      "streams": []
-    },
-    {
-      "id": "15506",
-      "category": "Live Events",
-      "eventName": "Almeria vs Sporting Gijon",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Almería",
-        "teamB": "Sporting Gijón",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2858/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2852/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "LaLiga 2",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-        "isHot": 0,
-        "startTime": "2026/11/29 20:00:00 +0000",
-        "endTime": "2026/11/29 22:20:00 +0000"
-      },
-      "streams": []
-    },
-    {
-      "id": "15508",
-      "category": "Live Events",
-      "eventName": "Houston Texans vs Baltimore Ravens",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Houston Texans",
-        "teamB": "Baltimore Ravens",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4324/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4413/image",
-        "eventCat": "American football",
-        "eventName": "American football",
-        "eventType": "NFL",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "isHot": 0,
-        "startTime": "2026/11/29 18:00:00 +0000",
-        "endTime": "2026/11/29 21:00:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/61404/load-playlist?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        },
-        {
-          "channelName": "HD SERVER",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/61430/load-playlist?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        },
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.55/hls/GGGGAAAQ.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15509",
-      "category": "Live Events",
-      "eventName": "Minnesota Vikings vs Atlanta Falcons",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Minnesota Vikings",
-        "teamB": "Atlanta Falcons",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4423/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4393/image",
-        "eventCat": "American football",
-        "eventName": "American football",
-        "eventType": "NFL",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "isHot": 0,
-        "startTime": "2026/11/29 18:00:00 +0000",
-        "endTime": "2026/11/29 21:00:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/61406/load-playlist?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        },
-        {
-          "channelName": "HD SERVER",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/61432/load-playlist?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        },
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.50/hls/GGGGAAAQAA.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15510",
-      "category": "Live Events",
-      "eventName": "Cincinnati Bengals vs New Orleans Saints",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Cincinnati Bengals",
-        "teamB": "New Orleans Saints",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4416/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4425/image",
-        "eventCat": "American football",
-        "eventName": "American football",
-        "eventType": "NFL",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "isHot": 0,
-        "startTime": "2026/11/29 18:00:00 +0000",
-        "endTime": "2026/11/29 21:00:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/61408/load-playlist?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        },
-        {
-          "channelName": "HD SERVER",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/61431/load-playlist?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        },
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.44/hls/GGGG.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15511",
-      "category": "Live Events",
-      "eventName": "Indianapolis Colts vs New York Giants",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Indianapolis Colts",
-        "teamB": "New York Giants",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4421/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4426/image",
-        "eventCat": "American football",
-        "eventName": "American football",
-        "eventType": "NFL",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "isHot": 0,
-        "startTime": "2026/11/29 18:00:00 +0000",
-        "endTime": "2026/11/29 21:00:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/61399/load-playlist?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        },
-        {
-          "channelName": "HD SERVER",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/61433/load-playlist?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        },
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.59/hls/GGGGA.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15512",
-      "category": "Live Events",
-      "eventName": "Miami Dolphins vs New York Jets",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Miami Dolphins",
-        "teamB": "New York Jets",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4287/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4427/image",
-        "eventCat": "American football",
-        "eventName": "American football",
-        "eventType": "NFL",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "isHot": 0,
-        "startTime": "2026/11/29 18:00:00 +0000",
-        "endTime": "2026/11/29 21:00:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/61401/load-playlist?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        },
-        {
-          "channelName": "HD SERVER",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/61434/load-playlist?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        },
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.59/hls/GGGGAA.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15513",
-      "category": "Live Events",
-      "eventName": "Jacksonville Jaguars vs Tennessee Titans",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Jacksonville Jaguars",
-        "teamB": "Tennessee Titans",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4386/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4431/image",
-        "eventCat": "American football",
-        "eventName": "American football",
-        "eventType": "NFL",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "isHot": 0,
-        "startTime": "2026/11/29 18:00:00 +0000",
-        "endTime": "2026/11/29 21:00:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/61410/load-playlist?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        },
-        {
-          "channelName": "HD SERVER",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/61435/load-playlist?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        },
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.50/hls/GGGGAAAQA.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
     },
     {
       "id": "15514",
