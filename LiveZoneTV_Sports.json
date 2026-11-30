@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-30T02:35:50.459799+00:00",
-  "total": 34,
+  "updatedAt": "2026-11-30T12:19:06.046005+00:00",
+  "total": 27,
   "events": [
     {
       "id": "591",
@@ -374,8 +374,8 @@
         "eventType": "ICC World Test Championship",
         "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
         "isHot": 0,
-        "startTime": "2026/11/29 22:00:11 +0000",
-        "endTime": "2026/11/30 06:00:16 +0000"
+        "startTime": "2026/11/30 22:00:38 +0000",
+        "endTime": "2026/12/01 06:00:42 +0000"
       },
       "streams": [
         {
@@ -426,6 +426,13 @@
           "quality": "HD",
           "headers": "",
           "backupUrls": []
+        },
+        {
+          "channelName": "LOW SERVER",
+          "streamUrl": "http://193.47.62.41/hls/viii.m3u8",
+          "quality": "HD",
+          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
+          "backupUrls": []
         }
       ]
     },
@@ -458,182 +465,6 @@
       ]
     },
     {
-      "id": "15478",
-      "category": "Live Events",
-      "eventName": "Internacional vs Red Bull Bragantino",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Internacional",
-        "teamB": "Red Bull Bragantino",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/1966/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1999/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Campeonato Brasileiro Série A",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/325/image/dark",
-        "isHot": 0,
-        "startTime": "2026/11/29 21:30:00 +0000",
-        "endTime": "2026/11/29 23:50:00 +0000"
-      },
-      "streams": []
-    },
-    {
-      "id": "15479",
-      "category": "Live Events",
-      "eventName": "Mirassol vs Athletico",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Mirassol",
-        "teamB": "Athletico",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/21982/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1967/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Campeonato Brasileiro Série A",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/325/image/dark",
-        "isHot": 0,
-        "startTime": "2026/11/29 21:30:00 +0000",
-        "endTime": "2026/11/29 23:50:00 +0000"
-      },
-      "streams": []
-    },
-    {
-      "id": "15480",
-      "category": "Live Events",
-      "eventName": "Atletico Mineiro vs Vasco da Gama",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Atlético Mineiro",
-        "teamB": "Vasco da Gama",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/1977/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1974/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Campeonato Brasileiro Série A",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/325/image/dark",
-        "isHot": 0,
-        "startTime": "2026/11/29 22:30:00 +0000",
-        "endTime": "2026/11/30 00:50:00 +0000"
-      },
-      "streams": []
-    },
-    {
-      "id": "15502",
-      "category": "Live Events",
-      "eventName": "FC Porto vs Sporting CP",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "FC Porto",
-        "teamB": "Sporting CP",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3002/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3001/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Liga Portugal Betclic",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
-        "isHot": 0,
-        "startTime": "2026/11/29 20:30:00 +0000",
-        "endTime": "2026/11/29 22:50:00 +0000"
-      },
-      "streams": []
-    },
-    {
-      "id": "15514",
-      "category": "Live Events",
-      "eventName": "Los Angeles Chargers vs New England Patriots",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Los Angeles Chargers",
-        "teamB": "New England Patriots",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4429/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4424/image",
-        "eventCat": "American football",
-        "eventName": "American football",
-        "eventType": "NFL",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "isHot": 0,
-        "startTime": "2026/11/29 21:05:00 +0000",
-        "endTime": "2026/11/30 00:05:00 +0000"
-      },
-      "streams": []
-    },
-    {
-      "id": "15515",
-      "category": "Live Events",
-      "eventName": "San Francisco 49ers vs Seattle Seahawks",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "San Francisco 49ers",
-        "teamB": "Seattle Seahawks",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4389/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4430/image",
-        "eventCat": "American football",
-        "eventName": "American football",
-        "eventType": "NFL",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "isHot": 0,
-        "startTime": "2026/11/29 21:25:00 +0000",
-        "endTime": "2026/11/30 00:25:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15516",
-      "category": "Live Events",
-      "eventName": "Arizona Cardinals vs Washington Commanders",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Arizona Cardinals",
-        "teamB": "Washington Commanders",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4412/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4432/image",
-        "eventCat": "American football",
-        "eventName": "American football",
-        "eventType": "NFL",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "isHot": 0,
-        "startTime": "2026/11/29 21:25:00 +0000",
-        "endTime": "2026/11/30 00:25:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15517",
-      "category": "Live Events",
-      "eventName": "Cleveland Browns vs Las Vegas Raiders",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Cleveland Browns",
-        "teamB": "Las Vegas Raiders",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4417/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4390/image",
-        "eventCat": "American football",
-        "eventName": "American football",
-        "eventType": "NFL",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "isHot": 0,
-        "startTime": "2026/11/30 01:20:00 +0000",
-        "endTime": "2026/11/30 04:20:00 +0000"
-      },
-      "streams": []
-    },
-    {
       "id": "15518",
       "category": "Live Events",
       "eventName": "Lecce vs Atalanta",
@@ -651,15 +482,7 @@
         "startTime": "2026/11/30 17:30:00 +0000",
         "endTime": "2026/11/30 19:50:00 +0000"
       },
-      "streams": [
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
+      "streams": []
     },
     {
       "id": "15519",
@@ -679,15 +502,7 @@
         "startTime": "2026/11/30 19:45:00 +0000",
         "endTime": "2026/11/30 22:05:00 +0000"
       },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
+      "streams": []
     },
     {
       "id": "15520",
@@ -707,15 +522,7 @@
         "startTime": "2026/11/30 20:00:00 +0000",
         "endTime": "2026/11/30 22:20:00 +0000"
       },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
+      "streams": []
     },
     {
       "id": "15521",
@@ -763,15 +570,7 @@
         "startTime": "2026/11/30 20:15:00 +0000",
         "endTime": "2026/11/30 22:35:00 +0000"
       },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
+      "streams": []
     },
     {
       "id": "15523",
@@ -791,15 +590,7 @@
         "startTime": "2026/11/30 19:30:00 +0000",
         "endTime": "2026/11/30 21:50:00 +0000"
       },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
+      "streams": []
     },
     {
       "id": "15524",
@@ -819,15 +610,7 @@
         "startTime": "2026/11/30 16:00:00 +0000",
         "endTime": "2026/11/30 18:20:00 +0000"
       },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
+      "streams": []
     },
     {
       "id": "15525",
@@ -847,15 +630,7 @@
         "startTime": "2026/11/30 18:00:00 +0000",
         "endTime": "2026/11/30 20:20:00 +0000"
       },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
+      "streams": []
     },
     {
       "id": "15526",
@@ -877,10 +652,10 @@
       },
       "streams": [
         {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "channelName": "LOW SERVER",
+          "streamUrl": "http://193.47.62.41/hls/ZJJJJAAA.m3u8",
           "quality": "HD",
-          "headers": "",
+          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
           "backupUrls": []
         }
       ]
@@ -905,10 +680,10 @@
       },
       "streams": [
         {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "channelName": "LOW SERVER",
+          "streamUrl": "http://193.47.62.41/hls/ZJJJJAAAQ.m3u8",
           "quality": "HD",
-          "headers": "",
+          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
           "backupUrls": []
         }
       ]
@@ -1070,6 +845,34 @@
         "isHot": 0,
         "startTime": "2026/11/30 15:30:00 +0000",
         "endTime": "2026/11/30 17:50:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "15534",
+      "category": "Live Events",
+      "eventName": "Tampa Bay Buccaneers vs Carolina Panthers",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Tampa Bay Buccaneers",
+        "teamB": "Carolina Panthers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4388/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4415/image",
+        "eventCat": "American football",
+        "eventName": "American football",
+        "eventType": "NFL",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/01 01:15:00 +0000",
+        "endTime": "2026/12/01 04:15:00 +0000"
       },
       "streams": [
         {
