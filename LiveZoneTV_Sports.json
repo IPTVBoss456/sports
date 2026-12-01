@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-30T12:19:06.046005+00:00",
-  "total": 27,
+  "updatedAt": "2026-12-01T02:46:09.517539+00:00",
+  "total": 41,
   "events": [
     {
       "id": "591",
@@ -149,7 +149,7 @@
       "streams": [
         {
           "channelName": "CRICFy LIVE",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/54800/load-playlist?",
+          "streamUrl": "https://chatgpt.hereisman.net/playlist/58315/load-playlist?",
           "quality": "HD",
           "headers": "Referer=https://gooz.aapmains.net",
           "backupUrls": []
@@ -170,9 +170,9 @@
         },
         {
           "channelName": "SD SERVER",
-          "streamUrl": "http://193.47.62.59/hls/K999QQ.m3u8?",
+          "streamUrl": "http://193.47.62.41/hls/TGGGAA.m3u8",
           "quality": "HD",
-          "headers": "Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc/",
+          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
           "backupUrls": []
         }
       ]
@@ -332,8 +332,8 @@
         "eventType": "Women's Big Bash League",
         "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/11163/image/dark",
         "isHot": 0,
-        "startTime": "2026/12/01 00:00:59 +0000",
-        "endTime": "2026/12/01 04:00:03 +0000"
+        "startTime": "2026/12/01 08:10:21 +0000",
+        "endTime": "2026/12/01 12:30:31 +0000"
       },
       "streams": [
         {
@@ -394,37 +394,37 @@
         },
         {
           "channelName": "SonyLiv - ENG",
-          "streamUrl": "https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2911/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796030985~acl=/*~id=17417006822285409128635005486235~hmac=877dfc0ef47b9ebace13dddb648bcd0da2d822b4ba51388d8379b97884acf71a",
+          "streamUrl": "https://sonymtmnew-akamaized.pages.dev/hls/live/2119931/cricodi_3011/ENG/master.m3u8",
           "quality": "HD",
-          "headers": "",
+          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0|Referer=https://www.sonyliv.com/|Origin=https://www.sonyliv.com|x-playback-session-id=a3414023b51799d854950c7cf84bb94e-1796074462828",
           "backupUrls": []
         },
         {
           "channelName": "SonyLiv - HIN",
-          "streamUrl": "https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2911/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796030985~acl=/*~id=17417006822285409128635005486235~hmac=877dfc0ef47b9ebace13dddb648bcd0da2d822b4ba51388d8379b97884acf71a",
+          "streamUrl": "https://sonymtmnew-akamaized.pages.dev/hls/live/2119921/cricodi_3011/HIN/master.m3u8",
           "quality": "HD",
-          "headers": "",
+          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0|Referer=https://www.sonyliv.com/|Origin=https://www.sonyliv.com|x-playback-session-id=a3414023b51799d854950c7cf84bb94e-1796074462828",
           "backupUrls": []
         },
         {
           "channelName": "SonyLiv - TEL",
-          "streamUrl": "https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2911/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796030985~acl=/*~id=17417006822285409128635005486235~hmac=877dfc0ef47b9ebace13dddb648bcd0da2d822b4ba51388d8379b97884acf71a",
+          "streamUrl": "https://sonymtmnew-akamaized.pages.dev/hls/live/mpchgp431f/mpchc77b/cricodi_3011-tel-1-ts-hls/master.m3u8",
           "quality": "HD",
-          "headers": "",
+          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0|Referer=https://www.sonyliv.com/|Origin=https://www.sonyliv.com|x-playback-session-id=a3414023b51799d854950c7cf84bb94e-1796074462828",
           "backupUrls": []
         },
         {
           "channelName": "SonyLiv - TAM",
-          "streamUrl": "https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2911/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796030985~acl=/*~id=17417006822285409128635005486235~hmac=877dfc0ef47b9ebace13dddb648bcd0da2d822b4ba51388d8379b97884acf71a",
+          "streamUrl": "https://sonymtmnew-akamaized.pages.dev/hls/live/mpchgp431f/mpchc857/cricodi_3011-tam-1-ts-hls/master.m3u8",
           "quality": "HD",
-          "headers": "",
+          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0|Referer=https://www.sonyliv.com/|Origin=https://www.sonyliv.com|x-playback-session-id=a3414023b51799d854950c7cf84bb94e-1796074462828",
           "backupUrls": []
         },
         {
           "channelName": "SonyLiv - KAN",
-          "streamUrl": "https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2911/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796030985~acl=/*~id=17417006822285409128635005486235~hmac=877dfc0ef47b9ebace13dddb648bcd0da2d822b4ba51388d8379b97884acf71a",
+          "streamUrl": "https://sonymtmnew-akamaized.pages.dev/hls/live/2119782/cricodi_3011/KAN/master.m3u8",
           "quality": "HD",
-          "headers": "",
+          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0|Referer=https://www.sonyliv.com/|Origin=https://www.sonyliv.com|x-playback-session-id=a3414023b51799d854950c7cf84bb94e-1796074462828",
           "backupUrls": []
         },
         {
@@ -451,405 +451,20 @@
         "eventLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
         "eventType": "International League T20",
         "isHot": 0,
-        "startTime": "2026/11/30 14:30:11 +0000",
-        "endTime": "2026/11/30 18:30:26 +0000"
+        "startTime": "2026/12/01 14:30:15 +0000",
+        "endTime": "2026/12/01 18:30:19 +0000"
       },
       "streams": [
+        {
+          "channelName": "UNITE8 HIN HD",
+          "streamUrl": "http://103.205.132.29:8081/Unite8-sports-1/index.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        },
         {
           "channelName": "TEN SPORTS HD",
           "streamUrl": "https://live.msnetworks.net/ten-sports/master.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15518",
-      "category": "Live Events",
-      "eventName": "Lecce vs Atalanta",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Lecce",
-        "teamB": "Atalanta",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2689/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2686/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Serie A",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-        "isHot": 0,
-        "startTime": "2026/11/30 17:30:00 +0000",
-        "endTime": "2026/11/30 19:50:00 +0000"
-      },
-      "streams": []
-    },
-    {
-      "id": "15519",
-      "category": "Live Events",
-      "eventName": "Cagliari vs AC Milan",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Cagliari",
-        "teamB": "AC Milan",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2719/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2692/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Serie A",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-        "isHot": 0,
-        "startTime": "2026/11/30 19:45:00 +0000",
-        "endTime": "2026/11/30 22:05:00 +0000"
-      },
-      "streams": []
-    },
-    {
-      "id": "15520",
-      "category": "Live Events",
-      "eventName": "Espanyol vs Getafe",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Espanyol",
-        "teamB": "Getafe",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2814/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2859/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "LaLiga",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-        "isHot": 0,
-        "startTime": "2026/11/30 20:00:00 +0000",
-        "endTime": "2026/11/30 22:20:00 +0000"
-      },
-      "streams": []
-    },
-    {
-      "id": "15521",
-      "category": "Live Events",
-      "eventName": "Casa Pia vs Sporting Braga",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Casa Pia",
-        "teamB": "Sporting Braga",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/36365/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2999/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Liga Portugal Betclic",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
-        "isHot": 0,
-        "startTime": "2026/11/30 20:15:00 +0000",
-        "endTime": "2026/11/30 22:35:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15522",
-      "category": "Live Events",
-      "eventName": "Benfica vs Famalicao",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Benfica",
-        "teamB": "Famalicão",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3006/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/49531/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Liga Portugal Betclic",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
-        "isHot": 0,
-        "startTime": "2026/11/30 20:15:00 +0000",
-        "endTime": "2026/11/30 22:35:00 +0000"
-      },
-      "streams": []
-    },
-    {
-      "id": "15523",
-      "category": "Live Events",
-      "eventName": "Real Oviedo vs Celta Fortuna",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Real Oviedo",
-        "teamB": "Celta Fortuna",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2851/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/24336/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "LaLiga 2",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-        "isHot": 0,
-        "startTime": "2026/11/30 19:30:00 +0000",
-        "endTime": "2026/11/30 21:50:00 +0000"
-      },
-      "streams": []
-    },
-    {
-      "id": "15524",
-      "category": "Live Events",
-      "eventName": "Goztepe vs Trabzonspor",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Göztepe",
-        "teamB": "Trabzonspor",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3054/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3051/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Trendyol Süper Lig",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
-        "isHot": 0,
-        "startTime": "2026/11/30 16:00:00 +0000",
-        "endTime": "2026/11/30 18:20:00 +0000"
-      },
-      "streams": []
-    },
-    {
-      "id": "15525",
-      "category": "Live Events",
-      "eventName": "Besiktas JK vs Galatasaray",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Beşiktaş JK",
-        "teamB": "Galatasaray",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3050/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3061/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Trendyol Süper Lig",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
-        "isHot": 0,
-        "startTime": "2026/11/30 18:00:00 +0000",
-        "endTime": "2026/11/30 20:20:00 +0000"
-      },
-      "streams": []
-    },
-    {
-      "id": "15526",
-      "category": "Live Events",
-      "eventName": "Croatia U17 vs Uruguay U17",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Croatia U17",
-        "teamB": "Uruguay U17",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/22594/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/37322/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "U17 World Championship",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
-        "isHot": 0,
-        "startTime": "2026/11/30 12:30:00 +0000",
-        "endTime": "2026/11/30 14:50:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.41/hls/ZJJJJAAA.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15527",
-      "category": "Live Events",
-      "eventName": "Italy U17 vs Tajikistan U17",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Italy U17",
-        "teamB": "Tajikistan U17",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/22616/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/229664/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "U17 World Championship",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
-        "isHot": 0,
-        "startTime": "2026/11/30 12:30:00 +0000",
-        "endTime": "2026/11/30 14:50:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.41/hls/ZJJJJAAAQ.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15528",
-      "category": "Live Events",
-      "eventName": "Brazil U17 vs Mozambique U17",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Brazil U17",
-        "teamB": "Mozambique U17",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/22586/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1126751/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "U17 World Championship",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
-        "isHot": 0,
-        "startTime": "2026/11/30 13:00:00 +0000",
-        "endTime": "2026/11/30 15:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15529",
-      "category": "Live Events",
-      "eventName": "Belgium U17 vs Saudi Arabia U17",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Belgium U17",
-        "teamB": "Saudi Arabia U17",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/22583/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/468403/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "U17 World Championship",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
-        "isHot": 0,
-        "startTime": "2026/11/30 13:30:00 +0000",
-        "endTime": "2026/11/30 15:50:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15530",
-      "category": "Live Events",
-      "eventName": "Ireland U17 vs Cote dIvoire U17",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Ireland U17",
-        "teamB": "Côte d'Ivoire U17",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/22476/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/48857/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "U17 World Championship",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
-        "isHot": 0,
-        "startTime": "2026/11/30 14:30:00 +0000",
-        "endTime": "2026/11/30 16:50:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15531",
-      "category": "Live Events",
-      "eventName": "Spain U17 vs Uzbekistan U17",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Spain U17",
-        "teamB": "Uzbekistan U17",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/22479/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/22662/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "U17 World Championship",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
-        "isHot": 0,
-        "startTime": "2026/11/30 15:30:00 +0000",
-        "endTime": "2026/11/30 17:50:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15532",
-      "category": "Live Events",
-      "eventName": "Mexico U17 vs Argentina U17",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Mexico U17",
-        "teamB": "Argentina U17",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/22629/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/22576/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "U17 World Championship",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
-        "isHot": 0,
-        "startTime": "2026/11/30 15:00:00 +0000",
-        "endTime": "2026/11/30 17:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15533",
-      "category": "Live Events",
-      "eventName": "Chile U17 vs Morocco U17",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Chile U17",
-        "teamB": "Morocco U17",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/48830/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/48862/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "U17 World Championship",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
-        "isHot": 0,
-        "startTime": "2026/11/30 15:30:00 +0000",
-        "endTime": "2026/11/30 17:50:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
           "quality": "HD",
           "headers": "",
           "backupUrls": []
@@ -873,6 +488,846 @@
         "isHot": 0,
         "startTime": "2026/12/01 01:15:00 +0000",
         "endTime": "2026/12/01 04:15:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://chatgpt.hereisman.net/playlist/61528/load-playlist?&.m3u8",
+          "quality": "HD",
+          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=https://gooz.aapmains.net/new-stream-embed/61528?ad=111|Origin=https://gooz.aapmains.net",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "15535",
+      "category": "Live Events",
+      "eventName": "Kashiwa Reysol vs Cong An Ha Noi",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Kashiwa Reysol",
+        "teamB": "Công An Hà Nội",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3140/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/193616/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "AFC Champions League Elite",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/01 10:00:00 +0000",
+        "endTime": "2026/12/01 12:20:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "15536",
+      "category": "Live Events",
+      "eventName": "Pohang Steelers vs Shanghai Port",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Pohang Steelers",
+        "teamB": "Shanghai Port",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/7650/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/41537/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "AFC Champions League Elite",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/01 10:00:00 +0000",
+        "endTime": "2026/12/01 12:20:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "15537",
+      "category": "Live Events",
+      "eventName": "Vissel Kobe vs Newcastle Jets",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Vissel Kobe",
+        "teamB": "Newcastle Jets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3146/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2934/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "AFC Champions League Elite",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/01 10:00:00 +0000",
+        "endTime": "2026/12/01 12:20:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "15538",
+      "category": "Live Events",
+      "eventName": "Beijing Guoan vs Ratchaburi",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Beijing Guoan",
+        "teamB": "Ratchaburi",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3376/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/85743/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "AFC Champions League Elite",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/01 12:15:00 +0000",
+        "endTime": "2026/12/01 14:35:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "15539",
+      "category": "Live Events",
+      "eventName": "Buriram United vs Kyoto Sanga FC",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Buriram United",
+        "teamB": "Kyoto Sanga FC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/34218/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3149/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "AFC Champions League Elite",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/01 12:15:00 +0000",
+        "endTime": "2026/12/01 14:35:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "15540",
+      "category": "Live Events",
+      "eventName": "Johor Darul Tazim vs Daejeon Hana Citizen",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Johor Darul Ta'zim",
+        "teamB": "Daejeon Hana Citizen",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3327/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/7645/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "AFC Champions League Elite",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/01 12:15:00 +0000",
+        "endTime": "2026/12/01 14:35:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "15541",
+      "category": "Live Events",
+      "eventName": "Holstein Kiel vs 1. FC Koln",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Holstein Kiel",
+        "teamB": "1. FC Köln",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2573/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2671/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "DFB Pokal",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/217/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/01 17:00:00 +0000",
+        "endTime": "2026/12/01 19:20:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "15542",
+      "category": "Live Events",
+      "eventName": "VfB Stuttgart vs SG Dynamo Dresden",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "VfB Stuttgart",
+        "teamB": "SG Dynamo Dresden",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2677/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2595/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "DFB Pokal",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/217/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/01 17:00:00 +0000",
+        "endTime": "2026/12/01 19:20:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "15543",
+      "category": "Live Events",
+      "eventName": "FC Bayern Munchen vs Hertha BSC",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "FC Bayern München",
+        "teamB": "Hertha BSC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2672/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2528/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "DFB Pokal",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/217/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/01 19:45:00 +0000",
+        "endTime": "2026/12/01 22:05:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "15544",
+      "category": "Live Events",
+      "eventName": "Borussia Mgladbach vs Darmstadt 98",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Borussia M'gladbach",
+        "teamB": "Darmstadt 98",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2527/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2576/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "DFB Pokal",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/217/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/01 19:45:00 +0000",
+        "endTime": "2026/12/01 22:05:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "15545",
+      "category": "Live Events",
+      "eventName": "Australia U17 vs Senegal U17",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Australia U17",
+        "teamB": "Senegal U17",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/22578/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/323076/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "U17 World Championship",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/01 12:30:00 +0000",
+        "endTime": "2026/12/01 14:50:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "15546",
+      "category": "Live Events",
+      "eventName": "Mali U17 vs Dominican Republic U17",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Mali U17",
+        "teamB": "Dominican Republic U17",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/203876/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/316489/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "U17 World Championship",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/01 12:30:00 +0000",
+        "endTime": "2026/12/01 14:50:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "15547",
+      "category": "Live Events",
+      "eventName": "South Korea U17 vs Japan U17",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "South Korea U17",
+        "teamB": "Japan U17",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/22652/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/22618/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "U17 World Championship",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/01 13:00:00 +0000",
+        "endTime": "2026/12/01 15:20:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "15548",
+      "category": "Live Events",
+      "eventName": "Serbia U17 vs China U17",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Serbia U17",
+        "teamB": "China U17",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/22478/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/468402/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "U17 World Championship",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/01 13:30:00 +0000",
+        "endTime": "2026/12/01 15:50:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "15549",
+      "category": "Live Events",
+      "eventName": "Greece U17 vs Ecuador U17",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Greece U17",
+        "teamB": "Ecuador U17",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/22607/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/48835/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "U17 World Championship",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/01 14:30:00 +0000",
+        "endTime": "2026/12/01 16:50:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "15550",
+      "category": "Live Events",
+      "eventName": "Egypt U17 vs Colombia U17",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Egypt U17",
+        "teamB": "Colombia U17",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/216077/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/22592/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "U17 World Championship",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/01 15:00:00 +0000",
+        "endTime": "2026/12/01 17:20:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "15551",
+      "category": "Live Events",
+      "eventName": "France U17 vs Uganda U17",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "France U17",
+        "teamB": "Uganda U17",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/22474/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1077159/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "U17 World Championship",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/01 15:30:00 +0000",
+        "endTime": "2026/12/01 17:50:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "15552",
+      "category": "Live Events",
+      "eventName": "Venezuela U17 vs Algeria U17",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Venezuela U17",
+        "teamB": "Algeria U17",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/48841/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/37321/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "U17 World Championship",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/01 15:30:00 +0000",
+        "endTime": "2026/12/01 17:50:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "15553",
+      "category": "Live Events",
+      "eventName": "Antequera vs Levante UD",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Antequera",
+        "teamB": "Levante UD",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/24323/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2849/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "Copa del Rey",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/01 18:00:00 +0000",
+        "endTime": "2026/12/01 20:20:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "15554",
+      "category": "Live Events",
+      "eventName": "Reus FC Reddis vs Real Racing Club",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Reus FC Reddis",
+        "teamB": "Real Racing Club",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/486292/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2835/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "Copa del Rey",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/01 18:00:00 +0000",
+        "endTime": "2026/12/01 20:20:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "15555",
+      "category": "Live Events",
+      "eventName": "Huesca vs Girona FC",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Huesca",
+        "teamB": "Girona FC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/24265/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/24264/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "Copa del Rey",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/01 18:30:00 +0000",
+        "endTime": "2026/12/01 20:50:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "15556",
+      "category": "Live Events",
+      "eventName": "Albacete Balompie vs UD Las Palmas",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Albacete Balompié",
+        "teamB": "UD Las Palmas",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2848/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/6577/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "Copa del Rey",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/01 19:00:00 +0000",
+        "endTime": "2026/12/01 21:20:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "15557",
+      "category": "Live Events",
+      "eventName": "SD Ponferradina vs FC Andorra",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "SD Ponferradina",
+        "teamB": "FC Andorra",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/6195/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/324871/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "Copa del Rey",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/01 19:00:00 +0000",
+        "endTime": "2026/12/01 21:20:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "15558",
+      "category": "Live Events",
+      "eventName": "CE Europa vs Rayo Vallecano",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "CE Europa",
+        "teamB": "Rayo Vallecano",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/135672/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2818/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "Copa del Rey",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/01 20:00:00 +0000",
+        "endTime": "2026/12/01 22:20:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "15559",
+      "category": "Live Events",
+      "eventName": "CD Extremadura vs Real Betis",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "CD Extremadura",
+        "teamB": "Real Betis",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/852868/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2816/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "Copa del Rey",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/01 20:00:00 +0000",
+        "endTime": "2026/12/01 22:20:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "15560",
+      "category": "Live Events",
+      "eventName": "FC Cartagena vs Elche",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "FC Cartagena",
+        "teamB": "Elche",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/24329/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2846/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "Copa del Rey",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/01 20:00:00 +0000",
+        "endTime": "2026/12/01 22:20:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "15561",
+      "category": "Live Events",
+      "eventName": "Numancia vs Athletic Club",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Numancia",
+        "teamB": "Athletic Club",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2855/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2825/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "Copa del Rey",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/01 20:00:00 +0000",
+        "endTime": "2026/12/01 22:20:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "15562",
+      "category": "Live Events",
+      "eventName": "Gimnastica Torrelavega vs Deportivo Alaves",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Gimnástica Torrelavega",
+        "teamB": "Deportivo Alavés",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/37052/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2885/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "Copa del Rey",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/01 20:00:00 +0000",
+        "endTime": "2026/12/01 22:20:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "15563",
+      "category": "Live Events",
+      "eventName": "Coventry City vs Ipswich Town",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Coventry City",
+        "teamB": "Ipswich Town",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/11/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/32/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "Premier League",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/01 20:00:00 +0000",
+        "endTime": "2026/12/01 22:20:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "15564",
+      "category": "Live Events",
+      "eventName": "Inter vs Genoa",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Inter",
+        "teamB": "Genoa",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2697/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2713/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "Coppa Italia",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/328/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/01 20:00:00 +0000",
+        "endTime": "2026/12/01 22:20:00 +0000"
       },
       "streams": [
         {
