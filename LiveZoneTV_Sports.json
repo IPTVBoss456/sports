@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-04T18:24:06.263708+00:00",
-  "total": 78,
+  "updatedAt": "2026-12-05T01:15:24.873158+00:00",
+  "total": 71,
   "events": [
     {
       "id": "591",
@@ -38,34 +38,6 @@
         {
           "channelName": "LOW SERVER",
           "streamUrl": "http://193.47.62.55/hls/DDDDAAA.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "866",
-      "category": "Live Events",
-      "eventName": "Motogp",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "eventName": "Motorsport",
-        "teamA": "MotoGP",
-        "teamB": "MotoGP",
-        "teamAFlag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhHudrhyphenhyphenOGNuEpCmd8k8vfTaJ7hTqEb6GemloDedieYFrvM5MJz639vioDvQnlHGBhvxsNBHSLg2ICSGot7LWGA2PDZqoc3W_A3Yu002I5JGUeQgTCG_UFhDRPSJr2E1blnBokZvTYkB6B2nJVeeUy6s28sW-XHRZzCW_J6SOGpaoXx0LB-CH-9iTf1ebc/s1600/1000009837.jpg",
-        "teamBFlag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhHudrhyphenhyphenOGNuEpCmd8k8vfTaJ7hTqEb6GemloDedieYFrvM5MJz639vioDvQnlHGBhvxsNBHSLg2ICSGot7LWGA2PDZqoc3W_A3Yu002I5JGUeQgTCG_UFhDRPSJr2E1blnBokZvTYkB6B2nJVeeUy6s28sW-XHRZzCW_J6SOGpaoXx0LB-CH-9iTf1ebc/s1600/1000009837.jpg",
-        "eventCat": "Motorsport",
-        "eventLogo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgiy9chJNhw1XEU4gM-u6aLV0OGAHC38TO344gN3HFWqeOk5068zqJsQOYTyud9BoDV44JPX0pT2Jr7iVFa-IHUrB80G5N76Q_jUG9qiKNF5Wehb0-DqS6tQ46OpeQFfPfq_K-6icHx6-EZxHj-9cTG5WaqhPNQcqeIOba-XGnMg7ybLyKfEIkFUH5iUg8/s1600/1000009835.png",
-        "isHot": 0,
-        "eventType": "MotoGP",
-        "startTime": "2026/11/29 10:00:46 +0000",
-        "endTime": "2026/11/29 15:45:10 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.44/hls/ziii.m3u8",
           "quality": "HD",
           "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
           "backupUrls": []
@@ -241,8 +213,8 @@
         "eventType": "ICC World Test Championship",
         "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/18833/image/dark",
         "isHot": 0,
-        "startTime": "2026/12/04 11:30:51 +0000",
-        "endTime": "2026/12/04 20:00:56 +0000"
+        "startTime": "2026/12/07 11:30:29 +0000",
+        "endTime": "2026/12/07 20:00:34 +0000"
       },
       "streams": [
         {
@@ -325,8 +297,8 @@
         "eventLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
         "eventType": "International League T20",
         "isHot": 0,
-        "startTime": "2026/12/04 14:30:07 +0000",
-        "endTime": "2026/12/04 18:30:13 +0000"
+        "startTime": "2026/12/05 14:30:14 +0000",
+        "endTime": "2026/12/05 18:30:18 +0000"
       },
       "streams": [
         {
@@ -430,153 +402,6 @@
       ]
     },
     {
-      "id": "15616",
-      "category": "Live Events",
-      "eventName": "Al-Nassr vs Al-Qadsiah",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Al-Nassr",
-        "teamB": "Al-Qadsiah",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/23400/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/56027/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Saudi Pro League",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/04 17:30:00 +0000",
-        "endTime": "2026/12/04 19:50:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "FOX SOCCER+ HD",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/61786/load-playlist-multi?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        },
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.41/hls/qaaaQQQ.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15619",
-      "category": "Live Events",
-      "eventName": "Japan U17 vs Colombia U17",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Japan U17",
-        "teamB": "Colombia U17",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/22618/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/22592/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "U17 World Championship",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/04 16:00:00 +0000",
-        "endTime": "2026/12/04 18:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.44/hls/gtgtgtAAA.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15621",
-      "category": "Live Events",
-      "eventName": "Galatasaray vs Caykur Rizespor",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Galatasaray",
-        "teamB": "Çaykur Rizespor",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3061/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3064/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Trendyol Süper Lig",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/04 17:00:00 +0000",
-        "endTime": "2026/12/04 19:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.50/hls/syyyQQQQ.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15622",
-      "category": "Live Events",
-      "eventName": "Arminia Bielefeld vs SG Dynamo Dresden",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Arminia Bielefeld",
-        "teamB": "SG Dynamo Dresden",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2540/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2595/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "2. Bundesliga",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/04 17:30:00 +0000",
-        "endTime": "2026/12/04 19:50:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.41/hls/qaaa.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15623",
-      "category": "Live Events",
-      "eventName": "Energie Cottbus vs VfL Osnabruck",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Energie Cottbus",
-        "teamB": "VfL Osnabrück",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2532/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2581/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "2. Bundesliga",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/04 17:30:00 +0000",
-        "endTime": "2026/12/04 19:50:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.41/hls/qaaaQ.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
       "id": "15624",
       "category": "Live Events",
       "eventName": "FC Bayern Munchen vs SC Paderborn 07",
@@ -594,7 +419,22 @@
         "startTime": "2026/12/04 19:30:00 +0000",
         "endTime": "2026/12/04 21:50:00 +0000"
       },
-      "streams": []
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://chatgpt.hereisman.net/playlist/61793/load-playlist-multi?",
+          "quality": "HD",
+          "headers": "Referer=https://gooz.aapmains.net",
+          "backupUrls": []
+        },
+        {
+          "channelName": "LOW SERVER",
+          "streamUrl": "http://193.47.62.55/hls/HUUU.m3u8",
+          "quality": "HD",
+          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
+          "backupUrls": []
+        }
+      ]
     },
     {
       "id": "15625",
@@ -614,7 +454,22 @@
         "startTime": "2026/12/04 19:45:00 +0000",
         "endTime": "2026/12/04 22:05:00 +0000"
       },
-      "streams": []
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://chatgpt.hereisman.net/playlist/61794/load-playlist-multi?",
+          "quality": "HD",
+          "headers": "Referer=https://gooz.aapmains.net",
+          "backupUrls": []
+        },
+        {
+          "channelName": "LOW SERVER",
+          "streamUrl": "http://193.47.62.41/hls/HUUUAAAQ.m3u8",
+          "quality": "HD",
+          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
+          "backupUrls": []
+        }
+      ]
     },
     {
       "id": "15626",
@@ -636,10 +491,17 @@
       },
       "streams": [
         {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "channelName": "FOX DEPORTES HD",
+          "streamUrl": "https://chatgpt.hereisman.net/playlist/61798/load-playlist-multi?",
           "quality": "HD",
-          "headers": "",
+          "headers": "Referer=https://gooz.aapmains.net",
+          "backupUrls": []
+        },
+        {
+          "channelName": "LOW SERVER",
+          "streamUrl": "http://193.47.62.50/hls/F777AAAAQ.m3u8",
+          "quality": "HD",
+          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
           "backupUrls": []
         }
       ]
@@ -662,7 +524,22 @@
         "startTime": "2026/12/04 19:45:00 +0000",
         "endTime": "2026/12/04 22:05:00 +0000"
       },
-      "streams": []
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://chatgpt.hereisman.net/playlist/61795/load-playlist-multi?",
+          "quality": "HD",
+          "headers": "Referer=https://gooz.aapmains.net",
+          "backupUrls": []
+        },
+        {
+          "channelName": "LOW SERVER",
+          "streamUrl": "http://193.47.62.44/hls/HUUUAAAQAAA.m3u8",
+          "quality": "HD",
+          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
+          "backupUrls": []
+        }
+      ]
     },
     {
       "id": "15628",
@@ -684,38 +561,17 @@
       },
       "streams": [
         {
-          "channelName": "SKY SPORTS EPL",
-          "streamUrl": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15629",
-      "category": "Live Events",
-      "eventName": "SC Telstar vs FC Groningen",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "SC Telstar",
-        "teamB": "FC Groningen",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2972/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2951/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "VriendenLoterij Eredivisie",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/04 19:00:00 +0000",
-        "endTime": "2026/12/04 21:20:00 +0000"
-      },
-      "streams": [
-        {
           "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "streamUrl": "https://chatgpt.hereisman.net/playlist/61797/load-playlist-multi?",
           "quality": "HD",
-          "headers": "",
+          "headers": "Referer=https://gooz.aapmains.net",
+          "backupUrls": []
+        },
+        {
+          "channelName": "LOW SERVER",
+          "streamUrl": "http://193.47.62.59/hls/F777AAA.m3u8",
+          "quality": "HD",
+          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
           "backupUrls": []
         }
       ]
@@ -738,7 +594,15 @@
         "startTime": "2026/12/04 20:15:00 +0000",
         "endTime": "2026/12/04 22:35:00 +0000"
       },
-      "streams": []
+      "streams": [
+        {
+          "channelName": "LOW SERVER",
+          "streamUrl": "http://193.47.62.50/hls/F777AAAAQQ.m3u8",
+          "quality": "HD",
+          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
+          "backupUrls": []
+        }
+      ]
     },
     {
       "id": "15631",
