@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-13T23:41:28.720580+00:00",
-  "total": 40,
+  "updatedAt": "2026-12-14T11:02:51.220280+00:00",
+  "total": 31,
   "events": [
     {
       "id": "1089",
@@ -429,15 +429,15 @@
         "eventLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
         "eventType": "Women's U19 Asia Cup",
         "isHot": 0,
-        "startTime": "2026/12/14 05:00:45 +0000",
+        "startTime": "2026/12/14 09:00:23 +0000",
         "endTime": "2026/12/14 13:00:49 +0000"
       },
       "streams": [
         {
           "channelName": "SonyLiv",
-          "streamUrl": "https://sonymtmnew-akamaized.pages.dev/hls/live/2005444/criclive1312/ENG/master.m3u8",
+          "streamUrl": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120306/criclive1412/ENG/master.m3u8",
           "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0|Referer=https://www.sonyliv.com/|Origin=https://www.sonyliv.com|x-playback-session-id=72bc6a2d0646409444553a273b7c40f4-1797150864588",
+          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0|Referer=https://www.sonyliv.com/|Origin=https://www.sonyliv.com|x-playback-session-id=5ae5f10e1f45daabd0410282d1a90c86-1797237262414",
           "backupUrls": []
         },
         {
@@ -455,439 +455,6 @@
           "backupUrls": []
         }
       ]
-    },
-    {
-      "id": "15909",
-      "category": "Live Events",
-      "eventName": "Cincinnati Bengals vs Kansas City Chiefs",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Cincinnati Bengals",
-        "teamB": "Kansas City Chiefs",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4416/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4422/image",
-        "eventCat": "American football",
-        "eventName": "American football",
-        "eventType": "NFL",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/13 18:00:00 +0000",
-        "endTime": "2026/12/13 21:00:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/62522/load-playlist?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        },
-        {
-          "channelName": "CRICFy NFL",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/62523/load-playlist?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15910",
-      "category": "Live Events",
-      "eventName": "Philadelphia Eagles vs Indianapolis Colts",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Philadelphia Eagles",
-        "teamB": "Indianapolis Colts",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4428/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4421/image",
-        "eventCat": "American football",
-        "eventName": "American football",
-        "eventType": "NFL",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/13 18:00:00 +0000",
-        "endTime": "2026/12/13 21:00:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/62530/load-playlist?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        },
-        {
-          "channelName": "CRICFy NFL",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/62529/load-playlist?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15911",
-      "category": "Live Events",
-      "eventName": "Baltimore Ravens vs Tampa Bay Buccaneers",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Baltimore Ravens",
-        "teamB": "Tampa Bay Buccaneers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4413/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4388/image",
-        "eventCat": "American football",
-        "eventName": "American football",
-        "eventType": "NFL",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/13 18:00:00 +0000",
-        "endTime": "2026/12/13 21:00:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/62537/load-playlist?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        },
-        {
-          "channelName": "CRICFy NFL",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/62538/load-playlist?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15912",
-      "category": "Live Events",
-      "eventName": "Miami Dolphins vs Chicago Bears",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Miami Dolphins",
-        "teamB": "Chicago Bears",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4287/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4391/image",
-        "eventCat": "American football",
-        "eventName": "American football",
-        "eventType": "NFL",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/13 18:00:00 +0000",
-        "endTime": "2026/12/13 21:00:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/62539/load-playlist?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        },
-        {
-          "channelName": "CRICFy NFL",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/62540/load-playlist?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15913",
-      "category": "Live Events",
-      "eventName": "New York Jets vs Denver Broncos",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "New York Jets",
-        "teamB": "Denver Broncos",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4427/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4418/image",
-        "eventCat": "American football",
-        "eventName": "American football",
-        "eventType": "NFL",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/13 18:00:00 +0000",
-        "endTime": "2026/12/13 21:00:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/62535/load-playlist?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        },
-        {
-          "channelName": "CRICFy NFL",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/62536/load-playlist?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15914",
-      "category": "Live Events",
-      "eventName": "Detroit Lions vs Tennessee Titans",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Detroit Lions",
-        "teamB": "Tennessee Titans",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4419/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4431/image",
-        "eventCat": "American football",
-        "eventName": "American football",
-        "eventType": "NFL",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/13 18:00:00 +0000",
-        "endTime": "2026/12/13 21:00:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/62549/load-playlist?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15915",
-      "category": "Live Events",
-      "eventName": "Washington Commanders vs Houston Texans",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Washington Commanders",
-        "teamB": "Houston Texans",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4432/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4324/image",
-        "eventCat": "American football",
-        "eventName": "American football",
-        "eventType": "NFL",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/13 18:00:00 +0000",
-        "endTime": "2026/12/13 21:00:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/62520/load-playlist?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        },
-        {
-          "channelName": "CRICFy NFL",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/62521/load-playlist?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15916",
-      "category": "Live Events",
-      "eventName": "Carolina Panthers vs New Orleans Saints",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Carolina Panthers",
-        "teamB": "New Orleans Saints",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4415/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4425/image",
-        "eventCat": "American football",
-        "eventName": "American football",
-        "eventType": "NFL",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/13 18:00:00 +0000",
-        "endTime": "2026/12/13 21:00:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/62541/load-playlist?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        },
-        {
-          "channelName": "CRICFy NFL",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/62542/load-playlist?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15917",
-      "category": "Live Events",
-      "eventName": "Cleveland Browns vs Atlanta Falcons",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Cleveland Browns",
-        "teamB": "Atlanta Falcons",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4417/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4393/image",
-        "eventCat": "American football",
-        "eventName": "American football",
-        "eventType": "NFL",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/13 18:00:00 +0000",
-        "endTime": "2026/12/13 21:00:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/62525/load-playlist?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        },
-        {
-          "channelName": "CRICFy NFL",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/62526/load-playlist?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15918",
-      "category": "Live Events",
-      "eventName": "Las Vegas Raiders vs Los Angeles Chargers",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Las Vegas Raiders",
-        "teamB": "Los Angeles Chargers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4390/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4429/image",
-        "eventCat": "American football",
-        "eventName": "American football",
-        "eventType": "NFL",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/13 21:05:00 +0000",
-        "endTime": "2026/12/14 00:05:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/62571/load-playlist?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        },
-        {
-          "channelName": "CRICFy NFL",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/62570/load-playlist?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15919",
-      "category": "Live Events",
-      "eventName": "San Francisco 49ers vs Los Angeles Rams",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "San Francisco 49ers",
-        "teamB": "Los Angeles Rams",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4389/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4387/image",
-        "eventCat": "American football",
-        "eventName": "American football",
-        "eventType": "NFL",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/13 21:25:00 +0000",
-        "endTime": "2026/12/14 00:25:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/62569/load-playlist?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        },
-        {
-          "channelName": "HD SERVER",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/62568/load-playlist?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15920",
-      "category": "Live Events",
-      "eventName": "Seattle Seahawks vs New York Giants",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Seattle Seahawks",
-        "teamB": "New York Giants",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4430/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4426/image",
-        "eventCat": "American football",
-        "eventName": "American football",
-        "eventType": "NFL",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/13 21:25:00 +0000",
-        "endTime": "2026/12/14 00:25:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/62566/load-playlist?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        },
-        {
-          "channelName": "CRICFy NFL",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/62567/load-playlist?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15921",
-      "category": "Live Events",
-      "eventName": "Green Bay Packers vs Buffalo Bills",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Green Bay Packers",
-        "teamB": "Buffalo Bills",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4420/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4414/image",
-        "eventCat": "American football",
-        "eventName": "American football",
-        "eventType": "NFL",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/14 01:20:00 +0000",
-        "endTime": "2026/12/14 04:20:00 +0000"
-      },
-      "streams": []
     },
     {
       "id": "15922",
@@ -944,249 +511,6 @@
           "backupUrls": []
         }
       ]
-    },
-    {
-      "id": "15930",
-      "category": "Live Events",
-      "eventName": "Crystal Palace vs Manchester United",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Crystal Palace",
-        "teamB": "Manchester United",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/7/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/35/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Premier League",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "isHot": 1,
-        "startTime": "2026/12/13 19:00:00 +0000",
-        "endTime": "2026/12/13 21:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/62565/load-playlist-multi?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        },
-        {
-          "channelName": "HD SERVER",
-          "streamUrl": "https://hdl4.hzzdkj.cn/live/82872931.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        },
-        {
-          "channelName": "CRICFy FAST",
-          "streamUrl": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558631_gqzm.m3u8?auth_key=1797191221-0-0-58b3c21c9c5c0a822cb16ffeba7673c6&token=33eea838257434d4&device=4&platform=rrty",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        },
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "https://hdl4.hzzdkj.cn/live/82872931.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15931",
-      "category": "Live Events",
-      "eventName": "SV Werder Bremen vs Bayer 04 Leverkusen",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "SV Werder Bremen",
-        "teamB": "Bayer 04 Leverkusen",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2534/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2681/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Bundesliga",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/13 18:30:00 +0000",
-        "endTime": "2026/12/13 20:50:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/62560/load-playlist-multi?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        },
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.44/hls/YCCCAAAAA.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15935",
-      "category": "Live Events",
-      "eventName": "SSC Napoli vs AC Milan",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "SSC Napoli",
-        "teamB": "AC Milan",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2714/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2692/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Serie A",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/13 19:45:00 +0000",
-        "endTime": "2026/12/13 22:05:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/62572/load-playlist-multi?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        },
-        {
-          "channelName": "HD SERVER",
-          "streamUrl": "https://hdl4.hzzdkj.cn/live/95148614.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        },
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.44/hls/F222A.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15939",
-      "category": "Live Events",
-      "eventName": "Real Madrid vs Osasuna",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Real Madrid",
-        "teamB": "Osasuna",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2829/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2820/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "LaLiga",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-        "isHot": 1,
-        "startTime": "2026/12/13 20:00:00 +0000",
-        "endTime": "2026/12/13 22:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "ESPN DEPORTES HD",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/62575/load-playlist-multi?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        },
-        {
-          "channelName": "TAPMAD - AQ",
-          "streamUrl": "https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        },
-        {
-          "channelName": "HD SERVER",
-          "streamUrl": "https://hdl4.hzzdkj.cn/live/54462271.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        },
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.48/hls/GGGG.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15942",
-      "category": "Live Events",
-      "eventName": "Olympique Lyonnais vs Olympique de Marseille",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Olympique Lyonnais",
-        "teamB": "Olympique de Marseille",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/1649/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1641/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Ligue 1",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/13 19:45:00 +0000",
-        "endTime": "2026/12/13 22:05:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.44/hls/F222AA.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15950",
-      "category": "Live Events",
-      "eventName": "AFC Ajax vs SC Cambuur",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "AFC Ajax",
-        "teamB": "SC Cambuur",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2953/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2970/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "VriendenLoterij Eredivisie",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/13 19:00:00 +0000",
-        "endTime": "2026/12/13 21:20:00 +0000"
-      },
-      "streams": []
-    },
-    {
-      "id": "15956",
-      "category": "Live Events",
-      "eventName": "Real Valladolid vs CD Tenerife",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Real Valladolid",
-        "teamB": "CD Tenerife",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2831/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2822/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "LaLiga 2",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/13 20:00:00 +0000",
-        "endTime": "2026/12/13 22:20:00 +0000"
-      },
-      "streams": []
     },
     {
       "id": "15960",
@@ -1373,6 +697,314 @@
         "isHot": 0,
         "startTime": "2026/12/14 17:00:00 +0000",
         "endTime": "2026/12/14 19:20:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "15967",
+      "category": "Live Events",
+      "eventName": "Al-Ahli vs Al-Ettifaq",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Al-Ahli",
+        "teamB": "Al-Ettifaq",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/34469/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/34318/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "Saudi Pro League",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/15 17:30:00 +0000",
+        "endTime": "2026/12/15 19:50:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "15968",
+      "category": "Live Events",
+      "eventName": "Al-Hazem vs Al-Qadsiah",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Al-Hazem",
+        "teamB": "Al-Qadsiah",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/168086/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/56027/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "Saudi Pro League",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/15 14:50:00 +0000",
+        "endTime": "2026/12/15 17:10:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "15969",
+      "category": "Live Events",
+      "eventName": "Manchester City vs Bradford City",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Manchester City",
+        "teamB": "Bradford City",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/17/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/22/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "EFL Cup",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/21/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/15 20:00:00 +0000",
+        "endTime": "2026/12/15 22:20:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "15970",
+      "category": "Live Events",
+      "eventName": "Bologna vs Palermo",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Bologna",
+        "teamB": "Palermo",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2685/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2715/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "Coppa Italia",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/328/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/15 20:00:00 +0000",
+        "endTime": "2026/12/15 22:20:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "15971",
+      "category": "Live Events",
+      "eventName": "CE Europa vs Malaga CF",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "CE Europa",
+        "teamB": "Málaga CF",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/135672/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2830/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "Copa del Rey",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/15 18:00:00 +0000",
+        "endTime": "2026/12/15 20:20:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "15972",
+      "category": "Live Events",
+      "eventName": "Zamora CF vs Real Betis",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Zamora CF",
+        "teamB": "Real Betis",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/24379/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2816/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "Copa del Rey",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/15 18:00:00 +0000",
+        "endTime": "2026/12/15 20:20:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "15973",
+      "category": "Live Events",
+      "eventName": "Antequera vs Villarreal",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Antequera",
+        "teamB": "Villarreal",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/24323/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2819/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "Copa del Rey",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/15 20:00:00 +0000",
+        "endTime": "2026/12/15 22:20:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "15974",
+      "category": "Live Events",
+      "eventName": "FC Cartagena vs Sevilla",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "FC Cartagena",
+        "teamB": "Sevilla",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/24329/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2833/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "Copa del Rey",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/15 20:00:00 +0000",
+        "endTime": "2026/12/15 22:20:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "15975",
+      "category": "Live Events",
+      "eventName": "Real Zaragoza vs FC Barcelona",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Real Zaragoza",
+        "teamB": "FC Barcelona",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2815/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2817/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "Copa del Rey",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/15 20:00:00 +0000",
+        "endTime": "2026/12/15 22:20:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "15976",
+      "category": "Live Events",
+      "eventName": "Paris Saint-Germain vs Mamelodi Sundowns",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Paris Saint-Germain",
+        "teamB": "Mamelodi Sundowns",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/1644/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/7665/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "FIFA Intercontinental Cup",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/23674/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/16 16:00:00 +0000",
+        "endTime": "2026/12/16 18:20:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "15977",
+      "category": "Live Events",
+      "eventName": "Jacksonville Jaguars vs Pittsburgh Steelers",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Jacksonville Jaguars",
+        "teamB": "Pittsburgh Steelers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4386/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4345/image",
+        "eventCat": "American football",
+        "eventName": "American football",
+        "eventType": "NFL",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/15 01:15:00 +0000",
+        "endTime": "2026/12/15 04:15:00 +0000"
       },
       "streams": [
         {
