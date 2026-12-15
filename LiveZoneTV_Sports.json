@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-14T11:02:51.220280+00:00",
-  "total": 31,
+  "updatedAt": "2026-12-15T08:36:09.064753+00:00",
+  "total": 24,
   "events": [
     {
       "id": "1089",
@@ -73,8 +73,8 @@
         "eventLogo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/WWE_Logo.svg/2243px-WWE_Logo.svg.png",
         "isHot": 0,
         "eventType": "Monday Night RAW",
-        "startTime": "2026/12/15 00:00:05 +0000",
-        "endTime": "2026/12/15 03:00:07 +0000"
+        "startTime": "2026/12/22 00:00:26 +0000",
+        "endTime": "2026/12/22 03:00:29 +0000"
       },
       "streams": [
         {
@@ -178,8 +178,8 @@
         "eventLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
         "eventType": "International League T20",
         "isHot": 0,
-        "startTime": "2026/12/14 14:30:41 +0000",
-        "endTime": "2026/12/14 18:30:45 +0000"
+        "startTime": "2026/12/16 14:30:41 +0000",
+        "endTime": "2026/12/16 18:30:45 +0000"
       },
       "streams": [
         {
@@ -262,8 +262,8 @@
         "eventType": "Twenty20 International Women",
         "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",
         "isHot": 0,
-        "startTime": "2026/12/14 18:00:09 +0000",
-        "endTime": "2026/12/15 02:00:14 +0000"
+        "startTime": "2026/12/15 18:00:36 +0000",
+        "endTime": "2026/12/16 02:00:40 +0000"
       },
       "streams": []
     },
@@ -324,15 +324,15 @@
         "eventType": "Twenty20 International Women",
         "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",
         "isHot": 0,
-        "startTime": "2026/12/15 03:00:58 +0000",
-        "endTime": "2026/12/15 07:00:03 +0000"
+        "startTime": "2026/12/17 22:00:23 +0000",
+        "endTime": "2026/12/18 06:00:27 +0000"
       },
       "streams": [
         {
           "channelName": "SonyLiv",
-          "streamUrl": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120301/criclive1112/ENG/master.m3u8",
+          "streamUrl": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120301/criclive1512/ENG/master.m3u8",
           "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0|Referer=https://www.sonyliv.com/|Origin=https://www.sonyliv.com|x-playback-session-id=c1c528ec1374e110eebae039e13ad2bc-1797033263692",
+          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0|Referer=https://www.sonyliv.com/|Origin=https://www.sonyliv.com|x-playback-session-id=04f0e786126efc56d7b5f43ffbf6df62-1797302064560",
           "backupUrls": []
         }
       ]
@@ -404,15 +404,7 @@
         "startTime": "2026/12/15 04:30:00 +0000",
         "endTime": "2026/12/15 13:00:14 +0000"
       },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
+      "streams": []
     },
     {
       "id": "15803",
@@ -429,15 +421,15 @@
         "eventLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
         "eventType": "Women's U19 Asia Cup",
         "isHot": 0,
-        "startTime": "2026/12/14 09:00:23 +0000",
-        "endTime": "2026/12/14 13:00:49 +0000"
+        "startTime": "2026/12/15 05:00:17 +0000",
+        "endTime": "2026/12/15 13:00:21 +0000"
       },
       "streams": [
         {
           "channelName": "SonyLiv",
-          "streamUrl": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120306/criclive1412/ENG/master.m3u8",
+          "streamUrl": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120303/criclive1512/ENG/master.m3u8",
           "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0|Referer=https://www.sonyliv.com/|Origin=https://www.sonyliv.com|x-playback-session-id=5ae5f10e1f45daabd0410282d1a90c86-1797237262414",
+          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0|Referer=https://www.sonyliv.com/|Origin=https://www.sonyliv.com|x-playback-session-id=be6e0f6e3795f9aa6c0fdf8ddb7ca47e-1797310464567",
           "backupUrls": []
         },
         {
@@ -476,8 +468,15 @@
       },
       "streams": [
         {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "channelName": "SKY CRICKET - AQ",
+          "streamUrl": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
+          "quality": "HD",
+          "headers": "user-agent=Mozilla",
+          "backupUrls": []
+        },
+        {
+          "channelName": "TAPMAD - AQ",
+          "streamUrl": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
           "quality": "HD",
           "headers": "",
           "backupUrls": []
@@ -501,202 +500,6 @@
         "isHot": 0,
         "startTime": "2026/12/16 08:15:00 +0000",
         "endTime": "2026/12/16 12:15:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15960",
-      "category": "Live Events",
-      "eventName": "Hull City vs Tottenham Hotspur",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Hull City",
-        "teamB": "Tottenham Hotspur",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/96/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/33/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Premier League",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/14 20:00:00 +0000",
-        "endTime": "2026/12/14 22:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15961",
-      "category": "Live Events",
-      "eventName": "Atalanta vs Genoa",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Atalanta",
-        "teamB": "Genoa",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2686/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2713/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Serie A",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/14 17:30:00 +0000",
-        "endTime": "2026/12/14 19:50:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15962",
-      "category": "Live Events",
-      "eventName": "Juventus vs Monza",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Juventus",
-        "teamB": "Monza",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2687/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2729/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Serie A",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/14 19:45:00 +0000",
-        "endTime": "2026/12/14 22:05:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15963",
-      "category": "Live Events",
-      "eventName": "Espanyol vs Celta Vigo",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Espanyol",
-        "teamB": "Celta Vigo",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2814/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2821/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "LaLiga",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/14 20:00:00 +0000",
-        "endTime": "2026/12/14 22:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15964",
-      "category": "Live Events",
-      "eventName": "Benfica vs Sporting Braga",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Benfica",
-        "teamB": "Sporting Braga",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3006/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2999/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Liga Portugal Betclic",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/14 20:15:00 +0000",
-        "endTime": "2026/12/14 22:35:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15965",
-      "category": "Live Events",
-      "eventName": "CD Eldense vs FC Andorra",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "CD Eldense",
-        "teamB": "FC Andorra",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/47321/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/324871/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "LaLiga 2",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/14 19:30:00 +0000",
-        "endTime": "2026/12/14 21:50:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15966",
-      "category": "Live Events",
-      "eventName": "Gaziantep FK vs Besiktas JK",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Gaziantep FK",
-        "teamB": "Beşiktaş JK",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/5138/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3050/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Trendyol Süper Lig",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/14 17:00:00 +0000",
-        "endTime": "2026/12/14 19:20:00 +0000"
       },
       "streams": [
         {
@@ -989,22 +792,22 @@
       ]
     },
     {
-      "id": "15977",
+      "id": "15978",
       "category": "Live Events",
-      "eventName": "Jacksonville Jaguars vs Pittsburgh Steelers",
+      "eventName": "South Africa vs England",
       "status": "UPCOMING",
       "eventInfo": {
-        "teamA": "Jacksonville Jaguars",
-        "teamB": "Pittsburgh Steelers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4386/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4345/image",
-        "eventCat": "American football",
-        "eventName": "American football",
-        "eventType": "NFL",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "teamA": "South Africa",
+        "teamB": "England",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187747/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187757/image",
+        "eventCat": "Cricket",
+        "eventName": "Cricket",
+        "eventType": "Basil D'Oliveira Trophy",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/18699/image/dark",
         "isHot": 0,
-        "startTime": "2026/12/15 01:15:00 +0000",
-        "endTime": "2026/12/15 04:15:00 +0000"
+        "startTime": "2026/12/17 08:00:00 +0000",
+        "endTime": "2026/12/17 16:00:42 +0000"
       },
       "streams": [
         {
