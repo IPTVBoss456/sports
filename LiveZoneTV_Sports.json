@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T03:56:58.063899+00:00",
+  "updatedAt": "2026-12-16T15:16:20.761234+00:00",
   "total": 37,
   "events": [
     {
@@ -364,22 +364,8 @@
           "backupUrls": []
         },
         {
-          "channelName": "JIO HOTSTAR - IN",
-          "streamUrl": "https://jcevents.hotstar.com/bpk-tv/3e2fc1dd48093e6be356a1120c941e84/JioHotstar/3e2fc1dd48093e6be356a1120c941e84.m3u8",
-          "quality": "HD",
-          "headers": "Cookie=hdntl=exp=1797187456~acl=%2f*~id=7160a7e9d807ba8dfa72390d3ef66705~data=hdntl~hmac=2236c00dc923280d29d4385d64b544f3be66a3fa0d241395bfbe38442c326640|Referer=https://www.hotstar.com/|Origin=https://www.hotstar.com",
-          "backupUrls": []
-        },
-        {
-          "channelName": "START SPORTS - IN",
-          "streamUrl": "https://jiotvpllive.cdn.jio.com/bpk-tv/StarSportsHD2Hin_BTS/WDVLive/index.mpd?",
-          "quality": "HD",
-          "headers": "Cookie=%5F%5Fhdnea%5F%5F=st=1797146736~exp=1797168336~acl=/bpk-tv/StarSportsHD2Hin_BTS/WDVLive/*~hmac=9c2a805ff21e33eee916fdc81a9e1b7009033fec77bb6737578d5927698cbf96|drmScheme=clearkey|drmLicense=8e48435ba038548299ee73fef998535d:b89d18e54ad2b5576c27c3259db19a3e,5b50f11a09a15275b5742ef2d6e001e0:9b9ce35c8d91340939031aba5e433991",
-          "backupUrls": []
-        },
-        {
           "channelName": "FANCODE - IN",
-          "streamUrl": "https://in-mc-vod.fancode.com/mumbai/4251161_english_hls_fdc063b21b37783_1ta-di_h264/index.m3u8",
+          "streamUrl": "https://in-mc-vod.fancode.com/mumbai/4251162_english_hls_7713744bb573888_1ta-di_h264/index.m3u8",
           "quality": "HD",
           "headers": "",
           "backupUrls": []
@@ -421,50 +407,15 @@
         "eventLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
         "eventType": "Women's U19 Asia Cup",
         "isHot": 0,
-        "startTime": "2026/12/16 05:00:39 +0000",
-        "endTime": "2026/12/16 13:00:44 +0000"
+        "startTime": "2026/12/18 05:00:01 +0000",
+        "endTime": "2026/12/18 13:00:05 +0000"
       },
       "streams": [
         {
           "channelName": "SonyLiv",
-          "streamUrl": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120308/criclive1512/ENG/master.m3u8",
+          "streamUrl": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120300/criclive1612/ENG/master.m3u8",
           "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0|Referer=https://www.sonyliv.com/|Origin=https://www.sonyliv.com|x-playback-session-id=d5089843215f34550f218e4d91486210-1797323664568",
-          "backupUrls": []
-        },
-        {
-          "channelName": "T SPORTS HD",
-          "streamUrl": "http://103.209.196.22:84/feed1001/index.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "15923",
-      "category": "Live Events",
-      "eventName": "Sydney Thunder vs Adelaide Strikers",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Sydney Thunder",
-        "teamB": "Adelaide Strikers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187758/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187763/image",
-        "eventCat": "Cricket",
-        "eventName": "Cricket",
-        "eventType": "Big Bash League",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/16 08:15:00 +0000",
-        "endTime": "2026/12/16 12:15:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
+          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0|Referer=https://www.sonyliv.com/|Origin=https://www.sonyliv.com|x-playback-session-id=7b0646982bf3e3dea46b56e2bbc9dae3-1797410066255",
           "backupUrls": []
         }
       ]
@@ -489,10 +440,10 @@
       },
       "streams": [
         {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "channelName": "LOW SERVER",
+          "streamUrl": "http://193.47.62.44/hls/FYYYY.m3u8",
           "quality": "HD",
-          "headers": "",
+          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
           "backupUrls": []
         }
       ]
@@ -541,9 +492,24 @@
         "eventType": "IPL Auction 2027",
         "isHot": 0,
         "startTime": "2026/12/16 05:00:12 +0000",
-        "endTime": "2026/12/16 17:56:15 +0000"
+        "endTime": "2026/12/16 13:50:36 +0000"
       },
-      "streams": []
+      "streams": [
+        {
+          "channelName": "STAR ENGLISH HD",
+          "streamUrl": "https://spchown.bondsplive.site/852142/logosp.webp??",
+          "quality": "HD",
+          "headers": "Referer=https://xlz.domainkqt.cc/",
+          "backupUrls": []
+        },
+        {
+          "channelName": "STAR HINDI HD",
+          "streamUrl": "https://spchown.bondsplive.site/852143/logosp.webp??",
+          "quality": "HD",
+          "headers": "Referer=https://xlz.domainkqt.cc/",
+          "backupUrls": []
+        }
+      ]
     },
     {
       "id": "15980",
@@ -566,9 +532,16 @@
       "streams": [
         {
           "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "streamUrl": "https://live3979.zundrixmediapipeline.com/live/channel18.m3u8?",
           "quality": "HD",
-          "headers": "",
+          "headers": "Referer=https://xlz.domainkqt.cc/",
+          "backupUrls": []
+        },
+        {
+          "channelName": "LOW SERVER",
+          "streamUrl": "http://193.47.62.41/hls/JRRRAAAAAQQQ.m3u8",
+          "quality": "HD",
+          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
           "backupUrls": []
         }
       ]
@@ -594,9 +567,16 @@
       "streams": [
         {
           "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "streamUrl": "https://live3979.zundrixmediapipeline.com/live/channel16.m3u8?",
           "quality": "HD",
-          "headers": "",
+          "headers": "Referer=https://xlz.domainkqt.cc/",
+          "backupUrls": []
+        },
+        {
+          "channelName": "LOW SERVER",
+          "streamUrl": "http://193.47.62.41/hls/HHVV.m3u8",
+          "quality": "HD",
+          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
           "backupUrls": []
         }
       ]
@@ -621,10 +601,10 @@
       },
       "streams": [
         {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "channelName": "LOW SERVER",
+          "streamUrl": "http://193.47.62.41/hls/HIIIIA.m3u8",
           "quality": "HD",
-          "headers": "",
+          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
           "backupUrls": []
         }
       ]
@@ -731,15 +711,7 @@
         "startTime": "2026/12/16 20:00:00 +0000",
         "endTime": "2026/12/16 22:20:00 +0000"
       },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
+      "streams": []
     },
     {
       "id": "15987",
@@ -843,15 +815,7 @@
         "startTime": "2026/12/16 20:00:00 +0000",
         "endTime": "2026/12/16 22:20:00 +0000"
       },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
+      "streams": []
     },
     {
       "id": "15991",
@@ -871,15 +835,7 @@
         "startTime": "2026/12/16 19:30:00 +0000",
         "endTime": "2026/12/16 21:50:00 +0000"
       },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
+      "streams": []
     },
     {
       "id": "15992",
@@ -899,15 +855,7 @@
         "startTime": "2026/12/16 20:00:00 +0000",
         "endTime": "2026/12/16 22:20:00 +0000"
       },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
+      "streams": []
     },
     {
       "id": "15993",
@@ -927,15 +875,7 @@
         "startTime": "2026/12/16 20:00:00 +0000",
         "endTime": "2026/12/16 22:20:00 +0000"
       },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
+      "streams": []
     },
     {
       "id": "15994",
@@ -1150,6 +1090,34 @@
         "isHot": 0,
         "startTime": "2026/12/16 20:00:00 +0000",
         "endTime": "2026/12/16 22:20:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16002",
+      "category": "Live Events",
+      "eventName": "Los Angeles Chargers vs San Francisco 49ers",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Los Angeles Chargers",
+        "teamB": "San Francisco 49ers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4429/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4389/image",
+        "eventCat": "American football",
+        "eventName": "American football",
+        "eventType": "NFL",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/18 01:15:00 +0000",
+        "endTime": "2026/12/18 04:15:00 +0000"
       },
       "streams": [
         {
