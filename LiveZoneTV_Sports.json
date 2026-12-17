@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T09:26:49.577439+00:00",
-  "total": 40,
+  "updatedAt": "2026-12-17T15:59:38.328090+00:00",
+  "total": 39,
   "events": [
     {
       "id": "1089",
@@ -511,9 +511,16 @@
       "streams": [
         {
           "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "streamUrl": "https://live3979.zundrixmediapipeline.com/live/channel11.m3u8?",
           "quality": "HD",
-          "headers": "",
+          "headers": "Referer=https://xlz.domainkqt.cc/",
+          "backupUrls": []
+        },
+        {
+          "channelName": "LOW SERVER",
+          "streamUrl": "http://193.47.62.59/hls/VEEEQQQQAA.m3u8",
+          "quality": "HD",
+          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
           "backupUrls": []
         }
       ]
@@ -539,9 +546,16 @@
       "streams": [
         {
           "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "streamUrl": "https://live3979.zundrixmediapipeline.com/live/channel2.m3u8?",
           "quality": "HD",
-          "headers": "",
+          "headers": "Referer=https://xlz.domainkqt.cc/",
+          "backupUrls": []
+        },
+        {
+          "channelName": "LOW SERVER",
+          "streamUrl": "http://193.47.62.59/hls/VEEEQQQQAAA.m3u8",
+          "quality": "HD",
+          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
           "backupUrls": []
         }
       ]
@@ -644,19 +658,11 @@
         "eventName": "Football",
         "eventType": "Copa del Rey",
         "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-        "isHot": 0,
+        "isHot": 1,
         "startTime": "2026/12/17 20:00:00 +0000",
         "endTime": "2026/12/17 22:20:00 +0000"
       },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
+      "streams": []
     },
     {
       "id": "16009",
@@ -676,15 +682,7 @@
         "startTime": "2026/12/17 20:00:00 +0000",
         "endTime": "2026/12/17 22:20:00 +0000"
       },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
+      "streams": []
     },
     {
       "id": "16010",
@@ -704,15 +702,7 @@
         "startTime": "2026/12/17 20:00:00 +0000",
         "endTime": "2026/12/17 22:20:00 +0000"
       },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
+      "streams": []
     },
     {
       "id": "16011",
@@ -816,15 +806,7 @@
         "startTime": "2026/12/17 20:00:00 +0000",
         "endTime": "2026/12/17 22:20:00 +0000"
       },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
+      "streams": []
     },
     {
       "id": "16015",
@@ -1096,15 +1078,7 @@
         "startTime": "2026/12/17 20:00:00 +0000",
         "endTime": "2026/12/17 22:20:00 +0000"
       },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
+      "streams": []
     },
     {
       "id": "16025",
@@ -1124,15 +1098,7 @@
         "startTime": "2026/12/17 20:00:00 +0000",
         "endTime": "2026/12/17 22:20:00 +0000"
       },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
+      "streams": []
     },
     {
       "id": "16026",
@@ -1180,64 +1146,7 @@
         "startTime": "2026/12/17 20:00:00 +0000",
         "endTime": "2026/12/17 22:20:00 +0000"
       },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16028",
-      "category": "Live Events",
-      "eventName": "Hobart Hurricanes vs Brisbane Heat",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Hobart Hurricanes",
-        "teamB": "Brisbane Heat",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187759/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187736/image",
-        "eventCat": "Cricket",
-        "eventName": "Cricket",
-        "eventType": "Big Bash League",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/17 08:15:00 +0000",
-        "endTime": "2026/12/17 12:15:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "TEN SPORTS HD",
-          "streamUrl": "https://live.msnetworks.net/ten-sports/master.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        },
-        {
-          "channelName": "PTV SPORTS HD",
-          "streamUrl": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        },
-        {
-          "channelName": "TAPMAD - AQ",
-          "streamUrl": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
-          "quality": "HD",
-          "headers": "referer=https://tapmad.com/",
-          "backupUrls": []
-        },
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.44/hls/KKKK.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
+      "streams": []
     },
     {
       "id": "16029",
