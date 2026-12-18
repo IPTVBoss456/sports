@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T23:50:39.563792+00:00",
-  "total": 36,
+  "updatedAt": "2026-12-18T04:40:40.353071+00:00",
+  "total": 28,
   "events": [
     {
       "id": "1089",
@@ -310,9 +310,9 @@
       "streams": [
         {
           "channelName": "SonyLiv",
-          "streamUrl": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120301/criclive1512/ENG/master.m3u8",
+          "streamUrl": "https://sonymtmnew-akamaized.pages.dev/hls/live/2037143/Criclive1712/ENG/master.m3u8",
           "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0|Referer=https://www.sonyliv.com/|Origin=https://www.sonyliv.com|x-playback-session-id=04f0e786126efc56d7b5f43ffbf6df62-1797302064560",
+          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0|Referer=https://www.sonyliv.com/|Origin=https://www.sonyliv.com|x-playback-session-id=43bab250247224bd9181900a165b320f-1797545663301",
           "backupUrls": []
         }
       ]
@@ -370,7 +370,15 @@
         "startTime": "2026/12/18 04:30:58 +0000",
         "endTime": "2026/12/18 13:00:03 +0000"
       },
-      "streams": []
+      "streams": [
+        {
+          "channelName": "FANCODE - IN",
+          "streamUrl": "https://in-mc-plive.fancode.com/mumbai/4250960_english_hls_f92c6d849d12608_2ta-di_h264/1080p.m3u8?hdntl=Expires=1797654385~_GO=Generated~acl=/mumbai/4250960_english_hls_f92c6d849d12608_2ta-di_h264/*~SessionID=b45df5d7-3fa7-411d-9946-7f85cd943df9_jiotv_c7d326fa-7c1e-44~Signature=AWsuTo2xkWfjke5aXC4XPHBkAQ_8YukaZ0MN9bvMkv8YXDK4xhY1rcLnvAQbniQYIjaqja59i8fb30eKcpvml0XHoCsO",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
     },
     {
       "id": "15803",
@@ -387,8 +395,8 @@
         "eventLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
         "eventType": "Women's U19 Asia Cup",
         "isHot": 0,
-        "startTime": "2026/12/18 05:00:01 +0000",
-        "endTime": "2026/12/18 13:00:05 +0000"
+        "startTime": "2026/12/18 05:00:51 +0000",
+        "endTime": "2026/12/18 13:00:54 +0000"
       },
       "streams": [
         {
@@ -460,737 +468,17 @@
         "startTime": "2026/12/18 01:15:00 +0000",
         "endTime": "2026/12/18 04:15:00 +0000"
       },
-      "streams": []
-    },
-    {
-      "id": "16005",
-      "category": "Live Events",
-      "eventName": "Cadiz vs Sporting Gijon",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Cádiz",
-        "teamB": "Sporting Gijón",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4488/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2852/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Copa del Rey",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/17 18:00:00 +0000",
-        "endTime": "2026/12/17 20:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "HD SERVER",
-          "streamUrl": "https://live1.quickscoreboardz.com/live/channel29/playlist.m3u8?wsSecret=2adb059e17c8b5597f4273c6504fdb64&wsABSTime=1797573248?",
-          "quality": "HD",
-          "headers": "Referer=https://xlz.domainkqt.cc/",
-          "backupUrls": []
-        },
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.41/hls/EEEEA.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16006",
-      "category": "Live Events",
-      "eventName": "FC Andorra vs CD Tenerife",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "FC Andorra",
-        "teamB": "CD Tenerife",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/324871/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2822/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Copa del Rey",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/17 18:00:00 +0000",
-        "endTime": "2026/12/17 20:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "HD SERVER",
-          "streamUrl": "https://live3979.zundrixmediapipeline.com/live/channel10.m3u8?",
-          "quality": "HD",
-          "headers": "Referer=https://xlz.domainkqt.cc/",
-          "backupUrls": []
-        },
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.41/hls/EEEE.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16007",
-      "category": "Live Events",
-      "eventName": "Granada vs Athletic Club",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Granada",
-        "teamB": "Athletic Club",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/33779/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2825/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Copa del Rey",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/17 20:00:00 +0000",
-        "endTime": "2026/12/17 22:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.41/hls/VDDDD.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16008",
-      "category": "Live Events",
-      "eventName": "Real Avila CF vs Real Madrid",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Real Ávila CF",
-        "teamB": "Real Madrid",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/77859/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2829/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Copa del Rey",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-        "isHot": 1,
-        "startTime": "2026/12/17 20:00:00 +0000",
-        "endTime": "2026/12/17 22:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "ESPN DEPORTES HD",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/62804/load-playlist-multi?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        },
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4675822_gqzm.m3u8?auth_key=1797541192-0-0-9a105c48b3d5afdf07e94a0d537ed43c&token=fc168adde227ddc8&device=4&platform=rrty",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        },
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.56/hls/ZIII.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16009",
-      "category": "Live Events",
-      "eventName": "AFC Ajax vs Getafe",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "AFC Ajax",
-        "teamB": "Getafe",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2953/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2859/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "UEFA Conference League",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/17 20:00:00 +0000",
-        "endTime": "2026/12/17 22:20:00 +0000"
-      },
       "streams": [
         {
           "channelName": "CRICFy LIVE",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/62805/load-playlist-multi?",
+          "streamUrl": "https://chatgpt.hereisman.net/playlist/62818/load-playlist?&.m3u8",
           "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        },
-        {
-          "channelName": "SonyLiv",
-          "streamUrl": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120303/footlive1712/ENG/master.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0|Referer=https://www.sonyliv.com/|Origin=https://www.sonyliv.com|x-playback-session-id=6263f6533469af2efb324c87a1934f78-1797536064108",
+          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=https://gooz.aapmains.net/new-stream-embed/62818?ad=111|Origin=https://gooz.aapmains.net",
           "backupUrls": []
         },
         {
           "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.55/hls/FGGGAAA.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16010",
-      "category": "Live Events",
-      "eventName": "Atalanta vs Mjallby AIF",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Atalanta",
-        "teamB": "Mjällby AIF",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2686/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1783/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "UEFA Conference League",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/17 20:00:00 +0000",
-        "endTime": "2026/12/17 22:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "SonyLiv",
-          "streamUrl": "https://sonymtmnew-akamaized.pages.dev/hls/live/2037140/footlive1712/ENG/master.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0|Referer=https://www.sonyliv.com/|Origin=https://www.sonyliv.com|x-playback-session-id=6263f6533469af2efb324c87a1934f78-1797536064108",
-          "backupUrls": []
-        },
-        {
-          "channelName": "LOW QUALITY",
-          "streamUrl": "http://193.47.62.50/hls/LEEEQQQ.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16011",
-      "category": "Live Events",
-      "eventName": "FK Borac Banja Luka vs Riga FC",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "FK Borac Banja Luka",
-        "teamB": "Riga FC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/5235/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/162368/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "UEFA Conference League",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/17 20:00:00 +0000",
-        "endTime": "2026/12/17 22:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "LOW QUALITY",
-          "streamUrl": "http://193.47.62.44/hls/KIKIKI.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16012",
-      "category": "Live Events",
-      "eventName": "Sporting Braga vs KF Egnatia",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Sporting Braga",
-        "teamB": "KF Egnatia",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2999/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/264619/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "UEFA Conference League",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/17 20:00:00 +0000",
-        "endTime": "2026/12/17 22:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "LOW QUALITY",
-          "streamUrl": "http://193.47.62.44/hls/KIKIKIQ.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16013",
-      "category": "Live Events",
-      "eventName": "CSKA Sofia vs FC Thun",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "CSKA Sofia",
-        "teamB": "FC Thun",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3275/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2454/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "UEFA Conference League",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/17 20:00:00 +0000",
-        "endTime": "2026/12/17 22:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "LOW QUALITY",
-          "streamUrl": "http://193.47.62.59/hls/UDDD.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16014",
-      "category": "Live Events",
-      "eventName": "FC Midtjylland vs HNK Hajduk Split",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "FC Midtjylland",
-        "teamB": "HNK Hajduk Split",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/1289/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2036/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "UEFA Conference League",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/17 20:00:00 +0000",
-        "endTime": "2026/12/17 22:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "LOW QUALITY",
-          "streamUrl": "http://193.47.62.55/hls/FGGGA.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16015",
-      "category": "Live Events",
-      "eventName": "FC Nordsjlland vs Kuopion Palloseura",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "FC Nordsjælland",
-        "teamB": "Kuopion Palloseura",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/1292/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2244/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "UEFA Conference League",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/17 20:00:00 +0000",
-        "endTime": "2026/12/17 22:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "LOW QUALITY",
-          "streamUrl": "http://193.47.62.59/hls/UDDDQQ.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16016",
-      "category": "Live Events",
-      "eventName": "FC Twente vs FC Kairat Almaty",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "FC Twente",
-        "teamB": "FC Kairat Almaty",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2955/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/5172/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "UEFA Conference League",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/17 20:00:00 +0000",
-        "endTime": "2026/12/17 22:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "LOW QUALITY",
-          "streamUrl": "http://193.47.62.44/hls/KIKIKIQQQ.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16017",
-      "category": "Live Events",
-      "eventName": "FK Crvena zvezda vs Trabzonspor",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "FK Crvena zvezda",
-        "teamB": "Trabzonspor",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/5149/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3051/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "UEFA Conference League",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/17 20:00:00 +0000",
-        "endTime": "2026/12/17 22:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "SonyLiv",
-          "streamUrl": "https://sonymtmnew-akamaized.pages.dev/hls/live/2037139/footlive1712/ENG/master.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0|Referer=https://www.sonyliv.com/|Origin=https://www.sonyliv.com|x-playback-session-id=6263f6533469af2efb324c87a1934f78-1797536064108",
-          "backupUrls": []
-        },
-        {
-          "channelName": "LOW QUALITY",
-          "streamUrl": "http://193.47.62.44/hls/KIKIKIQQ.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16018",
-      "category": "Live Events",
-      "eventName": "FK Kauno Zalgiris vs SC Freiburg",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "FK Kauno Žalgiris",
-        "teamB": "SC Freiburg",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/80741/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2538/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "UEFA Conference League",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/17 20:00:00 +0000",
-        "endTime": "2026/12/17 22:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "SonyLiv",
-          "streamUrl": "https://sonymtmnew-akamaized.pages.dev/hls/live/2018458/footlive1712/ENG/master.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0|Referer=https://www.sonyliv.com/|Origin=https://www.sonyliv.com|x-playback-session-id=6263f6533469af2efb324c87a1934f78-1797536064108",
-          "backupUrls": []
-        },
-        {
-          "channelName": "LOW QUALITY",
-          "streamUrl": "http://193.47.62.59/hls/UDDDQ.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16019",
-      "category": "Live Events",
-      "eventName": "KAA Gent vs SK Brann",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "KAA Gent",
-        "teamB": "SK Brann",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2903/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1159/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "UEFA Conference League",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/17 20:00:00 +0000",
-        "endTime": "2026/12/17 22:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "LOW QUALITY",
-          "streamUrl": "http://193.47.62.50/hls/LEEEQQ.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16020",
-      "category": "Live Events",
-      "eventName": "Inter Club dEscaldes vs AGF",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Inter Club d'Escaldes",
-        "teamB": "AGF",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/37946/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1291/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "UEFA Conference League",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/17 20:00:00 +0000",
-        "endTime": "2026/12/17 22:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "LOW QUALITY",
-          "streamUrl": "http://193.47.62.50/hls/LEEE.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16021",
-      "category": "Live Events",
-      "eventName": "FK Jablonec vs FC Iberia 1999",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "FK Jablonec",
-        "teamB": "FC Iberia 1999",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2205/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/116312/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "UEFA Conference League",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/17 20:00:00 +0000",
-        "endTime": "2026/12/17 22:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "LOW QUALITY",
-          "streamUrl": "http://193.47.62.55/hls/FGGG.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16022",
-      "category": "Live Events",
-      "eventName": "FC Lugano vs Sint-Truidense VV",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "FC Lugano",
-        "teamB": "Sint-Truidense VV",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2443/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2895/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "UEFA Conference League",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/17 20:00:00 +0000",
-        "endTime": "2026/12/17 22:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "LOW QUALITY",
-          "streamUrl": "http://193.47.62.50/hls/LEEEQ.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16023",
-      "category": "Live Events",
-      "eventName": "AS Monaco vs Lincoln Red Imps",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "AS Monaco",
-        "teamB": "Lincoln Red Imps",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/1653/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/126304/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "UEFA Conference League",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/17 20:00:00 +0000",
-        "endTime": "2026/12/17 22:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "SonyLiv",
-          "streamUrl": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120304/footlive1712/ENG/master.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0|Referer=https://www.sonyliv.com/|Origin=https://www.sonyliv.com|x-playback-session-id=6263f6533469af2efb324c87a1934f78-1797536064108",
-          "backupUrls": []
-        },
-        {
-          "channelName": "LOW QUALITY",
-          "streamUrl": "http://193.47.62.55/hls/FGGGAA.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16024",
-      "category": "Live Events",
-      "eventName": "Pafos FC vs Heart of Midlothian",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Pafos FC",
-        "teamB": "Heart of Midlothian",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/171626/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2353/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "UEFA Conference League",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/17 20:00:00 +0000",
-        "endTime": "2026/12/17 22:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "LOW QUALITY",
-          "streamUrl": "http://193.47.62.44/hls/KIKIKIQQQQ.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16025",
-      "category": "Live Events",
-      "eventName": "Panathinaikos FC vs Brighton Hove Albion",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Panathinaikos FC",
-        "teamB": "Brighton & Hove Albion",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3248/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/30/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "UEFA Conference League",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/17 20:00:00 +0000",
-        "endTime": "2026/12/17 22:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/62808/load-playlist-multi?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        },
-        {
-          "channelName": "SonyLiv",
-          "streamUrl": "https://sonymtmnew-akamaized.pages.dev/hls/live/2022317/footlive1712/ENG/master.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0|Referer=https://www.sonyliv.com/|Origin=https://www.sonyliv.com|x-playback-session-id=6263f6533469af2efb324c87a1934f78-1797536064108",
-          "backupUrls": []
-        },
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.59/hls/UDDDQQQQ.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16026",
-      "category": "Live Events",
-      "eventName": "Universitatea Craiova vs FC Kbenhavn",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Universitatea Craiova",
-        "teamB": "FC København",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/116223/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1284/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "UEFA Conference League",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/17 20:00:00 +0000",
-        "endTime": "2026/12/17 22:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "LOW QUALITY",
-          "streamUrl": "http://193.47.62.59/hls/UDDDQQQ.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16027",
-      "category": "Live Events",
-      "eventName": "Fleetwood Town vs Everton",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Fleetwood Town",
-        "teamB": "Everton",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/23959/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/48/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "EFL Cup",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/21/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/17 20:00:00 +0000",
-        "endTime": "2026/12/17 22:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/62806/load-playlist-multi?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        },
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.41/hls/JDDD.m3u8",
+          "streamUrl": "http://193.47.62.55/hls/RIIIX.m3u8",
           "quality": "HD",
           "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
           "backupUrls": []
@@ -1214,6 +502,426 @@
         "isHot": 0,
         "startTime": "2026/12/18 08:15:00 +0000",
         "endTime": "2026/12/18 12:15:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16030",
+      "category": "Live Events",
+      "eventName": "Frosinone vs Lazio",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Frosinone",
+        "teamB": "Lazio",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2801/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2699/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "Serie A",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/18 17:30:00 +0000",
+        "endTime": "2026/12/18 19:50:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16031",
+      "category": "Live Events",
+      "eventName": "Lecce vs Inter",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Lecce",
+        "teamB": "Inter",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2689/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2697/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "Serie A",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/18 19:45:00 +0000",
+        "endTime": "2026/12/18 22:05:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16032",
+      "category": "Live Events",
+      "eventName": "Al-Khaleej vs Diriyah",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Al-Khaleej",
+        "teamB": "Diriyah",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/167228/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/853574/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "Saudi Pro League",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/18 13:00:00 +0000",
+        "endTime": "2026/12/18 15:20:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16033",
+      "category": "Live Events",
+      "eventName": "Al-Taawoun vs Al Faisaly",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Al-Taawoun",
+        "teamB": "Al Faisaly",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/56021/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/56035/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "Saudi Pro League",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/18 14:45:00 +0000",
+        "endTime": "2026/12/18 17:05:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16034",
+      "category": "Live Events",
+      "eventName": "1. FC Nurnberg vs VfL Osnabruck",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "1. FC Nürnberg",
+        "teamB": "VfL Osnabrück",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2523/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2581/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "2. Bundesliga",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/18 17:30:00 +0000",
+        "endTime": "2026/12/18 19:50:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16035",
+      "category": "Live Events",
+      "eventName": "Energie Cottbus vs Holstein Kiel",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Energie Cottbus",
+        "teamB": "Holstein Kiel",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2532/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2573/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "2. Bundesliga",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/18 17:30:00 +0000",
+        "endTime": "2026/12/18 19:50:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16036",
+      "category": "Live Events",
+      "eventName": "Amedspor vs Goztepe",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Amedspor",
+        "teamB": "Göztepe",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/207011/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3054/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "Trendyol Süper Lig",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/18 17:00:00 +0000",
+        "endTime": "2026/12/18 19:20:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16037",
+      "category": "Live Events",
+      "eventName": "Kasmpasa vs Fenerbahce",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Kasımpaşa",
+        "teamB": "Fenerbahçe",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/6063/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3052/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "Trendyol Süper Lig",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/18 17:00:00 +0000",
+        "endTime": "2026/12/18 19:20:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16038",
+      "category": "Live Events",
+      "eventName": "OGC Nice vs Toulouse",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "OGC Nice",
+        "teamB": "Toulouse",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/1661/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1681/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "Coupe de France",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/18 17:00:00 +0000",
+        "endTime": "2026/12/18 19:20:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16039",
+      "category": "Live Events",
+      "eventName": "US Oberlauterbach Eberbach vs RC Strasbourg",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "US Oberlauterbach Eberbach",
+        "teamB": "RC Strasbourg",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/237364/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1659/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "Coupe de France",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/18 19:45:00 +0000",
+        "endTime": "2026/12/18 22:05:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16040",
+      "category": "Live Events",
+      "eventName": "FC Bayern Munchen vs SV Werder Bremen",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "FC Bayern München",
+        "teamB": "SV Werder Bremen",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2672/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2534/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "Bundesliga",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/18 19:30:00 +0000",
+        "endTime": "2026/12/18 21:50:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16041",
+      "category": "Live Events",
+      "eventName": "West Bromwich Albion vs Sheffield United",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "West Bromwich Albion",
+        "teamB": "Sheffield United",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/8/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/15/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "Championship",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/18 20:00:00 +0000",
+        "endTime": "2026/12/18 22:20:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16042",
+      "category": "Live Events",
+      "eventName": "SC Telstar vs Willem II Tilburg",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "SC Telstar",
+        "teamB": "Willem II Tilburg",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2972/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2961/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "VriendenLoterij Eredivisie",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/18 19:00:00 +0000",
+        "endTime": "2026/12/18 21:20:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16043",
+      "category": "Live Events",
+      "eventName": "FC Versailles 78 vs Nantes",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "FC Versailles 78",
+        "teamB": "Nantes",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/39126/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1647/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "Coupe de France",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/18 19:45:00 +0000",
+        "endTime": "2026/12/18 22:05:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16044",
+      "category": "Live Events",
+      "eventName": "Stade Bordelais vs Lorient",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Stade Bordelais",
+        "teamB": "Lorient",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/59247/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1656/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "Coupe de France",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/18 19:45:00 +0000",
+        "endTime": "2026/12/18 22:05:00 +0000"
       },
       "streams": [
         {
