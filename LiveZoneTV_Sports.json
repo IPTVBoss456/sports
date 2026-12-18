@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T16:39:28.587364+00:00",
-  "total": 77,
+  "updatedAt": "2026-12-18T20:49:39.170944+00:00",
+  "total": 69,
   "events": [
     {
       "id": "1089",
@@ -178,8 +178,8 @@
         "eventLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl6f3IJM3zVoiU45GX2IhNPDjAyupyyFamzZwFnB5D6w&s=10",
         "eventType": "International League T20",
         "isHot": 0,
-        "startTime": "2026/12/18 14:30:26 +0000",
-        "endTime": "2026/12/18 18:30:30 +0000"
+        "startTime": "2026/12/20 14:30:15 +0000",
+        "endTime": "2026/12/20 19:00:20 +0000"
       },
       "streams": [
         {
@@ -430,8 +430,8 @@
         "eventType": "Basil D'Oliveira Trophy",
         "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/18699/image/dark",
         "isHot": 0,
-        "startTime": "2026/12/18 08:00:33 +0000",
-        "endTime": "2026/12/18 16:00:37 +0000"
+        "startTime": "2026/12/19 08:00:23 +0000",
+        "endTime": "2026/12/19 16:00:28 +0000"
       },
       "streams": [
         {
@@ -458,26 +458,6 @@
       ]
     },
     {
-      "id": "16030",
-      "category": "Live Events",
-      "eventName": "Frosinone vs Lazio",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Frosinone",
-        "teamB": "Lazio",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2801/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2699/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Serie A",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/18 17:30:00 +0000",
-        "endTime": "2026/12/18 19:50:00 +0000"
-      },
-      "streams": []
-    },
-    {
       "id": "16031",
       "category": "Live Events",
       "eventName": "Lecce vs Inter",
@@ -495,158 +475,22 @@
         "startTime": "2026/12/18 19:45:00 +0000",
         "endTime": "2026/12/18 22:05:00 +0000"
       },
-      "streams": []
-    },
-    {
-      "id": "16033",
-      "category": "Live Events",
-      "eventName": "Al-Taawoun vs Al Faisaly",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Al-Taawoun",
-        "teamB": "Al Faisaly",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/56021/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/56035/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Saudi Pro League",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/18 14:45:00 +0000",
-        "endTime": "2026/12/18 17:05:00 +0000"
-      },
       "streams": [
         {
           "channelName": "CRICFy LIVE",
-          "streamUrl": "https://live3979.zundrixmediapipeline.com/live/channel12.m3u8?",
+          "streamUrl": "https://chatgpt.hereisman.net/playlist/62862/load-playlist-multi?",
           "quality": "HD",
-          "headers": "Referer=https://xlz.domainkqt.cc/",
+          "headers": "Referer=https://gooz.aapmains.net",
           "backupUrls": []
         },
         {
           "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.55/hls/LOLOLOAAAQQQQ.m3u8",
+          "streamUrl": "http://193.47.62.44/hls/KVVV.m3u8",
           "quality": "HD",
           "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
           "backupUrls": []
         }
       ]
-    },
-    {
-      "id": "16034",
-      "category": "Live Events",
-      "eventName": "1. FC Nurnberg vs VfL Osnabruck",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "1. FC Nürnberg",
-        "teamB": "VfL Osnabrück",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2523/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2581/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "2. Bundesliga",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/18 17:30:00 +0000",
-        "endTime": "2026/12/18 19:50:00 +0000"
-      },
-      "streams": []
-    },
-    {
-      "id": "16035",
-      "category": "Live Events",
-      "eventName": "Energie Cottbus vs Holstein Kiel",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Energie Cottbus",
-        "teamB": "Holstein Kiel",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2532/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2573/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "2. Bundesliga",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/18 17:30:00 +0000",
-        "endTime": "2026/12/18 19:50:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16036",
-      "category": "Live Events",
-      "eventName": "Amedspor vs Goztepe",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Amedspor",
-        "teamB": "Göztepe",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/207011/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3054/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Trendyol Süper Lig",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/18 17:00:00 +0000",
-        "endTime": "2026/12/18 19:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16037",
-      "category": "Live Events",
-      "eventName": "Kasmpasa vs Fenerbahce",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Kasımpaşa",
-        "teamB": "Fenerbahçe",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/6063/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3052/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Trendyol Süper Lig",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/18 17:00:00 +0000",
-        "endTime": "2026/12/18 19:20:00 +0000"
-      },
-      "streams": []
-    },
-    {
-      "id": "16038",
-      "category": "Live Events",
-      "eventName": "OGC Nice vs Toulouse",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "OGC Nice",
-        "teamB": "Toulouse",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/1661/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1681/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Coupe de France",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/18 17:00:00 +0000",
-        "endTime": "2026/12/18 19:20:00 +0000"
-      },
-      "streams": []
     },
     {
       "id": "16039",
@@ -666,7 +510,15 @@
         "startTime": "2026/12/18 19:45:00 +0000",
         "endTime": "2026/12/18 22:05:00 +0000"
       },
-      "streams": []
+      "streams": [
+        {
+          "channelName": "LOW SERVER",
+          "streamUrl": "http://193.47.62.44/hls/KVVVAAA.m3u8",
+          "quality": "HD",
+          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
+          "backupUrls": []
+        }
+      ]
     },
     {
       "id": "16040",
@@ -686,7 +538,22 @@
         "startTime": "2026/12/18 19:30:00 +0000",
         "endTime": "2026/12/18 21:50:00 +0000"
       },
-      "streams": []
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://chatgpt.hereisman.net/playlist/62860/load-playlist-multi?",
+          "quality": "HD",
+          "headers": "Referer=https://gooz.aapmains.net",
+          "backupUrls": []
+        },
+        {
+          "channelName": "LOW SERVER",
+          "streamUrl": "http://193.47.62.55/hls/T666A.m3u8",
+          "quality": "HD",
+          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
+          "backupUrls": []
+        }
+      ]
     },
     {
       "id": "16041",
@@ -706,7 +573,15 @@
         "startTime": "2026/12/18 20:00:00 +0000",
         "endTime": "2026/12/18 22:20:00 +0000"
       },
-      "streams": []
+      "streams": [
+        {
+          "channelName": "LOW SERVER",
+          "streamUrl": "http://193.47.62.55/hls/J555AAQQQQ.m3u8",
+          "quality": "HD",
+          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
+          "backupUrls": []
+        }
+      ]
     },
     {
       "id": "16042",
@@ -728,38 +603,10 @@
       },
       "streams": [
         {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "channelName": "LOW SERVER",
+          "streamUrl": "http://193.47.62.50/hls/K8888QQQQ.m3u8",
           "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16043",
-      "category": "Live Events",
-      "eventName": "FC Versailles 78 vs Nantes",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "FC Versailles 78",
-        "teamB": "Nantes",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/39126/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1647/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Coupe de France",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/18 19:45:00 +0000",
-        "endTime": "2026/12/18 22:05:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
+          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
           "backupUrls": []
         }
       ]
@@ -788,6 +635,13 @@
           "streamUrl": "https://bl.rutube.ru/livestream/05550e441b09aeec53e60de66b6c47bf/index.m3u8?s=hwQ5xTdvvKa3RjqhBJbFQQ&e=2095137026&scheme=https",
           "quality": "HD",
           "headers": "user-agent=Mozilla",
+          "backupUrls": []
+        },
+        {
+          "channelName": "LOW SERVER",
+          "streamUrl": "http://193.47.62.44/hls/KVVVAAAQ.m3u8",
+          "quality": "HD",
+          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
           "backupUrls": []
         }
       ]
