@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T04:40:40.353071+00:00",
-  "total": 28,
+  "updatedAt": "2026-12-18T10:50:34.576377+00:00",
+  "total": 31,
   "events": [
     {
       "id": "1089",
@@ -213,8 +213,8 @@
         "eventType": "Trans-Tasman Trophy",
         "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/33676/image/dark",
         "isHot": 0,
-        "startTime": "2026/12/18 00:30:03 +0000",
-        "endTime": "2026/12/18 09:00:07 +0000"
+        "startTime": "2026/12/19 00:30:07 +0000",
+        "endTime": "2026/12/19 09:00:10 +0000"
       },
       "streams": [
         {
@@ -304,8 +304,8 @@
         "eventType": "Twenty20 International Women",
         "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",
         "isHot": 0,
-        "startTime": "2026/12/17 22:00:23 +0000",
-        "endTime": "2026/12/18 06:00:27 +0000"
+        "startTime": "2026/12/20 22:00:46 +0000",
+        "endTime": "2026/12/21 06:00:50 +0000"
       },
       "streams": [
         {
@@ -367,8 +367,8 @@
         "eventType": "One Day International Women",
         "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",
         "isHot": 0,
-        "startTime": "2026/12/18 04:30:58 +0000",
-        "endTime": "2026/12/18 13:00:03 +0000"
+        "startTime": "2026/12/20 04:30:37 +0000",
+        "endTime": "2026/12/20 13:00:41 +0000"
       },
       "streams": [
         {
@@ -395,15 +395,15 @@
         "eventLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
         "eventType": "Women's U19 Asia Cup",
         "isHot": 0,
-        "startTime": "2026/12/18 05:00:51 +0000",
+        "startTime": "2026/12/18 09:00:07 +0000",
         "endTime": "2026/12/18 13:00:54 +0000"
       },
       "streams": [
         {
           "channelName": "SonyLiv",
-          "streamUrl": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120300/criclive1612/ENG/master.m3u8",
+          "streamUrl": "https://sonymtmnew-akamaized.pages.dev/hls/live/2094590/criclive1812/ENG/master.m3u8",
           "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0|Referer=https://www.sonyliv.com/|Origin=https://www.sonyliv.com|x-playback-session-id=7b0646982bf3e3dea46b56e2bbc9dae3-1797410066255",
+          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0|Referer=https://www.sonyliv.com/|Origin=https://www.sonyliv.com|x-playback-session-id=42abbb7f3f8e1ee0dd4719a4ec8ce08f-1797582863377",
           "backupUrls": []
         }
       ]
@@ -451,41 +451,6 @@
       ]
     },
     {
-      "id": "16002",
-      "category": "Live Events",
-      "eventName": "Los Angeles Chargers vs San Francisco 49ers",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Los Angeles Chargers",
-        "teamB": "San Francisco 49ers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4429/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4389/image",
-        "eventCat": "American football",
-        "eventName": "American football",
-        "eventType": "NFL",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/18 01:15:00 +0000",
-        "endTime": "2026/12/18 04:15:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/62818/load-playlist?&.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=https://gooz.aapmains.net/new-stream-embed/62818?ad=111|Origin=https://gooz.aapmains.net",
-          "backupUrls": []
-        },
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.55/hls/RIIIX.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
       "id": "16029",
       "category": "Live Events",
       "eventName": "Melbourne Stars vs Adelaide Strikers",
@@ -505,10 +470,31 @@
       },
       "streams": [
         {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "channelName": "TEN SPORTS HD",
+          "streamUrl": "https://live.msnetworks.net/ten-sports/master.m3u8",
           "quality": "HD",
           "headers": "",
+          "backupUrls": []
+        },
+        {
+          "channelName": "PTV SPORTS HD",
+          "streamUrl": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        },
+        {
+          "channelName": "TAPMAD - AQ",
+          "streamUrl": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        },
+        {
+          "channelName": "LOW SERVER",
+          "streamUrl": "http://193.47.62.44/hls/GCCC.m3u8",
+          "quality": "HD",
+          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
           "backupUrls": []
         }
       ]
@@ -922,6 +908,118 @@
         "isHot": 0,
         "startTime": "2026/12/18 19:45:00 +0000",
         "endTime": "2026/12/18 22:05:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16045",
+      "category": "Live Events",
+      "eventName": "Philadelphia Eagles vs Seattle Seahawks",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Philadelphia Eagles",
+        "teamB": "Seattle Seahawks",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4428/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4430/image",
+        "eventCat": "American football",
+        "eventName": "American football",
+        "eventType": "NFL",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/19 22:00:00 +0000",
+        "endTime": "2026/12/20 01:00:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16046",
+      "category": "Live Events",
+      "eventName": "Buffalo Bills vs Chicago Bears",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Buffalo Bills",
+        "teamB": "Chicago Bears",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4414/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4391/image",
+        "eventCat": "American football",
+        "eventName": "American football",
+        "eventType": "NFL",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/20 01:20:00 +0000",
+        "endTime": "2026/12/20 04:20:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16047",
+      "category": "Live Events",
+      "eventName": "Sydney Thunder vs Sydney Sixers",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Sydney Thunder",
+        "teamB": "Sydney Sixers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187758/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187764/image",
+        "eventCat": "Cricket",
+        "eventName": "Cricket",
+        "eventType": "Big Bash League",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/19 08:15:00 +0000",
+        "endTime": "2026/12/19 12:15:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16048",
+      "category": "Live Events",
+      "eventName": "Perth Scorchers vs Hobart Hurricanes",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Perth Scorchers",
+        "teamB": "Hobart Hurricanes",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187735/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187759/image",
+        "eventCat": "Cricket",
+        "eventName": "Cricket",
+        "eventType": "Big Bash League",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/20 08:15:00 +0000",
+        "endTime": "2026/12/20 12:15:00 +0000"
       },
       "streams": [
         {
