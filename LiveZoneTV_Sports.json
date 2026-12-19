@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T23:58:46.373545+00:00",
-  "total": 69,
+  "updatedAt": "2026-12-19T04:55:26.670490+00:00",
+  "total": 63,
   "events": [
     {
       "id": "1089",
@@ -17,8 +17,8 @@
         "eventLogo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/WWE_Logo.svg/2243px-WWE_Logo.svg.png",
         "isHot": 0,
         "eventType": "Friday Night SmackDown",
-        "startTime": "2026/12/19 00:00:17 +0000",
-        "endTime": "2026/12/19 03:00:21 +0000"
+        "startTime": "2026/12/26 00:00:37 +0000",
+        "endTime": "2026/12/26 03:00:40 +0000"
       },
       "streams": [
         {
@@ -226,7 +226,7 @@
       "streams": [
         {
           "channelName": "TAPMAD - AQ",
-          "streamUrl": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
+          "streamUrl": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
           "quality": "HD",
           "headers": "",
           "backupUrls": []
@@ -451,195 +451,6 @@
         {
           "channelName": "LOW SERVER",
           "streamUrl": "http://193.47.62.44/hls/KKKKA.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16031",
-      "category": "Live Events",
-      "eventName": "Lecce vs Inter",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Lecce",
-        "teamB": "Inter",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2689/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2697/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Serie A",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/18 19:45:00 +0000",
-        "endTime": "2026/12/18 22:05:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/62862/load-playlist-multi?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        },
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.44/hls/KVVV.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16039",
-      "category": "Live Events",
-      "eventName": "US Oberlauterbach Eberbach vs RC Strasbourg",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "US Oberlauterbach Eberbach",
-        "teamB": "RC Strasbourg",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/237364/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1659/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Coupe de France",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/18 19:45:00 +0000",
-        "endTime": "2026/12/18 22:05:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.44/hls/KVVVAAA.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16040",
-      "category": "Live Events",
-      "eventName": "FC Bayern Munchen vs SV Werder Bremen",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "FC Bayern München",
-        "teamB": "SV Werder Bremen",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2672/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2534/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Bundesliga",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/18 19:30:00 +0000",
-        "endTime": "2026/12/18 21:50:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/62860/load-playlist-multi?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        },
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.55/hls/T666A.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16041",
-      "category": "Live Events",
-      "eventName": "West Bromwich Albion vs Sheffield United",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "West Bromwich Albion",
-        "teamB": "Sheffield United",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/8/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/15/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Championship",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/18 20:00:00 +0000",
-        "endTime": "2026/12/18 22:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.55/hls/J555AAQQQQ.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16042",
-      "category": "Live Events",
-      "eventName": "SC Telstar vs Willem II Tilburg",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "SC Telstar",
-        "teamB": "Willem II Tilburg",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2972/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2961/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "VriendenLoterij Eredivisie",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/18 19:00:00 +0000",
-        "endTime": "2026/12/18 21:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.50/hls/K8888QQQQ.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16044",
-      "category": "Live Events",
-      "eventName": "Stade Bordelais vs Lorient",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Stade Bordelais",
-        "teamB": "Lorient",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/59247/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1656/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Coupe de France",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/18 19:45:00 +0000",
-        "endTime": "2026/12/18 22:05:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "beIN XTRA - AQ",
-          "streamUrl": "https://bl.rutube.ru/livestream/05550e441b09aeec53e60de66b6c47bf/index.m3u8?s=hwQ5xTdvvKa3RjqhBJbFQQ&e=2095137026&scheme=https",
-          "quality": "HD",
-          "headers": "user-agent=Mozilla",
-          "backupUrls": []
-        },
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.44/hls/KVVVAAAQ.m3u8",
           "quality": "HD",
           "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
           "backupUrls": []
