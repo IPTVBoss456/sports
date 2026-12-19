@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T19:17:39.573108+00:00",
-  "total": 29,
+  "updatedAt": "2026-12-19T22:22:01.227760+00:00",
+  "total": 52,
   "events": [
     {
       "id": "1089",
@@ -269,8 +269,8 @@
         "eventType": "One Day International, Women",
         "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",
         "isHot": 0,
-        "startTime": "2026/12/19 12:00:29 +0000",
-        "endTime": "2026/12/19 20:00:36 +0000"
+        "startTime": "2026/12/22 12:00:46 +0000",
+        "endTime": "2026/12/22 20:00:51 +0000"
       },
       "streams": [
         {
@@ -512,111 +512,6 @@
       ]
     },
     {
-      "id": "16053",
-      "category": "Live Events",
-      "eventName": "RB Leipzig vs Borussia Dortmund",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "RB Leipzig",
-        "teamB": "Borussia Dortmund",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/36360/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2673/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Bundesliga",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/19 17:30:00 +0000",
-        "endTime": "2026/12/19 19:50:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/62928/load-playlist-multi?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        },
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.59/hls/Q999AAAAAQ.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16058",
-      "category": "Live Events",
-      "eventName": "Liverpool FC vs Tottenham Hotspur",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Liverpool FC",
-        "teamB": "Tottenham Hotspur",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/44/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/33/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Premier League",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/19 17:30:00 +0000",
-        "endTime": "2026/12/19 19:50:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/62930/load-playlist-multi?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        },
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.55/hls/Q5555AAQQQ.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16060",
-      "category": "Live Events",
-      "eventName": "AC Milan vs Como",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "AC Milan",
-        "teamB": "Como",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2692/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2704/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Serie A",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/19 17:00:00 +0000",
-        "endTime": "2026/12/19 19:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/62923/load-playlist-multi?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        },
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.59/hls/LWWWAAAAQQQQ.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
       "id": "16061",
       "category": "Live Events",
       "eventName": "AS Roma vs Juventus",
@@ -634,37 +529,24 @@
         "startTime": "2026/12/19 19:45:00 +0000",
         "endTime": "2026/12/19 22:05:00 +0000"
       },
-      "streams": []
-    },
-    {
-      "id": "16064",
-      "category": "Live Events",
-      "eventName": "Osasuna vs Villarreal",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Osasuna",
-        "teamB": "Villarreal",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2820/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2819/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "LaLiga",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/19 17:30:00 +0000",
-        "endTime": "2026/12/19 19:50:00 +0000"
-      },
       "streams": [
         {
           "channelName": "CRICFy LIVE",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/62929/load-playlist-multi?",
+          "streamUrl": "https://chatgpt.hereisman.net/playlist/62944/load-playlist-multi?",
           "quality": "HD",
           "headers": "Referer=https://gooz.aapmains.net",
           "backupUrls": []
         },
         {
+          "channelName": "HD SERVER",
+          "streamUrl": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4549249_gqzm.m3u8?auth_key=1797712640-0-0-6392733c0eee824cc0d81dd190a3873b&token=76294c745a1955d3&device=4&platform=rrty",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        },
+        {
           "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.59/hls/I333.m3u8",
+          "streamUrl": "http://193.47.62.59/hls/J000AAAAAQ.m3u8",
           "quality": "HD",
           "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
           "backupUrls": []
@@ -689,30 +571,31 @@
         "startTime": "2026/12/19 20:00:00 +0000",
         "endTime": "2026/12/19 22:20:00 +0000"
       },
-      "streams": []
-    },
-    {
-      "id": "16066",
-      "category": "Live Events",
-      "eventName": "Al-Qadsiah vs Al-Ahli",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Al-Qadsiah",
-        "teamB": "Al-Ahli",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/56027/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/34469/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Saudi Super Cup",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/2119/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/19 16:00:00 +0000",
-        "endTime": "2026/12/19 18:20:00 +0000"
-      },
       "streams": [
         {
+          "channelName": "ESPN DEPORTES HD",
+          "streamUrl": "https://chatgpt.hereisman.net/playlist/62948/load-playlist-multi?",
+          "quality": "HD",
+          "headers": "Referer=https://gooz.aapmains.net",
+          "backupUrls": []
+        },
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://pullal-ibo.njyg56.com/live/sd-6MweaGyxBAdSmzxHKC.m3u8?auth_key=1798055471-0-0-3f76ba6b8926446ef4d8d6b5bccd1e01",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        },
+        {
+          "channelName": "HD SERVER",
+          "streamUrl": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4565677_gqzm.m3u8?auth_key=1797713743-0-0-5928901e559be8aa567354aed0fcad88&token=70e09814ec7a53a7&device=4&platform=rrty",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        },
+        {
           "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.59/hls/U222.m3u8",
+          "streamUrl": "http://193.47.62.41/hls/FF666A.m3u8",
           "quality": "HD",
           "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
           "backupUrls": []
@@ -737,83 +620,15 @@
         "startTime": "2026/12/19 19:30:00 +0000",
         "endTime": "2026/12/19 21:50:00 +0000"
       },
-      "streams": []
-    },
-    {
-      "id": "16083",
-      "category": "Live Events",
-      "eventName": "Fortuna Sittard vs Sparta Rotterdam",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Fortuna Sittard",
-        "teamB": "Sparta Rotterdam",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2957/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2960/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "VriendenLoterij Eredivisie",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/19 17:45:00 +0000",
-        "endTime": "2026/12/19 20:05:00 +0000"
-      },
       "streams": [
         {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "http://193.47.62.59/hls/I333AAA.m3u8",
+          "channelName": "LOW SERVER",
+          "streamUrl": "http://193.47.62.59/hls/J000.m3u8",
           "quality": "HD",
           "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
           "backupUrls": []
         }
       ]
-    },
-    {
-      "id": "16084",
-      "category": "Live Events",
-      "eventName": "FC Utrecht vs SC Heerenveen",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "FC Utrecht",
-        "teamB": "SC Heerenveen",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2948/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2964/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "VriendenLoterij Eredivisie",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/19 20:00:00 +0000",
-        "endTime": "2026/12/19 22:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16086",
-      "category": "Live Events",
-      "eventName": "Burgos Club de Futbol vs Girona FC",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Burgos Club de Fútbol",
-        "teamB": "Girona FC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2854/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/24264/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "LaLiga 2",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/19 17:30:00 +0000",
-        "endTime": "2026/12/19 19:50:00 +0000"
-      },
-      "streams": []
     },
     {
       "id": "16088",
@@ -836,54 +651,6 @@
       "streams": []
     },
     {
-      "id": "16089",
-      "category": "Live Events",
-      "eventName": "Real Sociedad B vs Cordoba",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Real Sociedad B",
-        "teamB": "Córdoba",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/24360/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2850/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "LaLiga 2",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/19 17:30:00 +0000",
-        "endTime": "2026/12/19 19:50:00 +0000"
-      },
-      "streams": []
-    },
-    {
-      "id": "16090",
-      "category": "Live Events",
-      "eventName": "Galatasaray vs Alanyaspor",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Galatasaray",
-        "teamB": "Alanyaspor",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3061/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/6362/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Trendyol Süper Lig",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/19 16:00:00 +0000",
-        "endTime": "2026/12/19 18:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.59/hls/SIIIA.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
       "id": "16091",
       "category": "Live Events",
       "eventName": "Saint-Pierre Milizac vs Paris Saint-Germain",
@@ -901,7 +668,946 @@
         "startTime": "2026/12/19 20:00:00 +0000",
         "endTime": "2026/12/19 22:20:00 +0000"
       },
-      "streams": []
+      "streams": [
+        {
+          "channelName": "HD SERVER",
+          "streamUrl": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4675552_gqzm.m3u8?auth_key=1797713867-0-0-54f18b0cfff3f871e461b53caddff789&token=877ebbf48771f7f7&device=4&platform=rrty",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        },
+        {
+          "channelName": "LOW SERVER",
+          "streamUrl": "http://193.47.62.59/hls/H444A.m3u8",
+          "quality": "HD",
+          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16097",
+      "category": "Live Events",
+      "eventName": "1. FC Union Berlin vs TSG Hoffenheim",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "1. FC Union Berlin",
+        "teamB": "TSG Hoffenheim",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2547/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2569/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "Bundesliga",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/20 16:30:00 +0000",
+        "endTime": "2026/12/20 18:50:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16098",
+      "category": "Live Events",
+      "eventName": "SC Freiburg vs VfB Stuttgart",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "SC Freiburg",
+        "teamB": "VfB Stuttgart",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2538/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2677/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "Bundesliga",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/20 14:30:00 +0000",
+        "endTime": "2026/12/20 16:50:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16099",
+      "category": "Live Events",
+      "eventName": "FC Schalke 04 vs Borussia Mgladbach",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "FC Schalke 04",
+        "teamB": "Borussia M'gladbach",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2530/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2527/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "Bundesliga",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/20 18:30:00 +0000",
+        "endTime": "2026/12/20 20:50:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16100",
+      "category": "Live Events",
+      "eventName": "Brighton Hove Albion vs Ipswich Town",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Brighton & Hove Albion",
+        "teamB": "Ipswich Town",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/30/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/32/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "Premier League",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/20 14:00:00 +0000",
+        "endTime": "2026/12/20 16:20:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16101",
+      "category": "Live Events",
+      "eventName": "Nottingham Forest vs Everton",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Nottingham Forest",
+        "teamB": "Everton",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/14/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/48/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "Premier League",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/20 14:00:00 +0000",
+        "endTime": "2026/12/20 16:20:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16102",
+      "category": "Live Events",
+      "eventName": "Sunderland vs Crystal Palace",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Sunderland",
+        "teamB": "Crystal Palace",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/41/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/7/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "Premier League",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/20 14:00:00 +0000",
+        "endTime": "2026/12/20 16:20:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16103",
+      "category": "Live Events",
+      "eventName": "Arsenal vs Manchester United",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Arsenal",
+        "teamB": "Manchester United",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/42/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/35/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "Premier League",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/20 16:30:00 +0000",
+        "endTime": "2026/12/20 18:50:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16104",
+      "category": "Live Events",
+      "eventName": "Fiorentina vs Bologna",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Fiorentina",
+        "teamB": "Bologna",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2693/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2685/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "Serie A",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/20 11:30:00 +0000",
+        "endTime": "2026/12/20 13:50:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16105",
+      "category": "Live Events",
+      "eventName": "Torino vs Cagliari",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Torino",
+        "teamB": "Cagliari",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2696/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2719/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "Serie A",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/20 14:00:00 +0000",
+        "endTime": "2026/12/20 16:20:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16106",
+      "category": "Live Events",
+      "eventName": "Venezia vs Monza",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Venezia",
+        "teamB": "Monza",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2688/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2729/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "Serie A",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/20 14:00:00 +0000",
+        "endTime": "2026/12/20 16:20:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16107",
+      "category": "Live Events",
+      "eventName": "Genoa vs Udinese",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Genoa",
+        "teamB": "Udinese",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2713/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2695/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "Serie A",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/20 17:00:00 +0000",
+        "endTime": "2026/12/20 19:20:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16108",
+      "category": "Live Events",
+      "eventName": "Atalanta vs SSC Napoli",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Atalanta",
+        "teamB": "SSC Napoli",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2686/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2714/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "Serie A",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/20 19:45:00 +0000",
+        "endTime": "2026/12/20 22:05:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16109",
+      "category": "Live Events",
+      "eventName": "Rayo Vallecano vs Malaga CF",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Rayo Vallecano",
+        "teamB": "Málaga CF",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2818/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2830/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "LaLiga",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/20 13:00:00 +0000",
+        "endTime": "2026/12/20 15:20:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16110",
+      "category": "Live Events",
+      "eventName": "Celta Vigo vs Atletico Madrid",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Celta Vigo",
+        "teamB": "Atlético Madrid",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2821/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2836/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "LaLiga",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/20 15:15:00 +0000",
+        "endTime": "2026/12/20 17:35:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16111",
+      "category": "Live Events",
+      "eventName": "Deportivo Alaves vs Elche",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Deportivo Alavés",
+        "teamB": "Elche",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2885/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2846/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "LaLiga",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/20 17:30:00 +0000",
+        "endTime": "2026/12/20 19:50:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16112",
+      "category": "Live Events",
+      "eventName": "Getafe vs Levante UD",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Getafe",
+        "teamB": "Levante UD",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2859/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2849/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "LaLiga",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/20 17:30:00 +0000",
+        "endTime": "2026/12/20 19:50:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16113",
+      "category": "Live Events",
+      "eventName": "Deportivo de A Coruna vs Real Madrid",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Deportivo de A Coruña",
+        "teamB": "Real Madrid",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2832/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2829/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "LaLiga",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/20 20:00:00 +0000",
+        "endTime": "2026/12/20 22:20:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16114",
+      "category": "Live Events",
+      "eventName": "Al-Nassr vs Al-Kholood",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Al-Nassr",
+        "teamB": "Al-Kholood",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/23400/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/269199/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "Saudi Super Cup",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/2119/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/20 16:00:00 +0000",
+        "endTime": "2026/12/20 18:20:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16115",
+      "category": "Live Events",
+      "eventName": "Darmstadt 98 vs SpVgg Greuther Furth",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Darmstadt 98",
+        "teamB": "SpVgg Greuther Fürth",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2576/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2551/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "2. Bundesliga",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/20 12:30:00 +0000",
+        "endTime": "2026/12/20 14:50:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16116",
+      "category": "Live Events",
+      "eventName": "1. FC Heidenheim vs Eintracht Braunschweig",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "1. FC Heidenheim",
+        "teamB": "Eintracht Braunschweig",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/5885/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2557/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "2. Bundesliga",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/20 12:30:00 +0000",
+        "endTime": "2026/12/20 14:50:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16117",
+      "category": "Live Events",
+      "eventName": "Hannover 96 vs 1. FC Kaiserslautern",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Hannover 96",
+        "teamB": "1. FC Kaiserslautern",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2541/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2675/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "2. Bundesliga",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/20 12:30:00 +0000",
+        "endTime": "2026/12/20 14:50:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16118",
+      "category": "Live Events",
+      "eventName": "PSV Eindhoven vs PEC Zwolle",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "PSV Eindhoven",
+        "teamB": "PEC Zwolle",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2952/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2971/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "VriendenLoterij Eredivisie",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/20 19:00:00 +0000",
+        "endTime": "2026/12/20 21:20:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16119",
+      "category": "Live Events",
+      "eventName": "Go Ahead Eagles vs AFC Ajax",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Go Ahead Eagles",
+        "teamB": "AFC Ajax",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2979/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2953/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "VriendenLoterij Eredivisie",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/20 15:45:00 +0000",
+        "endTime": "2026/12/20 18:05:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16120",
+      "category": "Live Events",
+      "eventName": "Feyenoord vs FC Twente",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Feyenoord",
+        "teamB": "FC Twente",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2959/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2955/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "VriendenLoterij Eredivisie",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/20 13:30:00 +0000",
+        "endTime": "2026/12/20 15:50:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16121",
+      "category": "Live Events",
+      "eventName": "SC Cambuur vs FC Groningen",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "SC Cambuur",
+        "teamB": "FC Groningen",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2970/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2951/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "VriendenLoterij Eredivisie",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/20 13:30:00 +0000",
+        "endTime": "2026/12/20 15:50:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16122",
+      "category": "Live Events",
+      "eventName": "NEC Nijmegen vs ADO Den Haag",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "NEC Nijmegen",
+        "teamB": "ADO Den Haag",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2962/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2966/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "VriendenLoterij Eredivisie",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/20 11:15:00 +0000",
+        "endTime": "2026/12/20 13:35:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16123",
+      "category": "Live Events",
+      "eventName": "Albacete Balompie vs Mallorca",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Albacete Balompié",
+        "teamB": "Mallorca",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2848/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2826/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "LaLiga 2",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/20 13:00:00 +0000",
+        "endTime": "2026/12/20 15:20:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16124",
+      "category": "Live Events",
+      "eventName": "CD Tenerife vs Real Oviedo",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "CD Tenerife",
+        "teamB": "Real Oviedo",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2822/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2851/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "LaLiga 2",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/20 15:15:00 +0000",
+        "endTime": "2026/12/20 17:35:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16125",
+      "category": "Live Events",
+      "eventName": "FC Andorra vs Cadiz",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "FC Andorra",
+        "teamB": "Cádiz",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/324871/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4488/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "LaLiga 2",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/20 17:30:00 +0000",
+        "endTime": "2026/12/20 19:50:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16126",
+      "category": "Live Events",
+      "eventName": "Sporting Gijon vs Leganes",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Sporting Gijón",
+        "teamB": "Leganés",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2852/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2845/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "LaLiga 2",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/20 17:30:00 +0000",
+        "endTime": "2026/12/20 19:50:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16127",
+      "category": "Live Events",
+      "eventName": "CD Castellon vs Granada",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "CD Castellón",
+        "teamB": "Granada",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/5067/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/33779/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "LaLiga 2",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/20 20:00:00 +0000",
+        "endTime": "2026/12/20 22:20:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16128",
+      "category": "Live Events",
+      "eventName": "Samsunspor vs Gaziantep FK",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Samsunspor",
+        "teamB": "Gaziantep FK",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3053/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/5138/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "Trendyol Süper Lig",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/20 13:00:00 +0000",
+        "endTime": "2026/12/20 15:20:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16129",
+      "category": "Live Events",
+      "eventName": "Besiktas JK vs Caykur Rizespor",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Beşiktaş JK",
+        "teamB": "Çaykur Rizespor",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3050/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3064/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "Trendyol Süper Lig",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/20 16:00:00 +0000",
+        "endTime": "2026/12/20 18:20:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
     }
   ]
 }
