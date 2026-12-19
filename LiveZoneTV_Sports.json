@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T15:36:04.650471+00:00",
-  "total": 50,
+  "updatedAt": "2026-12-19T19:17:39.573108+00:00",
+  "total": 29,
   "events": [
     {
       "id": "1089",
@@ -322,11 +322,11 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/187756/image",
         "eventCat": "Cricket",
         "eventName": "Cricket",
-        "eventType": "One Day International",
+        "eventType": "T20 International",
         "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
         "isHot": 0,
-        "startTime": "2026/12/19 08:30:30 +0000",
-        "endTime": "2026/12/19 17:00:36 +0000"
+        "startTime": "2026/12/22 13:30:45 +0000",
+        "endTime": "2026/12/22 17:55:55 +0000"
       },
       "streams": [
         {
@@ -416,8 +416,8 @@
         "eventType": "Basil D'Oliveira Trophy",
         "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/18699/image/dark",
         "isHot": 0,
-        "startTime": "2026/12/19 08:00:23 +0000",
-        "endTime": "2026/12/19 16:00:28 +0000"
+        "startTime": "2026/12/20 08:00:56 +0000",
+        "endTime": "2026/12/20 16:00:01 +0000"
       },
       "streams": [
         {
@@ -512,125 +512,6 @@
       ]
     },
     {
-      "id": "16049",
-      "category": "Live Events",
-      "eventName": "FC Augsburg vs SC Paderborn 07",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "FC Augsburg",
-        "teamB": "SC Paderborn 07",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2600/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2561/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Bundesliga",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/19 14:30:00 +0000",
-        "endTime": "2026/12/19 16:50:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/62914/load-playlist-multi?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        },
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.59/hls/LEEEQQQA.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16050",
-      "category": "Live Events",
-      "eventName": "Bayer 04 Leverkusen vs Eintracht Frankfurt",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Bayer 04 Leverkusen",
-        "teamB": "Eintracht Frankfurt",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2681/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2674/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Bundesliga",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/19 14:30:00 +0000",
-        "endTime": "2026/12/19 16:50:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.59/hls/LEEEQQQAA.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16051",
-      "category": "Live Events",
-      "eventName": "SV 07 Elversberg vs Hamburger SV",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "SV 07 Elversberg",
-        "teamB": "Hamburger SV",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2598/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2676/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Bundesliga",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/19 14:30:00 +0000",
-        "endTime": "2026/12/19 16:50:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.59/hls/LEEEQQQAAA.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16052",
-      "category": "Live Events",
-      "eventName": "1. FSV Mainz 05 vs 1. FC Koln",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "1. FSV Mainz 05",
-        "teamB": "1. FC Köln",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2556/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2671/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Bundesliga",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/19 14:30:00 +0000",
-        "endTime": "2026/12/19 16:50:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.59/hls/LEEEQQQAAAQ.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
       "id": "16053",
       "category": "Live Events",
       "eventName": "RB Leipzig vs Borussia Dortmund",
@@ -651,119 +532,14 @@
       "streams": [
         {
           "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16055",
-      "category": "Live Events",
-      "eventName": "Bournemouth vs Coventry City",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Bournemouth",
-        "teamB": "Coventry City",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/60/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/11/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Premier League",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/19 15:00:00 +0000",
-        "endTime": "2026/12/19 17:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/62916/load-playlist-multi?",
+          "streamUrl": "https://chatgpt.hereisman.net/playlist/62928/load-playlist-multi?",
           "quality": "HD",
           "headers": "Referer=https://gooz.aapmains.net",
           "backupUrls": []
         },
         {
           "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.55/hls/Q5555.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16056",
-      "category": "Live Events",
-      "eventName": "Leeds United vs Fulham",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Leeds United",
-        "teamB": "Fulham",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/34/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/43/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Premier League",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/19 15:00:00 +0000",
-        "endTime": "2026/12/19 17:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/62917/load-playlist-multi?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        },
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.50/hls/Q5555A.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16057",
-      "category": "Live Events",
-      "eventName": "Manchester City vs Hull City",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Manchester City",
-        "teamB": "Hull City",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/17/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/96/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Premier League",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/19 15:00:00 +0000",
-        "endTime": "2026/12/19 17:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "PEACOCK HD",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/62915/load-playlist-multi?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        },
-        {
-          "channelName": "HD SERVER",
-          "streamUrl": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558681_gqzm.m3u8?auth_key=1797695399-0-0-e9d1bc969f945498abee8d66991a4c55&token=86af870f8e40822a&device=4&platform=rrty",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        },
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.44/hls/Q5555AA.m3u8",
+          "streamUrl": "http://193.47.62.59/hls/Q999AAAAAQ.m3u8",
           "quality": "HD",
           "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
           "backupUrls": []
@@ -788,37 +564,17 @@
         "startTime": "2026/12/19 17:30:00 +0000",
         "endTime": "2026/12/19 19:50:00 +0000"
       },
-      "streams": []
-    },
-    {
-      "id": "16059",
-      "category": "Live Events",
-      "eventName": "Sassuolo vs Parma",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Sassuolo",
-        "teamB": "Parma",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2793/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2690/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Serie A",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/19 14:00:00 +0000",
-        "endTime": "2026/12/19 16:20:00 +0000"
-      },
       "streams": [
         {
           "channelName": "CRICFy LIVE",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/62913/load-playlist-multi?",
+          "streamUrl": "https://chatgpt.hereisman.net/playlist/62930/load-playlist-multi?",
           "quality": "HD",
           "headers": "Referer=https://gooz.aapmains.net",
           "backupUrls": []
         },
         {
           "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.59/hls/GPPPAAAAQQQQ.m3u8",
+          "streamUrl": "http://193.47.62.55/hls/Q5555AAQQQ.m3u8",
           "quality": "HD",
           "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
           "backupUrls": []
@@ -843,7 +599,22 @@
         "startTime": "2026/12/19 17:00:00 +0000",
         "endTime": "2026/12/19 19:20:00 +0000"
       },
-      "streams": []
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://chatgpt.hereisman.net/playlist/62923/load-playlist-multi?",
+          "quality": "HD",
+          "headers": "Referer=https://gooz.aapmains.net",
+          "backupUrls": []
+        },
+        {
+          "channelName": "LOW SERVER",
+          "streamUrl": "http://193.47.62.59/hls/LWWWAAAAQQQQ.m3u8",
+          "quality": "HD",
+          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
+          "backupUrls": []
+        }
+      ]
     },
     {
       "id": "16061",
@@ -866,41 +637,6 @@
       "streams": []
     },
     {
-      "id": "16063",
-      "category": "Live Events",
-      "eventName": "Valencia vs Espanyol",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Valencia",
-        "teamB": "Espanyol",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2828/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2814/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "LaLiga",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/19 15:15:00 +0000",
-        "endTime": "2026/12/19 17:35:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/62918/load-playlist-multi?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        },
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.59/hls/PDDD.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
       "id": "16064",
       "category": "Live Events",
       "eventName": "Osasuna vs Villarreal",
@@ -918,7 +654,22 @@
         "startTime": "2026/12/19 17:30:00 +0000",
         "endTime": "2026/12/19 19:50:00 +0000"
       },
-      "streams": []
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://chatgpt.hereisman.net/playlist/62929/load-playlist-multi?",
+          "quality": "HD",
+          "headers": "Referer=https://gooz.aapmains.net",
+          "backupUrls": []
+        },
+        {
+          "channelName": "LOW SERVER",
+          "streamUrl": "http://193.47.62.59/hls/I333.m3u8",
+          "quality": "HD",
+          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
+          "backupUrls": []
+        }
+      ]
     },
     {
       "id": "16065",
@@ -958,142 +709,10 @@
         "startTime": "2026/12/19 16:00:00 +0000",
         "endTime": "2026/12/19 18:20:00 +0000"
       },
-      "streams": []
-    },
-    {
-      "id": "16072",
-      "category": "Live Events",
-      "eventName": "Burnley vs Stoke City",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Burnley",
-        "teamB": "Stoke City",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/6/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/29/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Championship",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/19 15:00:00 +0000",
-        "endTime": "2026/12/19 17:20:00 +0000"
-      },
       "streams": [
         {
           "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.50/hls/IVVVAaaa.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16074",
-      "category": "Live Events",
-      "eventName": "Middlesbrough vs Portsmouth",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Middlesbrough",
-        "teamB": "Portsmouth",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/36/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Championship",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/19 15:00:00 +0000",
-        "endTime": "2026/12/19 17:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.41/hls/POPOPOAAAQQ.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16075",
-      "category": "Live Events",
-      "eventName": "Norwich City vs Wolverhampton",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Norwich City",
-        "teamB": "Wolverhampton",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/263/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Championship",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/19 15:00:00 +0000",
-        "endTime": "2026/12/19 17:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.44/hls/BFFFAAAQQ.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16076",
-      "category": "Live Events",
-      "eventName": "Southampton vs Blackburn Rovers",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Southampton",
-        "teamB": "Blackburn Rovers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/45/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/46/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Championship",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/19 15:00:00 +0000",
-        "endTime": "2026/12/19 17:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.50/hls/IVVVAaaaa.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16077",
-      "category": "Live Events",
-      "eventName": "Wrexham vs Queens Park Rangers",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Wrexham",
-        "teamB": "Queens Park Rangers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/64/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Championship",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/19 15:00:00 +0000",
-        "endTime": "2026/12/19 17:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.55/hls/BKKKAAAAQ.m3u8",
+          "streamUrl": "http://193.47.62.59/hls/U222.m3u8",
           "quality": "HD",
           "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
           "backupUrls": []
@@ -1121,26 +740,6 @@
       "streams": []
     },
     {
-      "id": "16082",
-      "category": "Live Events",
-      "eventName": "Excelsior vs AZ Alkmaar",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Excelsior",
-        "teamB": "AZ Alkmaar",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2967/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2950/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "VriendenLoterij Eredivisie",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/19 15:30:00 +0000",
-        "endTime": "2026/12/19 17:50:00 +0000"
-      },
-      "streams": []
-    },
-    {
       "id": "16083",
       "category": "Live Events",
       "eventName": "Fortuna Sittard vs Sparta Rotterdam",
@@ -1161,9 +760,9 @@
       "streams": [
         {
           "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "streamUrl": "http://193.47.62.59/hls/I333AAA.m3u8",
           "quality": "HD",
-          "headers": "",
+          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
           "backupUrls": []
         }
       ]
@@ -1213,26 +812,6 @@
         "isHot": 0,
         "startTime": "2026/12/19 17:30:00 +0000",
         "endTime": "2026/12/19 19:50:00 +0000"
-      },
-      "streams": []
-    },
-    {
-      "id": "16087",
-      "category": "Live Events",
-      "eventName": "AD Ceuta vs Eibar",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "AD Ceuta",
-        "teamB": "Eibar",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2869/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2839/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "LaLiga 2",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/19 15:15:00 +0000",
-        "endTime": "2026/12/19 17:35:00 +0000"
       },
       "streams": []
     },
@@ -1294,7 +873,15 @@
         "startTime": "2026/12/19 16:00:00 +0000",
         "endTime": "2026/12/19 18:20:00 +0000"
       },
-      "streams": []
+      "streams": [
+        {
+          "channelName": "LOW SERVER",
+          "streamUrl": "http://193.47.62.59/hls/SIIIA.m3u8",
+          "quality": "HD",
+          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
+          "backupUrls": []
+        }
+      ]
     },
     {
       "id": "16091",
@@ -1314,155 +901,7 @@
         "startTime": "2026/12/19 20:00:00 +0000",
         "endTime": "2026/12/19 22:20:00 +0000"
       },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16092",
-      "category": "Live Events",
-      "eventName": "Chateaubriant vs Stade Brestois",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Chateaubriant",
-        "teamB": "Stade Brestois",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/6929/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1715/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Coupe de France",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/19 17:00:00 +0000",
-        "endTime": "2026/12/19 19:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16093",
-      "category": "Live Events",
-      "eventName": "Racing Club de France vs Le Havre",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Racing Club de France",
-        "teamB": "Le Havre",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/271880/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1662/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Coupe de France",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/19 17:00:00 +0000",
-        "endTime": "2026/12/19 19:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16094",
-      "category": "Live Events",
-      "eventName": "Lannion vs Le Mans",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Lannion",
-        "teamB": "Le Mans",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/304000/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1672/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Coupe de France",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/19 17:00:00 +0000",
-        "endTime": "2026/12/19 19:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16095",
-      "category": "Live Events",
-      "eventName": "FC St Paul en Jarez vs Troyes",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "FC St Paul en Jarez",
-        "teamB": "Troyes",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/1074340/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1652/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Coupe de France",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/19 17:00:00 +0000",
-        "endTime": "2026/12/19 19:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16096",
-      "category": "Live Events",
-      "eventName": "US Cosne vs AJ Auxerre",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "US Cosne",
-        "teamB": "AJ Auxerre",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/455451/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1646/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Coupe de France",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/19 17:00:00 +0000",
-        "endTime": "2026/12/19 19:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
+      "streams": []
     }
   ]
 }
