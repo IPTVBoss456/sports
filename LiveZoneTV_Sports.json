@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T05:14:38.242777+00:00",
-  "total": 20,
+  "updatedAt": "2026-12-21T13:14:20.205927+00:00",
+  "total": 19,
   "events": [
     {
       "id": "1089",
@@ -178,8 +178,8 @@
         "eventType": "Trans-Tasman Trophy",
         "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/33676/image/dark",
         "isHot": 0,
-        "startTime": "2026/12/21 00:30:18 +0000",
-        "endTime": "2026/12/21 09:00:21 +0000"
+        "startTime": "2026/12/25 23:30:19 +0000",
+        "endTime": "2026/12/26 08:00:24 +0000"
       },
       "streams": [
         {
@@ -255,8 +255,8 @@
         "eventType": "One day International Women",
         "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",
         "isHot": 0,
-        "startTime": "2026/12/20 22:00:46 +0000",
-        "endTime": "2026/12/21 06:00:50 +0000"
+        "startTime": "2026/12/22 22:00:29 +0000",
+        "endTime": "2026/12/23 06:00:34 +0000"
       },
       "streams": [
         {
@@ -351,26 +351,6 @@
           "backupUrls": []
         }
       ]
-    },
-    {
-      "id": "16141",
-      "category": "Live Events",
-      "eventName": "Minnesota Vikings vs Detroit Lions",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Minnesota Vikings",
-        "teamB": "Detroit Lions",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4423/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4419/image",
-        "eventCat": "American football",
-        "eventName": "American football",
-        "eventType": "NFL",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/21 01:20:00 +0000",
-        "endTime": "2026/12/21 04:20:00 +0000"
-      },
-      "streams": []
     },
     {
       "id": "16142",
@@ -617,34 +597,6 @@
       ]
     },
     {
-      "id": "16151",
-      "category": "Live Events",
-      "eventName": "Melbourne Stars vs Brisbane Heat",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Melbourne Stars",
-        "teamB": "Brisbane Heat",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187762/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187736/image",
-        "eventCat": "Cricket",
-        "eventName": "Cricket",
-        "eventType": "Big Bash League",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/21 08:15:00 +0000",
-        "endTime": "2026/12/21 12:15:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
       "id": "16152",
       "category": "Live Events",
       "eventName": "Sydney Sixers vs Melbourne Renegades",
@@ -661,6 +613,34 @@
         "isHot": 0,
         "startTime": "2026/12/22 08:15:00 +0000",
         "endTime": "2026/12/22 12:15:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16153",
+      "category": "Live Events",
+      "eventName": "Kansas City Chiefs vs New England Patriots",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Kansas City Chiefs",
+        "teamB": "New England Patriots",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4422/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4424/image",
+        "eventCat": "American football",
+        "eventName": "American football",
+        "eventType": "NFL",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/22 01:15:00 +0000",
+        "endTime": "2026/12/22 04:15:00 +0000"
       },
       "streams": [
         {
