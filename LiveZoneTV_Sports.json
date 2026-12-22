@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T02:54:15.434858+00:00",
-  "total": 11,
+  "updatedAt": "2026-12-22T09:56:35.098747+00:00",
+  "total": 14,
   "events": [
     {
       "id": "1089",
@@ -73,8 +73,8 @@
         "eventLogo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/WWE_Logo.svg/2243px-WWE_Logo.svg.png",
         "isHot": 0,
         "eventType": "Monday Night RAW",
-        "startTime": "2026/12/22 00:00:26 +0000",
-        "endTime": "2026/12/22 03:00:29 +0000"
+        "startTime": "2026/12/29 00:00:16 +0000",
+        "endTime": "2026/12/29 03:00:20 +0000"
       },
       "streams": [
         {
@@ -392,6 +392,69 @@
       },
       "streams": [
         {
+          "channelName": "SKY CRICKET - AQ",
+          "streamUrl": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
+          "quality": "HD",
+          "headers": "user-agent=Mozilla",
+          "backupUrls": []
+        },
+        {
+          "channelName": "TEN SPORTS HD",
+          "streamUrl": "https://live.msnetworks.net/ten-sports/master.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        },
+        {
+          "channelName": "PTV SPORTS HD",
+          "streamUrl": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        },
+        {
+          "channelName": "TAPMAD - AQ",
+          "streamUrl": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        },
+        {
+          "channelName": "SandBrix HD",
+          "streamUrl": "https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        },
+        {
+          "channelName": "LOW SERVER",
+          "streamUrl": "http://193.47.62.41/hls/WWWWWAA.m3u8",
+          "quality": "HD",
+          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16154",
+      "category": "Live Events",
+      "eventName": "Al-Ahli vs Al-Nassr",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Al-Ahli",
+        "teamB": "Al-Nassr",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/34469/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/23400/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "Saudi Super Cup",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/2119/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/23 16:00:00 +0000",
+        "endTime": "2026/12/23 18:20:00 +0000"
+      },
+      "streams": [
+        {
           "channelName": "CRICFy LIVE",
           "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
           "quality": "HD",
@@ -401,24 +464,88 @@
       ]
     },
     {
-      "id": "16153",
+      "id": "16155",
       "category": "Live Events",
-      "eventName": "Kansas City Chiefs vs New England Patriots",
+      "eventName": "Mansfield Town vs Leyton Orient",
       "status": "UPCOMING",
       "eventInfo": {
-        "teamA": "Kansas City Chiefs",
-        "teamB": "New England Patriots",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4422/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4424/image",
-        "eventCat": "American football",
-        "eventName": "American football",
-        "eventType": "NFL",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "teamA": "Mansfield Town",
+        "teamB": "Leyton Orient",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/70/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/83/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "League One",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
         "isHot": 0,
-        "startTime": "2026/12/22 01:15:00 +0000",
-        "endTime": "2026/12/22 04:15:00 +0000"
+        "startTime": "2026/12/22 19:45:00 +0000",
+        "endTime": "2026/12/22 22:05:00 +0000"
       },
-      "streams": []
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16156",
+      "category": "Live Events",
+      "eventName": "Sporting Braga vs Academico Viseu FC",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Sporting Braga",
+        "teamB": "Académico Viseu FC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2999/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3022/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "Liga Portugal Betclic",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/22 18:45:00 +0000",
+        "endTime": "2026/12/22 21:05:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16157",
+      "category": "Live Events",
+      "eventName": "Sporting CP vs Estoril Praia",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Sporting CP",
+        "teamB": "Estoril Praia",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3001/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4500/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "Liga Portugal Betclic",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/22 20:45:00 +0000",
+        "endTime": "2026/12/22 23:05:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
     }
   ]
 }
