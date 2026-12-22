@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T09:56:35.098747+00:00",
-  "total": 14,
+  "updatedAt": "2026-12-22T17:28:38.294931+00:00",
+  "total": 15,
   "events": [
     {
       "id": "1089",
@@ -283,8 +283,8 @@
         "eventType": "T20 International",
         "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
         "isHot": 0,
-        "startTime": "2026/12/22 13:30:45 +0000",
-        "endTime": "2026/12/22 17:55:55 +0000"
+        "startTime": "2026/12/24 13:30:29 +0000",
+        "endTime": "2026/12/24 17:54:33 +0000"
       },
       "streams": [
         {
@@ -292,13 +292,6 @@
           "streamUrl": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
           "quality": "HD",
           "headers": "",
-          "backupUrls": []
-        },
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.41/hls/OOOOAAAAAQA.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
           "backupUrls": []
         }
       ]
@@ -373,69 +366,6 @@
       "streams": []
     },
     {
-      "id": "16152",
-      "category": "Live Events",
-      "eventName": "Sydney Sixers vs Melbourne Renegades",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Sydney Sixers",
-        "teamB": "Melbourne Renegades",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187764/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187761/image",
-        "eventCat": "Cricket",
-        "eventName": "Cricket",
-        "eventType": "Big Bash League",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/22 08:15:00 +0000",
-        "endTime": "2026/12/22 12:15:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "SKY CRICKET - AQ",
-          "streamUrl": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
-          "quality": "HD",
-          "headers": "user-agent=Mozilla",
-          "backupUrls": []
-        },
-        {
-          "channelName": "TEN SPORTS HD",
-          "streamUrl": "https://live.msnetworks.net/ten-sports/master.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        },
-        {
-          "channelName": "PTV SPORTS HD",
-          "streamUrl": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        },
-        {
-          "channelName": "TAPMAD - AQ",
-          "streamUrl": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        },
-        {
-          "channelName": "SandBrix HD",
-          "streamUrl": "https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        },
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.41/hls/WWWWWAA.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
       "id": "16154",
       "category": "Live Events",
       "eventName": "Al-Ahli vs Al-Nassr",
@@ -452,34 +382,6 @@
         "isHot": 0,
         "startTime": "2026/12/23 16:00:00 +0000",
         "endTime": "2026/12/23 18:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16155",
-      "category": "Live Events",
-      "eventName": "Mansfield Town vs Leyton Orient",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Mansfield Town",
-        "teamB": "Leyton Orient",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/70/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/83/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "League One",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/22 19:45:00 +0000",
-        "endTime": "2026/12/22 22:05:00 +0000"
       },
       "streams": [
         {
@@ -509,15 +411,7 @@
         "startTime": "2026/12/22 18:45:00 +0000",
         "endTime": "2026/12/22 21:05:00 +0000"
       },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
+      "streams": []
     },
     {
       "id": "16157",
@@ -537,6 +431,26 @@
         "startTime": "2026/12/22 20:45:00 +0000",
         "endTime": "2026/12/22 23:05:00 +0000"
       },
+      "streams": []
+    },
+    {
+      "id": "16158",
+      "category": "Live Events",
+      "eventName": "Adelaide Strikers vs Sydney Thunder",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Adelaide Strikers",
+        "teamB": "Sydney Thunder",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187763/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187758/image",
+        "eventCat": "Cricket",
+        "eventName": "Cricket",
+        "eventType": "Big Bash League",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/23 08:15:00 +0000",
+        "endTime": "2026/12/23 12:15:00 +0000"
+      },
       "streams": [
         {
           "channelName": "CRICFy LIVE",
@@ -546,6 +460,54 @@
           "backupUrls": []
         }
       ]
+    },
+    {
+      "id": "16159",
+      "category": "Live Events",
+      "eventName": "Melbourne Renegades vs Hobart Hurricanes",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Melbourne Renegades",
+        "teamB": "Hobart Hurricanes",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187761/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187759/image",
+        "eventCat": "Cricket",
+        "eventName": "Cricket",
+        "eventType": "Big Bash League",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/24 08:15:00 +0000",
+        "endTime": "2026/12/24 12:15:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16160",
+      "category": "Live Events",
+      "eventName": "Inter vs Lazio",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Inter",
+        "teamB": "Lazio",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2697/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2699/image",
+        "eventCat": "Football",
+        "eventName": "Football",
+        "eventType": "Supercoppa Italiana",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/341/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/22 20:00:00 +0000",
+        "endTime": "2026/12/22 22:20:00 +0000"
+      },
+      "streams": []
     }
   ]
 }
