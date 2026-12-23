@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-23T09:13:48.064628+00:00",
-  "total": 35,
+  "updatedAt": "2026-12-23T16:44:10.932641+00:00",
+  "total": 34,
   "events": [
     {
       "id": "1089",
@@ -335,7 +335,22 @@
         "startTime": "2026/12/23 12:30:54 +0000",
         "endTime": "2026/12/23 16:30:58 +0000"
       },
-      "streams": []
+      "streams": [
+        {
+          "channelName": "T SPORTS - AQ",
+          "streamUrl": "http://103.209.196.22:84/feed1001/index.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        },
+        {
+          "channelName": "T SPORTS HD",
+          "streamUrl": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
     },
     {
       "id": "16154",
@@ -357,71 +372,15 @@
       },
       "streams": [
         {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "channelName": "FOX SPORTS HD",
+          "streamUrl": "https://chatgpt.hereisman.net/playlist/63337/load-playlist-multi?",
           "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16158",
-      "category": "Live Events",
-      "eventName": "Adelaide Strikers vs Sydney Thunder",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Adelaide Strikers",
-        "teamB": "Sydney Thunder",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187763/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187758/image",
-        "eventCat": "Cricket",
-        "eventName": "Cricket",
-        "eventType": "Big Bash League",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/23 08:15:00 +0000",
-        "endTime": "2026/12/23 12:15:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "SKY CRICKET - AQ",
-          "streamUrl": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
-          "quality": "HD",
-          "headers": "user-agent=Mozilla",
-          "backupUrls": []
-        },
-        {
-          "channelName": "TEN SPORTS HD",
-          "streamUrl": "https://live.msnetworks.net/ten-sports/master.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        },
-        {
-          "channelName": "PTV SPORTS HD",
-          "streamUrl": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        },
-        {
-          "channelName": "TAPMAD - AQ",
-          "streamUrl": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        },
-        {
-          "channelName": "SandBrix HD",
-          "streamUrl": "https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8",
-          "quality": "HD",
-          "headers": "",
+          "headers": "Referer=https://gooz.aapmains.net",
           "backupUrls": []
         },
         {
           "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.41/hls/WWWWWAA.m3u8",
+          "streamUrl": "http://193.47.62.59/hls/kzzzA.m3u8",
           "quality": "HD",
           "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
           "backupUrls": []
