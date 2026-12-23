@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-23T16:44:10.932641+00:00",
-  "total": 34,
+  "updatedAt": "2026-12-23T21:39:18.988935+00:00",
+  "total": 33,
   "events": [
     {
       "id": "1089",
@@ -332,8 +332,8 @@
         "eventLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
         "eventType": "D3 T20 Trophy",
         "isHot": 0,
-        "startTime": "2026/12/23 12:30:54 +0000",
-        "endTime": "2026/12/23 16:30:58 +0000"
+        "startTime": "2026/12/24 06:30:13 +0000",
+        "endTime": "2026/12/24 16:00:19 +0000"
       },
       "streams": [
         {
@@ -348,41 +348,6 @@
           "streamUrl": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
           "quality": "HD",
           "headers": "",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16154",
-      "category": "Live Events",
-      "eventName": "Al-Ahli vs Al-Nassr",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Al-Ahli",
-        "teamB": "Al-Nassr",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/34469/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/23400/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Saudi Super Cup",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/2119/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/23 16:00:00 +0000",
-        "endTime": "2026/12/23 18:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "FOX SPORTS HD",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/63337/load-playlist-multi?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        },
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.59/hls/kzzzA.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
           "backupUrls": []
         }
       ]
