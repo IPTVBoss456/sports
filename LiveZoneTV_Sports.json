@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T08:37:32.537624+00:00",
-  "total": 33,
+  "updatedAt": "2026-12-24T15:55:56.109031+00:00",
+  "total": 36,
   "events": [
     {
       "id": "1089",
@@ -261,9 +261,9 @@
       "streams": [
         {
           "channelName": "TAPMAD - AQ",
-          "streamUrl": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
+          "streamUrl": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
           "quality": "HD",
-          "headers": "",
+          "headers": "referer=https://tapmad.com/",
           "backupUrls": []
         }
       ]
@@ -332,7 +332,7 @@
         "eventLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
         "eventType": "D3 T20 Trophy",
         "isHot": 0,
-        "startTime": "2026/12/24 06:30:13 +0000",
+        "startTime": "2026/12/24 12:00:17 +0000",
         "endTime": "2026/12/24 16:00:19 +0000"
       },
       "streams": [
@@ -348,55 +348,6 @@
           "streamUrl": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
           "quality": "HD",
           "headers": "",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16159",
-      "category": "Live Events",
-      "eventName": "Melbourne Renegades vs Hobart Hurricanes",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Melbourne Renegades",
-        "teamB": "Hobart Hurricanes",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187761/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187759/image",
-        "eventCat": "Cricket",
-        "eventName": "Cricket",
-        "eventType": "Big Bash League",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/24 08:15:00 +0000",
-        "endTime": "2026/12/24 12:15:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "TEN SPORTS HD",
-          "streamUrl": "https://live.msnetworks.net/ten-sports/master.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        },
-        {
-          "channelName": "PTV SPORTS HD",
-          "streamUrl": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        },
-        {
-          "channelName": "TAPMAD - AQ",
-          "streamUrl": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        },
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.41/hls/BBBBA.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
           "backupUrls": []
         }
       ]
@@ -1064,6 +1015,110 @@
         "endTime": "2026/12/27 20:00:57 +0000"
       },
       "streams": []
+    },
+    {
+      "id": "16185",
+      "category": "Live Events",
+      "eventName": "Philadelphia Eagles vs Houston Texans",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Philadelphia Eagles",
+        "teamB": "Houston Texans",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4428/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4324/image",
+        "eventCat": "American football",
+        "eventName": "American football",
+        "eventType": "NFL",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/25 01:15:00 +0000",
+        "endTime": "2026/12/25 04:15:00 +0000"
+      },
+      "streams": []
+    },
+    {
+      "id": "16186",
+      "category": "Live Events",
+      "eventName": "Sydney Sixers vs Brisbane Heat",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Sydney Sixers",
+        "teamB": "Brisbane Heat",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187764/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187736/image",
+        "eventCat": "Cricket",
+        "eventName": "Cricket",
+        "eventType": "Big Bash League",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/26 07:05:00 +0000",
+        "endTime": "2026/12/26 11:05:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16187",
+      "category": "Live Events",
+      "eventName": "Sydney Thunder vs Melbourne Renegades",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Sydney Thunder",
+        "teamB": "Melbourne Renegades",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187758/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187761/image",
+        "eventCat": "Cricket",
+        "eventName": "Cricket",
+        "eventType": "Big Bash League",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/27 08:15:00 +0000",
+        "endTime": "2026/12/27 12:15:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16188",
+      "category": "Live Events",
+      "eventName": "Perth Scorchers vs Melbourne Stars",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Perth Scorchers",
+        "teamB": "Melbourne Stars",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187735/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187762/image",
+        "eventCat": "Cricket",
+        "eventName": "Cricket",
+        "eventType": "Big Bash League",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/26 10:15:00 +0000",
+        "endTime": "2026/12/26 14:15:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
     }
   ]
 }
