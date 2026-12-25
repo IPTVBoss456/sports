@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T01:27:22.665477+00:00",
-  "total": 36,
+  "updatedAt": "2026-12-25T08:00:02.524201+00:00",
+  "total": 35,
   "events": [
     {
       "id": "1089",
@@ -1013,26 +1013,6 @@
         "isHot": 0,
         "startTime": "2026/12/27 15:30:33 +0000",
         "endTime": "2026/12/27 20:00:57 +0000"
-      },
-      "streams": []
-    },
-    {
-      "id": "16185",
-      "category": "Live Events",
-      "eventName": "Philadelphia Eagles vs Houston Texans",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Philadelphia Eagles",
-        "teamB": "Houston Texans",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4428/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4324/image",
-        "eventCat": "American football",
-        "eventName": "American football",
-        "eventType": "NFL",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/25 01:15:00 +0000",
-        "endTime": "2026/12/25 04:15:00 +0000"
       },
       "streams": []
     },
