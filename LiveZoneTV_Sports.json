@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T07:09:49.570469+00:00",
+  "updatedAt": "2026-12-26T14:12:20.898124+00:00",
   "total": 35,
   "events": [
     {
@@ -17,8 +17,8 @@
         "eventLogo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/WWE_Logo.svg/2243px-WWE_Logo.svg.png",
         "isHot": 0,
         "eventType": "Friday Night SmackDown",
-        "startTime": "2026/12/26 00:00:37 +0000",
-        "endTime": "2026/12/26 03:00:40 +0000"
+        "startTime": "2027/01/02 00:00:14 +0000",
+        "endTime": "2027/01/02 03:00:19 +0000"
       },
       "streams": [
         {
@@ -178,8 +178,8 @@
         "eventType": "Trans-Tasman Trophy",
         "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/33676/image/dark",
         "isHot": 0,
-        "startTime": "2026/12/25 23:30:19 +0000",
-        "endTime": "2026/12/26 08:00:24 +0000"
+        "startTime": "2026/12/26 23:00:19 +0000",
+        "endTime": "2026/12/27 08:00:23 +0000"
       },
       "streams": [
         {
@@ -288,13 +288,6 @@
           "backupUrls": []
         },
         {
-          "channelName": "EUROSPORT HD",
-          "streamUrl": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        },
-        {
           "channelName": "TAPMAD - AQ",
           "streamUrl": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
           "quality": "HD",
@@ -303,7 +296,7 @@
         },
         {
           "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.44/hls/KKKKA.m3u8",
+          "streamUrl": "http://193.47.62.41/hls/FRFRFRa.m3u8",
           "quality": "HD",
           "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
           "backupUrls": []
@@ -325,7 +318,7 @@
         "eventLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
         "eventType": "D3 T20 Trophy",
         "isHot": 0,
-        "startTime": "2026/12/26 06:30:19 +0000",
+        "startTime": "2026/12/26 12:00:17 +0000",
         "endTime": "2026/12/26 16:00:24 +0000"
       },
       "streams": [
@@ -365,10 +358,24 @@
       },
       "streams": [
         {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "channelName": "USA NETWORK HD",
+          "streamUrl": "https://chatgpt.hereisman.net/playlist/63419/load-playlist-multi?",
+          "quality": "HD",
+          "headers": "Referer=https://gooz.aapmains.net",
+          "backupUrls": []
+        },
+        {
+          "channelName": "HD SERVER",
+          "streamUrl": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558694_gqzm.m3u8?auth_key=1798290453-0-0-9a73199625610272f39809d4602d39c0&token=f3d2f96b0f671903&device=4&platform=rrty",
           "quality": "HD",
           "headers": "",
+          "backupUrls": []
+        },
+        {
+          "channelName": "LOW SERVER",
+          "streamUrl": "http://193.47.62.44/hls/N333.m3u8",
+          "quality": "HD",
+          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
           "backupUrls": []
         }
       ]
@@ -645,10 +652,17 @@
       },
       "streams": [
         {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "channelName": "HD SERVER",
+          "streamUrl": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4563769_gqzm.m3u8?auth_key=1798290575-0-0-df5dabc02faa6ebf7f9e1c6eae793b4c&token=b75c81dc6a6dfd4b&device=4&platform=rrty",
           "quality": "HD",
           "headers": "",
+          "backupUrls": []
+        },
+        {
+          "channelName": "LOW SERVER",
+          "streamUrl": "http://193.47.62.41/hls/F111AAAAQQQ.m3u8",
+          "quality": "HD",
+          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
           "backupUrls": []
         }
       ]
@@ -673,10 +687,17 @@
       },
       "streams": [
         {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "channelName": "HD SERVER",
+          "streamUrl": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4563775_gqzm.m3u8?auth_key=1798290575-0-0-6f4e55f69d98ea5e3c159cd6a023d011&token=cd07524bfdaff938&device=4&platform=rrty",
           "quality": "HD",
           "headers": "",
+          "backupUrls": []
+        },
+        {
+          "channelName": "LOW SERVER",
+          "streamUrl": "http://193.47.62.41/hls/F111AAAAQQQQ.m3u8",
+          "quality": "HD",
+          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
           "backupUrls": []
         }
       ]
@@ -1010,62 +1031,6 @@
       "streams": []
     },
     {
-      "id": "16186",
-      "category": "Live Events",
-      "eventName": "Sydney Sixers vs Brisbane Heat",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Sydney Sixers",
-        "teamB": "Brisbane Heat",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187764/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187736/image",
-        "eventCat": "Cricket",
-        "eventName": "Cricket",
-        "eventType": "Big Bash League",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/26 07:05:00 +0000",
-        "endTime": "2026/12/26 11:05:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "SKY CRICKET - AQ",
-          "streamUrl": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
-          "quality": "HD",
-          "headers": "user-agent=Mozilla",
-          "backupUrls": []
-        },
-        {
-          "channelName": "TEN SPORTS HD",
-          "streamUrl": "https://live.msnetworks.net/ten-sports/master.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        },
-        {
-          "channelName": "PTV SPORTS HD",
-          "streamUrl": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        },
-        {
-          "channelName": "TAPMAD - AQ",
-          "streamUrl": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        },
-        {
-          "channelName": "SandBrix HD",
-          "streamUrl": "https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
       "id": "16187",
       "category": "Live Events",
       "eventName": "Sydney Thunder vs Melbourne Renegades",
@@ -1094,22 +1059,50 @@
       ]
     },
     {
-      "id": "16188",
+      "id": "16189",
       "category": "Live Events",
-      "eventName": "Perth Scorchers vs Melbourne Stars",
+      "eventName": "Indianapolis Colts vs Cincinnati Bengals",
       "status": "UPCOMING",
       "eventInfo": {
-        "teamA": "Perth Scorchers",
-        "teamB": "Melbourne Stars",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187735/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187762/image",
-        "eventCat": "Cricket",
-        "eventName": "Cricket",
-        "eventType": "Big Bash League",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+        "teamA": "Indianapolis Colts",
+        "teamB": "Cincinnati Bengals",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4421/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4416/image",
+        "eventCat": "American football",
+        "eventName": "American football",
+        "eventType": "NFL",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
         "isHot": 0,
-        "startTime": "2026/12/26 10:15:00 +0000",
-        "endTime": "2026/12/26 14:15:00 +0000"
+        "startTime": "2026/12/26 21:30:00 +0000",
+        "endTime": "2026/12/27 00:30:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16190",
+      "category": "Live Events",
+      "eventName": "Minnesota Vikings vs Washington Commanders",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Minnesota Vikings",
+        "teamB": "Washington Commanders",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4423/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4432/image",
+        "eventCat": "American football",
+        "eventName": "American football",
+        "eventType": "NFL",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/27 01:00:00 +0000",
+        "endTime": "2026/12/27 04:00:00 +0000"
       },
       "streams": [
         {
