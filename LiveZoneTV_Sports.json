@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T14:12:20.898124+00:00",
-  "total": 35,
+  "updatedAt": "2026-12-26T18:57:08.641790+00:00",
+  "total": 18,
   "events": [
     {
       "id": "1089",
@@ -225,10 +225,17 @@
       },
       "streams": [
         {
-          "channelName": "HOTSTAR - IN",
-          "streamUrl": "https://livetv.hotstar.com/mp1/gec-india-1540065782/fce958099ca84fc3b980e651a4a668a8/index.mpd",
+          "channelName": "HOTSTAR HIN - IN",
+          "streamUrl": "https://live-jiol.cdn.hotstar.com/hls/live/2123031/inallow-indvssa-2026/hin/1540089929/15mindvrm0152d9cd3fef9347f0bd7dd06193c8c6b126december2026/master_ap.m3u8?hdnea=exp=1798384961~acl=/hls/live/2123031/inallow-indvssa-2026/hin/1540089929/15mindvrm0152d9cd3fef9347f0bd7dd06193c8c6b126december2026~ttl=86400~type=free~data=ip=SatED4h4fCm5yikVzUz7Ih-userid=4UdYZZLiD9CgDmkUFosHNCZwhSmX79vV7iTKiIr8pFQP-did=vYVmpTyKevW-cc=in-bl=jhs-ctype=sport_live-de=1-ut=guest-~hmac=d94d2de84ea6886e72833fbdd34cbcd66e3aeb68fcb71cb2910051a106cc9050",
           "quality": "HD",
-          "headers": "cookie=hdntl=exp=1796888864~acl=%2f*~id=4d3b7de088eeaec2207bbd993c44dd9a~data=hdntl~hmac=e3e1580b087c153fee6a4707781d09c05b430a67bd9fecccf8ba1d625d0400f8|Referer=https://www.hotstar.com/|Origin=https://www.hotstar.com|drmScheme=clearkey|drmLicense=b7cdde012ce04e90a08b90622e020000:13603245acab444faef6cab5198de55f",
+          "headers": "",
+          "backupUrls": []
+        },
+        {
+          "channelName": "HOTSTAR ENG - IN",
+          "streamUrl": "https://live-jiol.cdn.hotstar.com/hls/live/2123181/inallow-indvssa-2026/eng/1540089929/15mindvrm0152d9cd3fef9347f0bd7dd06193c8c6b126december2026/master_ap.m3u8?hdnea=exp=1798384893~acl=/hls/live/2123181/inallow-indvssa-2026/eng/1540089929/15mindvrm0152d9cd3fef9347f0bd7dd06193c8c6b126december2026~ttl=86400~type=free~data=ip=7kRmOrhnKFI3xMJ7ld28zH-userid=4UdYZZLiD9CgDmkUFosHNCZwhSmX79vV7iTKiIr8pFQP-did=vYVmpTyKevW-cc=in-bl=jhs-ctype=sport_live-de=1-ut=guest-~hmac=11cfeb0722398df1491e4b5a771c8705f46194722beafabe10212a14a1aacb49",
+          "quality": "HD",
+          "headers": "",
           "backupUrls": []
         }
       ]
@@ -276,8 +283,8 @@
         "eventType": "Basil D'Oliveira Trophy",
         "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/18699/image/dark",
         "isHot": 0,
-        "startTime": "2026/12/26 08:00:12 +0000",
-        "endTime": "2026/12/26 16:00:16 +0000"
+        "startTime": "2026/12/27 08:00:18 +0000",
+        "endTime": "2026/12/27 16:00:23 +0000"
       },
       "streams": [
         {
@@ -318,8 +325,8 @@
         "eventLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
         "eventType": "D3 T20 Trophy",
         "isHot": 0,
-        "startTime": "2026/12/26 12:00:17 +0000",
-        "endTime": "2026/12/26 16:00:24 +0000"
+        "startTime": "2026/12/28 06:30:40 +0000",
+        "endTime": "2026/12/28 16:30:43 +0000"
       },
       "streams": [
         {
@@ -335,157 +342,10 @@
           "quality": "HD",
           "headers": "",
           "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16161",
-      "category": "Live Events",
-      "eventName": "Aston Villa vs Leeds United",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Aston Villa",
-        "teamB": "Leeds United",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/40/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/34/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Premier League",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/26 12:30:00 +0000",
-        "endTime": "2026/12/26 14:50:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "USA NETWORK HD",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/63419/load-playlist-multi?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
         },
         {
-          "channelName": "HD SERVER",
-          "streamUrl": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558694_gqzm.m3u8?auth_key=1798290453-0-0-9a73199625610272f39809d4602d39c0&token=f3d2f96b0f671903&device=4&platform=rrty",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        },
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.44/hls/N333.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16162",
-      "category": "Live Events",
-      "eventName": "Everton vs Sunderland",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Everton",
-        "teamB": "Sunderland",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/48/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/41/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Premier League",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/26 15:00:00 +0000",
-        "endTime": "2026/12/26 17:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16163",
-      "category": "Live Events",
-      "eventName": "Fulham vs Brighton Hove Albion",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Fulham",
-        "teamB": "Brighton & Hove Albion",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/43/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/30/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Premier League",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/26 15:00:00 +0000",
-        "endTime": "2026/12/26 17:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16164",
-      "category": "Live Events",
-      "eventName": "Ipswich Town vs Brentford",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Ipswich Town",
-        "teamB": "Brentford",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/32/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/50/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Premier League",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/26 15:00:00 +0000",
-        "endTime": "2026/12/26 17:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16165",
-      "category": "Live Events",
-      "eventName": "Tottenham Hotspur vs Bournemouth",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Tottenham Hotspur",
-        "teamB": "Bournemouth",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/33/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/60/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Premier League",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/26 15:00:00 +0000",
-        "endTime": "2026/12/26 17:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "channelName": "T SPORTS - LQ",
+          "streamUrl": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8",
           "quality": "HD",
           "headers": "",
           "backupUrls": []
@@ -512,10 +372,38 @@
       },
       "streams": [
         {
+          "channelName": "SKY SPORTS EPL",
+          "streamUrl": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=",
+          "quality": "HD",
+          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0",
+          "backupUrls": []
+        },
+        {
+          "channelName": "PEACOCK HD",
+          "streamUrl": "https://chatgpt.hereisman.net/playlist/63424/load-playlist-multi?",
+          "quality": "HD",
+          "headers": "Referer=https://gooz.aapmains.net",
+          "backupUrls": []
+        },
+        {
           "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "streamUrl": "https://chatgpt.hereisman.net/playlist/63427/load-playlist-multi?&.m3u8",
+          "quality": "HD",
+          "headers": "Referer=https://gooz.aapmains.net",
+          "backupUrls": []
+        },
+        {
+          "channelName": "HD SERVER",
+          "streamUrl": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558710_gqzm.m3u8?auth_key=1798309123-0-0-b53b51403578182637655e2b34d3081c&token=d289d5e2c19f2d53&device=4&platform=rrty",
           "quality": "HD",
           "headers": "",
+          "backupUrls": []
+        },
+        {
+          "channelName": "LOW SERVER",
+          "streamUrl": "http://193.47.62.55/hls/HJJJ.m3u8",
+          "quality": "HD",
+          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
           "backupUrls": []
         }
       ]
@@ -540,10 +428,10 @@
       },
       "streams": [
         {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "channelName": "SKY SPORTS EPL",
+          "streamUrl": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=",
           "quality": "HD",
-          "headers": "",
+          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0",
           "backupUrls": []
         }
       ]
@@ -621,356 +509,6 @@
         "isHot": 0,
         "startTime": "2026/12/27 19:00:00 +0000",
         "endTime": "2026/12/27 21:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16171",
-      "category": "Live Events",
-      "eventName": "Bolton Wanderers vs Burnley",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Bolton Wanderers",
-        "teamB": "Burnley",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/5/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/6/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Championship",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/26 12:30:00 +0000",
-        "endTime": "2026/12/26 14:50:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "HD SERVER",
-          "streamUrl": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4563769_gqzm.m3u8?auth_key=1798290575-0-0-df5dabc02faa6ebf7f9e1c6eae793b4c&token=b75c81dc6a6dfd4b&device=4&platform=rrty",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        },
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.41/hls/F111AAAAQQQ.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16172",
-      "category": "Live Events",
-      "eventName": "Sheffield United vs Middlesbrough",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Sheffield United",
-        "teamB": "Middlesbrough",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/15/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/36/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Championship",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/26 12:30:00 +0000",
-        "endTime": "2026/12/26 14:50:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "HD SERVER",
-          "streamUrl": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4563775_gqzm.m3u8?auth_key=1798290575-0-0-6f4e55f69d98ea5e3c159cd6a023d011&token=cd07524bfdaff938&device=4&platform=rrty",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        },
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.41/hls/F111AAAAQQQQ.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16173",
-      "category": "Live Events",
-      "eventName": "Blackburn Rovers vs Birmingham City",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Blackburn Rovers",
-        "teamB": "Birmingham City",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/46/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/9/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Championship",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/26 15:00:00 +0000",
-        "endTime": "2026/12/26 17:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16174",
-      "category": "Live Events",
-      "eventName": "Cardiff City vs Millwall",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Cardiff City",
-        "teamB": "Millwall",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/61/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/25/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Championship",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/26 15:00:00 +0000",
-        "endTime": "2026/12/26 17:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16175",
-      "category": "Live Events",
-      "eventName": "Charlton Athletic vs Southampton",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Charlton Athletic",
-        "teamB": "Southampton",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/47/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/45/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Championship",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/26 15:00:00 +0000",
-        "endTime": "2026/12/26 17:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16176",
-      "category": "Live Events",
-      "eventName": "Lincoln City vs West Bromwich Albion",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Lincoln City",
-        "teamB": "West Bromwich Albion",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/92/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/8/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Championship",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/26 15:00:00 +0000",
-        "endTime": "2026/12/26 17:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16177",
-      "category": "Live Events",
-      "eventName": "Portsmouth vs Watford",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Portsmouth",
-        "teamB": "Watford",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/24/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Championship",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/26 15:00:00 +0000",
-        "endTime": "2026/12/26 17:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16178",
-      "category": "Live Events",
-      "eventName": "Preston North End vs Derby County",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Preston North End",
-        "teamB": "Derby County",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/21/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/27/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Championship",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/26 15:00:00 +0000",
-        "endTime": "2026/12/26 17:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16179",
-      "category": "Live Events",
-      "eventName": "Queens Park Rangers vs Bristol City",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Queens Park Rangers",
-        "teamB": "Bristol City",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/1/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/58/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Championship",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/26 15:00:00 +0000",
-        "endTime": "2026/12/26 17:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16180",
-      "category": "Live Events",
-      "eventName": "Stoke City vs Wrexham",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Stoke City",
-        "teamB": "Wrexham",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/29/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/64/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Championship",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/26 15:00:00 +0000",
-        "endTime": "2026/12/26 17:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16181",
-      "category": "Live Events",
-      "eventName": "West Ham United vs Norwich City",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "West Ham United",
-        "teamB": "Norwich City",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/37/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/263/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Championship",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/26 15:00:00 +0000",
-        "endTime": "2026/12/26 17:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16182",
-      "category": "Live Events",
-      "eventName": "Wolverhampton vs Swansea City",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Wolverhampton",
-        "teamB": "Swansea City",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/74/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Championship",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/26 15:00:00 +0000",
-        "endTime": "2026/12/26 17:20:00 +0000"
       },
       "streams": [
         {
@@ -1076,15 +614,7 @@
         "startTime": "2026/12/26 21:30:00 +0000",
         "endTime": "2026/12/27 00:30:00 +0000"
       },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
+      "streams": []
     },
     {
       "id": "16190",
@@ -1104,15 +634,7 @@
         "startTime": "2026/12/27 01:00:00 +0000",
         "endTime": "2026/12/27 04:00:00 +0000"
       },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
+      "streams": []
     }
   ]
 }
