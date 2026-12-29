@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T08:04:34.440029+00:00",
-  "total": 38,
+  "updatedAt": "2026-12-29T16:29:50.055803+00:00",
+  "total": 37,
   "events": [
     {
       "id": "1089",
@@ -225,15 +225,22 @@
       },
       "streams": [
         {
+          "channelName": "A SPORTS HD",
+          "streamUrl": "https://live.msnetworks.net/a-sports/master.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        },
+        {
           "channelName": "HOTSTAR HIN - IN",
-          "streamUrl": "https://live-jiol.cdn.hotstar.com/hls/live/2123031/inallow-indvssa-2026/hin/1540089929/15mindvrm0152d9cd3fef9347f0bd7dd06193c8c6b126december2026/master_ap.m3u8?hdnea=exp=1798384961~acl=/hls/live/2123031/inallow-indvssa-2026/hin/1540089929/15mindvrm0152d9cd3fef9347f0bd7dd06193c8c6b126december2026~ttl=86400~type=free~data=ip=SatED4h4fCm5yikVzUz7Ih-userid=4UdYZZLiD9CgDmkUFosHNCZwhSmX79vV7iTKiIr8pFQP-did=vYVmpTyKevW-cc=in-bl=jhs-ctype=sport_live-de=1-ut=guest-~hmac=d94d2de84ea6886e72833fbdd34cbcd66e3aeb68fcb71cb2910051a106cc9050",
+          "streamUrl": "https://live-jiol.cdn.hotstar.com/hls/live/2123031/inallow-indvssa-2026/hin/1540089932/15mindvrm012f447b34f0024e66af108805afbf13ed29december2026/master_ap.m3u8?hdnea=exp=1798644611~acl=/hls/live/2123031/inallow-indvssa-2026/hin/1540089932/15mindvrm012f447b34f0024e66af108805afbf13ed29december2026~ttl=86400~type=free~data=ip=NOrJDKLYnuVYuRUe1zZTb2-userid=E2ob5flyPbOSgLs3SfSJOx5Mj8XbJLxAFanDxAGaJ1UW-did=ttvXe02vjJc-cc=in-bl=jhs-ctype=sport_live-de=1-ut=guest-~hmac=0052f7b39f65a02da4b1c44419d9c153a4467ac38ecad2a4b068e96b26ffa308",
           "quality": "HD",
           "headers": "",
           "backupUrls": []
         },
         {
           "channelName": "HOTSTAR ENG - IN",
-          "streamUrl": "https://live-jiol.cdn.hotstar.com/hls/live/2123181/inallow-indvssa-2026/eng/1540089929/15mindvrm0152d9cd3fef9347f0bd7dd06193c8c6b126december2026/master_ap.m3u8?hdnea=exp=1798384893~acl=/hls/live/2123181/inallow-indvssa-2026/eng/1540089929/15mindvrm0152d9cd3fef9347f0bd7dd06193c8c6b126december2026~ttl=86400~type=free~data=ip=7kRmOrhnKFI3xMJ7ld28zH-userid=4UdYZZLiD9CgDmkUFosHNCZwhSmX79vV7iTKiIr8pFQP-did=vYVmpTyKevW-cc=in-bl=jhs-ctype=sport_live-de=1-ut=guest-~hmac=11cfeb0722398df1491e4b5a771c8705f46194722beafabe10212a14a1aacb49",
+          "streamUrl": "https://live-jiol.cdn.hotstar.com/hls/live/2123181/inallow-indvssa-2026/eng/1540089932/15mindvrm012f447b34f0024e66af108805afbf13ed29december2026/master_ap.m3u8?a=ns&hdnea=exp=1798644621~acl=/hls/live/2123181/inallow-indvssa-2026/eng/1540089932/15mindvrm012f447b34f0024e66af108805afbf13ed29december2026~ttl=86400~type=free~data=ip=6ieWHcASKohlQQgb3vas1P-userid=k0AmaRho544WTJeq7s4mVOe1tLKrdCweWL5EpCFBviGg-did=74QTpt8i0CVx3aEDdiOXkq-cc=in-bl=jhs-ctype=sport_live-de=1-ut=guest-~hmac=10efc950c4c4f72bb841fde86991383a3b73b923698912010405e33e6c1adf32",
           "quality": "HD",
           "headers": "",
           "backupUrls": []
@@ -255,8 +262,8 @@
         "eventType": "Basil D'Oliveira Trophy",
         "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/18699/image/dark",
         "isHot": 0,
-        "startTime": "2026/12/29 08:00:56 +0000",
-        "endTime": "2026/12/29 16:00:00 +0000"
+        "startTime": "2027/01/03 08:30:38 +0000",
+        "endTime": "2027/01/03 17:00:45 +0000"
       },
       "streams": [
         {
@@ -297,8 +304,8 @@
         "eventLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
         "eventType": "D3 T20 Trophy",
         "isHot": 0,
-        "startTime": "2026/12/29 06:30:39 +0000",
-        "endTime": "2026/12/29 16:30:11 +0000"
+        "startTime": "2026/12/30 12:00:08 +0000",
+        "endTime": "2026/12/30 16:30:11 +0000"
       },
       "streams": [
         {
@@ -343,55 +350,6 @@
         "endTime": "2027/01/07 20:00:04 +0000"
       },
       "streams": []
-    },
-    {
-      "id": "16202",
-      "category": "Live Events",
-      "eventName": "Hobart Hurricanes vs Melbourne Stars",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Hobart Hurricanes",
-        "teamB": "Melbourne Stars",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187759/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187762/image",
-        "eventCat": "Cricket",
-        "eventName": "Cricket",
-        "eventType": "Big Bash League",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/29 08:15:00 +0000",
-        "endTime": "2026/12/29 12:15:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "TEN SPORTS HD",
-          "streamUrl": "https://live.msnetworks.net/ten-sports/master.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        },
-        {
-          "channelName": "PTV SPORTS HD",
-          "streamUrl": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        },
-        {
-          "channelName": "EUROSPORT HD",
-          "streamUrl": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        },
-        {
-          "channelName": "TAPMAD - AQ",
-          "streamUrl": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        }
-      ]
     },
     {
       "id": "16203",
