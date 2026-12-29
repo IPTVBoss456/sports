@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T16:58:04.269756+00:00",
-  "total": 35,
+  "updatedAt": "2026-12-29T00:57:20.591395+00:00",
+  "total": 34,
   "events": [
     {
       "id": "1089",
@@ -198,7 +198,7 @@
         },
         {
           "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.41/hls/FRFRFRa.m3u8",
+          "streamUrl": "http://193.47.62.44/hls/55666.m3u8",
           "quality": "HD",
           "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
           "backupUrls": []
@@ -297,8 +297,8 @@
         "eventLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
         "eventType": "D3 T20 Trophy",
         "isHot": 0,
-        "startTime": "2026/12/28 12:00:55 +0000",
-        "endTime": "2026/12/28 16:30:43 +0000"
+        "startTime": "2026/12/29 06:30:39 +0000",
+        "endTime": "2026/12/29 16:30:11 +0000"
       },
       "streams": [
         {
@@ -1088,34 +1088,6 @@
           "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
           "quality": "HD",
           "headers": "",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16227",
-      "category": "Live Events",
-      "eventName": "Globe Soccer Awards 2026",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Globe Soccer Awards",
-        "teamB": "Globe Soccer Awards",
-        "teamAFlag": "https://pbs.twimg.com/profile_images/1856754302624124928/zp7Y_XR5.jpg",
-        "teamBFlag": "https://pbs.twimg.com/profile_images/1856754302624124928/zp7Y_XR5.jpg",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventLogo": "https://pbs.twimg.com/profile_images/1856754302624124928/zp7Y_XR5.jpg",
-        "eventType": "Globe Soccer Awards 2026",
-        "isHot": 0,
-        "startTime": "2026/12/28 15:00:53 +0000",
-        "endTime": "2026/12/28 17:55:56 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.59/hls/ORRR.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
           "backupUrls": []
         }
       ]
