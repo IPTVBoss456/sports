@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T00:57:20.591395+00:00",
-  "total": 34,
+  "updatedAt": "2026-12-29T08:04:34.440029+00:00",
+  "total": 38,
   "events": [
     {
       "id": "1089",
@@ -73,8 +73,8 @@
         "eventLogo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/WWE_Logo.svg/2243px-WWE_Logo.svg.png",
         "isHot": 0,
         "eventType": "Monday Night RAW",
-        "startTime": "2026/12/29 00:00:16 +0000",
-        "endTime": "2026/12/29 03:00:20 +0000"
+        "startTime": "2027/01/05 00:00:34 +0000",
+        "endTime": "2027/01/05 03:00:38 +0000"
       },
       "streams": [
         {
@@ -178,8 +178,8 @@
         "eventType": "Trans-Tasman Trophy",
         "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/33676/image/dark",
         "isHot": 0,
-        "startTime": "2026/12/28 23:30:02 +0000",
-        "endTime": "2026/12/29 08:00:06 +0000"
+        "startTime": "2026/12/29 23:00:25 +0000",
+        "endTime": "2026/12/30 08:00:30 +0000"
       },
       "streams": [
         {
@@ -345,26 +345,6 @@
       "streams": []
     },
     {
-      "id": "16200",
-      "category": "Live Events",
-      "eventName": "Detroit Lions vs New York Giants",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Detroit Lions",
-        "teamB": "New York Giants",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4419/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4426/image",
-        "eventCat": "American football",
-        "eventName": "American football",
-        "eventType": "NFL",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "isHot": 0,
-        "startTime": "2026/12/29 01:15:00 +0000",
-        "endTime": "2026/12/29 04:15:00 +0000"
-      },
-      "streams": []
-    },
-    {
       "id": "16202",
       "category": "Live Events",
       "eventName": "Hobart Hurricanes vs Melbourne Stars",
@@ -383,13 +363,6 @@
         "endTime": "2026/12/29 12:15:00 +0000"
       },
       "streams": [
-        {
-          "channelName": "SKY CRICKET - AQ",
-          "streamUrl": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
-          "quality": "HD",
-          "headers": "user-agent=Mozilla",
-          "backupUrls": []
-        },
         {
           "channelName": "TEN SPORTS HD",
           "streamUrl": "https://live.msnetworks.net/ten-sports/master.m3u8",
@@ -1081,6 +1054,146 @@
         "isHot": 0,
         "startTime": "2026/12/29 18:45:00 +0000",
         "endTime": "2026/12/29 21:05:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16228",
+      "category": "Live Events",
+      "eventName": "Cincinnati Bengals vs Baltimore Ravens",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Cincinnati Bengals",
+        "teamB": "Baltimore Ravens",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4416/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4413/image",
+        "eventCat": "American football",
+        "eventName": "American football",
+        "eventType": "NFL",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "isHot": 0,
+        "startTime": "2027/01/01 01:15:00 +0000",
+        "endTime": "2027/01/01 04:15:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16229",
+      "category": "Live Events",
+      "eventName": "Melbourne Renegades vs Sydney Sixers",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Melbourne Renegades",
+        "teamB": "Sydney Sixers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187761/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187764/image",
+        "eventCat": "Cricket",
+        "eventName": "Cricket",
+        "eventType": "Big Bash League",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+        "isHot": 0,
+        "startTime": "2027/01/01 05:00:00 +0000",
+        "endTime": "2027/01/01 09:00:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16230",
+      "category": "Live Events",
+      "eventName": "Brisbane Heat vs Hobart Hurricanes",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Brisbane Heat",
+        "teamB": "Hobart Hurricanes",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187736/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187759/image",
+        "eventCat": "Cricket",
+        "eventName": "Cricket",
+        "eventType": "Big Bash League",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+        "isHot": 0,
+        "startTime": "2027/01/01 08:15:00 +0000",
+        "endTime": "2027/01/01 12:15:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16231",
+      "category": "Live Events",
+      "eventName": "Adelaide Strikers vs Melbourne Stars",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Adelaide Strikers",
+        "teamB": "Melbourne Stars",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187763/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187762/image",
+        "eventCat": "Cricket",
+        "eventName": "Cricket",
+        "eventType": "Big Bash League",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/31 08:15:00 +0000",
+        "endTime": "2026/12/31 12:15:00 +0000"
+      },
+      "streams": [
+        {
+          "channelName": "CRICFy LIVE",
+          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        }
+      ]
+    },
+    {
+      "id": "16232",
+      "category": "Live Events",
+      "eventName": "Perth Scorchers vs Sydney Thunder",
+      "status": "UPCOMING",
+      "eventInfo": {
+        "teamA": "Perth Scorchers",
+        "teamB": "Sydney Thunder",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187735/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187758/image",
+        "eventCat": "Cricket",
+        "eventName": "Cricket",
+        "eventType": "Big Bash League",
+        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+        "isHot": 0,
+        "startTime": "2026/12/30 08:15:00 +0000",
+        "endTime": "2026/12/30 12:15:00 +0000"
       },
       "streams": [
         {
