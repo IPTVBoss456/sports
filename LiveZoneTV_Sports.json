@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T16:03:26.983645+00:00",
-  "total": 53,
+  "updatedAt": "2027-01-01T22:13:29.137904+00:00",
+  "total": 41,
   "events": [
     {
       "id": "1089",
@@ -262,8 +262,8 @@
         "eventLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
         "eventType": "D3 T20 Trophy",
         "isHot": 0,
-        "startTime": "2027/01/01 12:45:12 +0000",
-        "endTime": "2027/01/01 17:00:46 +0000"
+        "startTime": "2027/01/03 06:30:37 +0000",
+        "endTime": "2027/01/03 16:30:45 +0000"
       },
       "streams": [
         {
@@ -358,356 +358,6 @@
       ]
     },
     {
-      "id": "16238",
-      "category": "Live Events",
-      "eventName": "Birmingham City vs Portsmouth",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Birmingham City",
-        "teamB": "Portsmouth",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/9/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Championship",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "isHot": 0,
-        "startTime": "2027/01/01 15:00:00 +0000",
-        "endTime": "2027/01/01 17:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "HD SERVER",
-          "streamUrl": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4563792_gqzm.m3u8?auth_key=1798818919-0-0-84dbfe53314b1497e0dbf4bf644072fe&token=0452345ebadbfeab&device=4&platform=rrty",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        },
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.44/hls/J888.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16239",
-      "category": "Live Events",
-      "eventName": "Bristol City vs West Ham United",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Bristol City",
-        "teamB": "West Ham United",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/58/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/37/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Championship",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "isHot": 0,
-        "startTime": "2027/01/01 15:00:00 +0000",
-        "endTime": "2027/01/01 17:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://chatgpt.hereisman.net/playlist/63821/load-playlist-multi?",
-          "quality": "HD",
-          "headers": "Referer=https://gooz.aapmains.net",
-          "backupUrls": []
-        },
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.59/hls/LVVV.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16240",
-      "category": "Live Events",
-      "eventName": "Derby County vs Blackburn Rovers",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Derby County",
-        "teamB": "Blackburn Rovers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/27/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/46/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Championship",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "isHot": 0,
-        "startTime": "2027/01/01 15:00:00 +0000",
-        "endTime": "2027/01/01 17:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "HD SERVER",
-          "streamUrl": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4563795_gqzm.m3u8?auth_key=1798818795-0-0-8ee482a3afed90ad9ba9223d258689b8&token=f9d55730c918705b&device=4&platform=rrty",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        },
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.50/hls/IBBB.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16241",
-      "category": "Live Events",
-      "eventName": "Middlesbrough vs Preston North End",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Middlesbrough",
-        "teamB": "Preston North End",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/36/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/21/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Championship",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "isHot": 0,
-        "startTime": "2027/01/01 15:00:00 +0000",
-        "endTime": "2027/01/01 17:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "HD SERVER",
-          "streamUrl": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4563796_gqzm.m3u8?auth_key=1798818795-0-0-0dc2daf55421645e31a4e1a61be98010&token=53969f129a9c1626&device=4&platform=rrty",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        },
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.44/hls/J888A.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16242",
-      "category": "Live Events",
-      "eventName": "Norwich City vs Lincoln City",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Norwich City",
-        "teamB": "Lincoln City",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/263/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/92/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Championship",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "isHot": 0,
-        "startTime": "2027/01/01 15:00:00 +0000",
-        "endTime": "2027/01/01 17:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "HD SERVER",
-          "streamUrl": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4563798_gqzm.m3u8?auth_key=1798818795-0-0-1461a5bf10a846d1e7c2f629659d035a&token=7a832884974d413a&device=4&platform=rrty",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        },
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.59/hls/LVVVA.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16243",
-      "category": "Live Events",
-      "eventName": "Southampton vs Cardiff City",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Southampton",
-        "teamB": "Cardiff City",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/45/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/61/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Championship",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "isHot": 0,
-        "startTime": "2027/01/01 15:00:00 +0000",
-        "endTime": "2027/01/01 17:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "HD SERVER",
-          "streamUrl": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4563801_gqzm.m3u8?auth_key=1798818796-0-0-3afbc6be2f622977d66fee4d3b8b8b24&token=14d0411150337729&device=4&platform=rrty",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        },
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.50/hls/IBBBA.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16244",
-      "category": "Live Events",
-      "eventName": "Swansea City vs Charlton Athletic",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Swansea City",
-        "teamB": "Charlton Athletic",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/74/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/47/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Championship",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "isHot": 0,
-        "startTime": "2027/01/01 15:00:00 +0000",
-        "endTime": "2027/01/01 17:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "HD SERVER",
-          "streamUrl": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4563802_gqzm.m3u8?auth_key=1798818795-0-0-f5b66cfa9e904b60dc0d94c928eee6bd&token=09cbd3c85fcbf0ae&device=4&platform=rrty",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        },
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.44/hls/J888AA.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16245",
-      "category": "Live Events",
-      "eventName": "Watford vs Queens Park Rangers",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Watford",
-        "teamB": "Queens Park Rangers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/24/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Championship",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "isHot": 0,
-        "startTime": "2027/01/01 15:00:00 +0000",
-        "endTime": "2027/01/01 17:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "HD SERVER",
-          "streamUrl": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4563799_gqzm.m3u8?auth_key=1798818795-0-0-f8b257f998789a7ed66f899b03ec8ec7&token=7a311e12d53a4e20&device=4&platform=rrty",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        },
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.59/hls/LVVVAA.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16246",
-      "category": "Live Events",
-      "eventName": "West Bromwich Albion vs Stoke City",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "West Bromwich Albion",
-        "teamB": "Stoke City",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/8/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/29/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Championship",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "isHot": 0,
-        "startTime": "2027/01/01 15:00:00 +0000",
-        "endTime": "2027/01/01 17:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "HD SERVER",
-          "streamUrl": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4563800_gqzm.m3u8?auth_key=1798818796-0-0-1a5b5585ce436866438055ccc0b6f87c&token=3890d16fdc9a6099&device=4&platform=rrty",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        },
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.50/hls/IBBBAA.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16247",
-      "category": "Live Events",
-      "eventName": "Wrexham vs Bolton Wanderers",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Wrexham",
-        "teamB": "Bolton Wanderers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/64/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/5/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Championship",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "isHot": 0,
-        "startTime": "2027/01/01 15:00:00 +0000",
-        "endTime": "2027/01/01 17:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "HD SERVER",
-          "streamUrl": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4563803_gqzm.m3u8?auth_key=1798818671-0-0-faea9592e9637898cb3402f6dfdccc65&token=95b48a7a82da1741&device=4&platform=rrty",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        },
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.44/hls/J888AAA.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
       "id": "16248",
       "category": "Live Events",
       "eventName": "Burnley vs Sheffield United",
@@ -725,7 +375,22 @@
         "startTime": "2027/01/01 17:30:00 +0000",
         "endTime": "2027/01/01 19:50:00 +0000"
       },
-      "streams": []
+      "streams": [
+        {
+          "channelName": "HD SERVER",
+          "streamUrl": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4563794_gqzm.m3u8?auth_key=1798825794-0-0-92bfa38e674aa211be07a150c949dd1f&token=141e7fd8fdd3659f&device=4&platform=rrty",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        },
+        {
+          "channelName": "LOW SERVER",
+          "streamUrl": "http://193.47.62.59/hls/IBBBAAAA.m3u8",
+          "quality": "HD",
+          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
+          "backupUrls": []
+        }
+      ]
     },
     {
       "id": "16249",
@@ -751,6 +416,13 @@
           "streamUrl": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=",
           "quality": "HD",
           "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0",
+          "backupUrls": []
+        },
+        {
+          "channelName": "LOW SERVER",
+          "streamUrl": "http://193.47.62.50/hls/DEDEDE.m3u8",
+          "quality": "HD",
+          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
           "backupUrls": []
         }
       ]
@@ -1342,54 +1014,6 @@
           "backupUrls": []
         }
       ]
-    },
-    {
-      "id": "16272",
-      "category": "Live Events",
-      "eventName": "Neom SC vs Al-Ahli",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Neom SC",
-        "teamB": "Al-Ahli",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/530631/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/34469/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Saudi Pro League",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-        "isHot": 0,
-        "startTime": "2027/01/01 14:00:00 +0000",
-        "endTime": "2027/01/01 16:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.55/hls/BSSSAAAA.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16273",
-      "category": "Live Events",
-      "eventName": "Al-Nassr vs Al-Hilal",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Al-Nassr",
-        "teamB": "Al-Hilal",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/23400/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/21895/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Saudi Pro League",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-        "isHot": 0,
-        "startTime": "2027/01/01 16:30:00 +0000",
-        "endTime": "2027/01/01 18:50:00 +0000"
-      },
-      "streams": []
     },
     {
       "id": "16274",
