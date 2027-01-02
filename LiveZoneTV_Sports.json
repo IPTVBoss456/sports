@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T22:13:29.137904+00:00",
-  "total": 41,
+  "updatedAt": "2027-01-02T02:45:05.836777+00:00",
+  "total": 38,
   "events": [
     {
       "id": "1089",
@@ -310,26 +310,6 @@
       "streams": []
     },
     {
-      "id": "16228",
-      "category": "Live Events",
-      "eventName": "Cincinnati Bengals vs Baltimore Ravens",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Cincinnati Bengals",
-        "teamB": "Baltimore Ravens",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4416/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4413/image",
-        "eventCat": "American football",
-        "eventName": "American football",
-        "eventType": "NFL",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "isHot": 0,
-        "startTime": "2027/01/01 01:15:00 +0000",
-        "endTime": "2027/01/01 04:15:00 +0000"
-      },
-      "streams": []
-    },
-    {
       "id": "16236",
       "category": "Live Events",
       "eventName": "India vs Zimbabwe",
@@ -353,76 +333,6 @@
           "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
           "quality": "HD",
           "headers": "",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16248",
-      "category": "Live Events",
-      "eventName": "Burnley vs Sheffield United",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Burnley",
-        "teamB": "Sheffield United",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/6/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/15/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Championship",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "isHot": 0,
-        "startTime": "2027/01/01 17:30:00 +0000",
-        "endTime": "2027/01/01 19:50:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "HD SERVER",
-          "streamUrl": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4563794_gqzm.m3u8?auth_key=1798825794-0-0-92bfa38e674aa211be07a150c949dd1f&token=141e7fd8fdd3659f&device=4&platform=rrty",
-          "quality": "HD",
-          "headers": "",
-          "backupUrls": []
-        },
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.59/hls/IBBBAAAA.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
-          "backupUrls": []
-        }
-      ]
-    },
-    {
-      "id": "16249",
-      "category": "Live Events",
-      "eventName": "Leeds United vs Everton",
-      "status": "UPCOMING",
-      "eventInfo": {
-        "teamA": "Leeds United",
-        "teamB": "Everton",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/34/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/48/image",
-        "eventCat": "Football",
-        "eventName": "Football",
-        "eventType": "Premier League",
-        "eventLogo": "http://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "isHot": 0,
-        "startTime": "2027/01/01 20:00:00 +0000",
-        "endTime": "2027/01/01 22:20:00 +0000"
-      },
-      "streams": [
-        {
-          "channelName": "SKY SPORTS EPL",
-          "streamUrl": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0",
-          "backupUrls": []
-        },
-        {
-          "channelName": "LOW SERVER",
-          "streamUrl": "http://193.47.62.50/hls/DEDEDE.m3u8",
-          "quality": "HD",
-          "headers": "User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36|Referer=http://www.fawanews.sc/|Origin=http://www.fawanews.sc",
           "backupUrls": []
         }
       ]
@@ -1231,10 +1141,38 @@
       },
       "streams": [
         {
-          "channelName": "CRICFy LIVE",
-          "streamUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "channelName": "SKY CRICKET - AQ",
+          "streamUrl": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
+          "quality": "HD",
+          "headers": "user-agent=Mozilla",
+          "backupUrls": []
+        },
+        {
+          "channelName": "TEN SPORTS HD",
+          "streamUrl": "https://live.msnetworks.net/ten-sports/master.m3u8",
           "quality": "HD",
           "headers": "",
+          "backupUrls": []
+        },
+        {
+          "channelName": "PTV SPORTS HD",
+          "streamUrl": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        },
+        {
+          "channelName": "EUROSPORT HD",
+          "streamUrl": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
+          "quality": "HD",
+          "headers": "",
+          "backupUrls": []
+        },
+        {
+          "channelName": "TAPMAD - AQ",
+          "streamUrl": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+          "quality": "HD",
+          "headers": "referer=https://tapmad.com/",
           "backupUrls": []
         }
       ]
